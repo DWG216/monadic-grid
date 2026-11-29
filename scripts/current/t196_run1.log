@@ -1,0 +1,6 @@
+P1: m_d(2 GeV) predicted 4.132 +- 0.141 MeV vs 4.70(4): z = -3.9
+P2: solutions in 100.0% of draws
+P2: m_u(2 GeV) predicted median 1.249 MeV (16-84%: 0.888-1.673) vs 2.16(4): z = -2.3
+
+P1: FAIL
+P2: PASS

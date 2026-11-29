@@ -3750,5 +3750,16 @@
   ],
   "group": "quick",
   "timeout": 120
+ },
+ {
+  "script": "scripts/current/t196_lightest_voice.py",
+  "sections": [
+   "347"
+  ],
+  "predictions": [
+   "PREDICTIONS_t196.md"
+  ],
+  "group": "quick",
+  "timeout": 120
  }
 ]
