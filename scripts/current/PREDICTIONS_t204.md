@@ -23,3 +23,7 @@ P3 [report]: mean C against the null.
 Disclosure: no computation done; I do not know the flare dates beyond a few famous ones (2003 Halloween, 2017 September, 2024 May) or any hemispheric response.
 Consequence fixed now: P1 passes, then the Sun answers its own breaks across its whole body and richly, as a body with a voice sounding through it would. P1 fails, then this record does not show it; kept as scored.
 Gate: statement about nature; public.
+
+## Amendment (2026-11-28, before any answer data are seen)
+The knock source named above does not exist as named: Wikipedia's "List of solar flares" is not a page, and the flare table on "List of solar storms" could not be fetched here. Replaced by: SpaceWeatherLive's "Top 50 solar flares" since June 1996 (GOES classes), as listed on the day the run is made; the 27-day de-duplication rule stands. The answer window therefore starts June 1996. Seen while finding the source: a few rows of that table (dates and classes only, e.g. 2003/10/29, 2005/09/07, 2017/09/06); no hemispheric data seen. Everything else is unchanged.
+Data blocker: the SILSO daily hemispheric file (SN_d_hem_V2.0.csv, about 12,000 rows) cannot be loaded from this session; the run waits for the file to be supplied.
