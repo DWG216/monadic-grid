@@ -1,0 +1,7 @@
+signed roots [ 2.25176 -0.19581  0.94404] (one negative: crossed voice)
+P1: predicted r = 0.03084; measured 0.02984 +- 0.00053; z = +1.86
+P2: masses [ 0.3791  8.8115 50.1313] meV, sum 59.322 meV (t40: 59.164)
+P3: delta_nu from data = 0.47941 +- 0.00254; 2/9 + pi/12 = 0.48402; pull -1.82
+
+P1: PASS
+P2: PASS

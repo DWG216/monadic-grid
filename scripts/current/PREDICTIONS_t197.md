@@ -14,3 +14,9 @@ P2 [M]: with the scale set by Δm²₃₁, the predicted Σm_ν lies within 0.5 
 P3 [report]: δ_ν from the data with its error, and its pull from 2/9 + π/12.
 Consequence fixed now: P1 and P2 pass → the neutrino chord has no free number left: its ratio of splittings follows from the charged leptons' phase and the balanced chord's silence point. P1 fails → the shift is not the silence point.
 Gate: statement about nature; public.
+
+## Scoring (2026-11-28), run 1 (t197_run1.log)
+- P1 PASS (at 1.9σ): predicted r = Δm²₂₁/Δm²₃₁ = 0.03084 against 0.02984 ± 0.00053 (z = +1.86).
+- P2 PASS: masses 0.379, 8.81, 50.13 meV; Σ = 59.32 meV against 59.16.
+- P3: δ_ν from the data = 0.4794 ± 0.0025, pull −1.82 from 2/9 + π/12.
+Verdict as fixed in advance: passes, narrowly. The neutrino chord then has no free number: with Δm²₃₁ = 2.513(20) × 10⁻³ eV², it predicts Δm²₂₁ = 7.75(6) × 10⁻⁵ eV² against today's 7.50(12). A sharp target: a measurement of the solar splitting at sub-percent precision decides it.

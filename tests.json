@@ -3761,5 +3761,16 @@
   ],
   "group": "quick",
   "timeout": 120
+ },
+ {
+  "script": "scripts/current/t197_crossed_phase.py",
+  "sections": [
+   "350"
+  ],
+  "predictions": [
+   "PREDICTIONS_t197.md"
+  ],
+  "group": "quick",
+  "timeout": 120
  }
 ]
