@@ -3816,5 +3816,16 @@
   ],
   "group": "quick",
   "timeout": 60
+ },
+ {
+  "script": "scripts/current/t202_rests.py",
+  "sections": [
+   "363"
+  ],
+  "predictions": [
+   "PREDICTIONS_t202.md"
+  ],
+  "group": "quick",
+  "timeout": 120
  }
 ]

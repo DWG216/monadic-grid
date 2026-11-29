@@ -17,3 +17,10 @@ P2 [M]: Rayleigh test, phase modulo 2400 yr: p < 0.05.
 P3 [report, unscored]: scan 150–300 yr; best period and its p, with the look-elsewhere count stated.
 Consequence fixed now: P1 passes, then the rests keep a phrase pulse even though single cycles walk: hearing shows at the phrase scale. P1 fails, then neither the beat nor the rests show the voice in this record; kept as scored.
 Gate: statement about nature; public.
+
+## Scoring (2026-11-28), run 1 (t202_run1.log)
+Data fetched after registration: 27 grand-minimum centres, Usoskin, Solanki and Kovaltsov 2007, Table 1.
+- P1 FAIL: modulo 208 yr, R = 0.315, Z = 2.68, p = 0.068 (needed < 0.05).
+- P2 FAIL: modulo 2400 yr, R = 0.310, Z = 2.60, p = 0.073 (needed < 0.05).
+- P3 (report): best period in 150–300 yr is 161 yr, local p = 0.016, global p = 0.60 after the scan; nothing.
+Verdict as fixed in advance: neither the beat (t201) nor the rests show the voice in this record. Both registered periods lean the predicted way and stop short of the bar; that is reported, not counted. Kept as scored.
