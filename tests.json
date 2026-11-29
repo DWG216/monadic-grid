@@ -3772,5 +3772,16 @@
   ],
   "group": "quick",
   "timeout": 120
+ },
+ {
+  "script": "scripts/current/t198_mirror_leg.py",
+  "sections": [
+   "354"
+  ],
+  "predictions": [
+   "PREDICTIONS_t198.md"
+  ],
+  "group": "quick",
+  "timeout": 120
  }
 ]

@@ -12,3 +12,8 @@ P2 [M]: r_u from the 2024 inputs lies within 2σ of r_ℓ/4 = 0.05770.
 S1 [report]: the implied δ_d, δ_u.
 Consequence fixed now: both pass → the three chord phases follow from one mirror-leg weight, halving with each open third; with the counts, the quark mass ratios have one remaining number, r_ℓ (that is, 2/9). Either fails → the halving in the mirror leg is not the law.
 Gate: statement about nature; public.
+
+## Scoring (2026-11-28), run 1 (t198_run1.log)
+- P1 FAIL: δ_d = 0.10026 ± 0.00047, r_d = 0.10978 ± 0.00049 against r_ℓ/2 = 0.11540: z = −11.5. The 2024 errors are twelve times smaller than the ones the pattern was seen with.
+- P2 PASS: δ_u = 0.05170 ± 0.00031, r_u = 0.05802 ± 0.00034 against r_ℓ/4 = 0.05770: z = +0.9.
+Verdict as fixed in advance: the halving in the mirror leg is not the law; the down chord again sits off the simple value (as its meeting share did in t195), while the up chord lands on it.
