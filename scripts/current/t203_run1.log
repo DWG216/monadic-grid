@@ -1,0 +1,7 @@
+61 Cyg A/B     ratio 1.603, nearest 1.5, off +6.8%, window 14.1%, locked True, chance 0.668  [Baliunas et al. 1995 (via Robrade et al. 2012)]
+alpha Cen A/B  ratio 1.500, nearest 1.5, off +0.0%, window 14.9%, locked True, chance 0.703  [A: Robrade et al. 2012 (12-15 yr); B: Ayres 2009 (~9 yr)]
+zeta Ret 1/2   ratio 2.381, nearest 2, off +19.0%, window 14.1%, locked False, chance 0.668  [zeta2: Flores et al. 2018 (~10 yr); zeta1: Flores et al. 2021 (~4.2 yr)]
+Gl 375 A/B     ratio 1.000, nearest 1, off +0.0%, window 14.1%, locked True, chance 0.668  [Diaz et al. 2007 (~800 d in both, in phase)]
+locked 3 of 4; expected by chance 2.71; P(>= 3) = 0.611
+P1 FAIL (p = 0.611, needs < 0.05)
+P2 PASS (3 of 4 locked, needs at least half)

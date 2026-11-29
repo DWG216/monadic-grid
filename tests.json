@@ -3827,5 +3827,16 @@
   ],
   "group": "quick",
   "timeout": 120
+ },
+ {
+  "script": "scripts/current/t203_locking.py",
+  "sections": [
+   "364"
+  ],
+  "predictions": [
+   "PREDICTIONS_t203.md"
+  ],
+  "group": "quick",
+  "timeout": 60
  }
 ]

@@ -17,3 +17,13 @@ P2 [M]: at least half the pairs are locked.
 Disclosure: no computation done. Recalled before registering, possibly wrong: 61 Cyg A ≈ 7.3 yr and B ≈ 11.7 yr (ratio ≈ 1.6); α Cen A ≈ 19 yr and B ≈ 8 yr (ratio ≈ 2.4). These two alone would not pass. The sample may be too small to pass at all; that is accepted in advance.
 Consequence fixed now: P1 passes, then stars in one system tune to each other, hearing without command. P1 fails, then this sample does not show it; kept as scored.
 Gate: statement about nature; public.
+
+## Scoring (2026-11-28), run 1 (t203_run1.log)
+Sample found after registration (four systems): 61 Cyg A/B 7.3 / 11.7 yr (Baliunas et al. 1995); α Cen A/B 12–15 yr (Robrade et al. 2012) / ~9 yr (Ayres 2009); ζ Ret ~4.2 yr (Flores et al. 2021) / ~10 yr (Flores et al. 2018); Gl 375 A/B ~800 d in both, in phase (Díaz et al. 2007).
+- Ratios: 1.60, 1.50, 2.38, 1.00. Locked: 61 Cyg (near 3/2), α Cen (3/2), Gl 375 (1:1). Not locked: ζ Ret.
+- P1 FAIL: 3 locked against 2.71 expected by chance, p = 0.61.
+- P2 PASS: 3 of 4.
+Verdict as fixed in advance: P1 fails; this sample does not show locking beyond chance. Kept as scored.
+Design fault, recorded: with 10% default errors the windows cover two thirds of the ratio range, so chance alone locks most pairs; the test had almost no power. That was knowable at registration and was missed. P2 passing means little for the same reason.
+Noted, not counted: later α Cen values (A ~19 yr, B 8.1 yr, Ayres 2014) give 2.35, not locked. Gl 375 is a 1.9-day pair, tidally coupled, where a shared cycle has an ordinary cause.
+What a test with power needs: cycle periods to a few percent, which needs several cycles per star; only the Sun has that now.
