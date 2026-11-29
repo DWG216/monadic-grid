@@ -3794,5 +3794,16 @@
   ],
   "group": "quick",
   "timeout": 300
+ },
+ {
+  "script": "scripts/current/t200_early_tilt.py",
+  "sections": [
+   "361"
+  ],
+  "predictions": [
+   "PREDICTIONS_t200.md"
+  ],
+  "group": "quick",
+  "timeout": 60
  }
 ]

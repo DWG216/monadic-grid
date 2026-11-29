@@ -1,0 +1,9 @@
+N_* = 55.88; V^1/4 = 8.05e+15 GeV; n_s = 0.9642; r = 0.0038
+P1 Planck+BK: 0.9649 +- 0.0042: z = -0.16
+P2 SPT+Planck+ACT: 0.9679 +- 0.0033: z = -1.12
+P3 Planck+ACT+DESI: 0.9743 +- 0.0034: z = -2.97
+
+P1: PASS
+P2: PASS
+P3 (report): outside 2 sigma
+P4: PASS

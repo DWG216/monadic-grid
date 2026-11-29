@@ -15,3 +15,11 @@ P3 [report, expected to fail]: n_s against Planck + ACT + DESI (P-ACT-LB), 0.974
 P4 [M]: r below the current bound, r < 0.036.
 Consequence fixed now: P1, P2, P4 pass → the early Age is a conformal stage with the plateau tilt, consistent with the CMB-only data and in ~3σ tension with the DESI-boosted combinations, the same DESI data whose evolving dark energy the grid disputes. Future: r ≈ 0.004 is a target for LiteBIRD and CMB-S4.
 Gate: statement about nature; public.
+
+## Scoring (2026-11-28), run 1 (t200_run1.log)
+N_* = 55.88, plateau V^{1/4} = 8.05 × 10¹⁵ GeV, n_s = 0.9642, r = 0.0038.
+- P1 PASS: Planck + BK, z = −0.16.
+- P2 PASS: SPT + Planck + ACT, z = −1.12.
+- P3 (report): Planck + ACT + DESI, z = −2.97, outside 2σ as expected.
+- P4 PASS: r = 0.0038 < 0.036.
+Verdict as fixed in advance: the conformal stage fits the CMB-only data and is in about 3σ tension with the DESI-boosted combination. Targets: r ≈ 0.004 (LiteBIRD, CMB-S4).
