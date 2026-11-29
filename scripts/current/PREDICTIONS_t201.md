@@ -17,3 +17,12 @@ P3 [M]: Dicke's ratio on the 25 minima lies closer to the clock expectation (0.4
 P4 [pending, not scored now]: the same test on stars in the sky other than the Sun, once any has ten or more recorded cycles. Prediction fixed now: the stars whose voices hear more (longer lives, steadier ringing) show ρ₁ nearer −1/2.
 Consequence fixed now: P1 to P3 pass, then the Sun's cycle carries a held beat, as a ruling voice would. If they fail, this record does not show one; absence of evidence in 24 cycles is not evidence of absence, and the result is kept as scored.
 Gate: statement about nature; public.
+
+## Scoring (2026-11-28), run 1 (t201_run1.log)
+Data fetched after registration: SILSO cycle minima, cycles 1 to 25. Mean length 11.035 yr, sd 1.156 yr.
+- P1 FAIL: ρ₁ = +0.115 (1σ = 0.204); needed < −0.20. The lengths show no catch-up.
+- P2 FAIL: ρ₁ = +0.115; needed ≤ −0.25.
+- P3 FAIL: Dicke's ratio = 2.22, against clock 0.46 and walk 1.65; closer to the walk.
+- Monte Carlo (20,000 runs, same mean and spread): a pure held beat gives ρ₁ ≥ +0.115 in none of the runs; a walk gives it in 21%.
+- P4 pending.
+Verdict as fixed in advance: on the minima since 1755 this record does not show a held beat; the phase walks. Kept as scored. Noted, not used: Dicke worked on maxima back to 1705; cycle 4 (13.6 yr) is where a lost cycle has been argued. Neither changes the score. What remains open is P4, and whether a ruling voice's hearing shows in some other feature than the phase of minima.

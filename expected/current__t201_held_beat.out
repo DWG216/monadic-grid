@@ -1,0 +1,11 @@
+minima: 25, lengths: 24, mean P = 11.035 yr, sd = 1.156 yr
+rho1 = +0.115   (1 sigma = 0.204)
+held share: 0
+Dicke ratio = 2.223; expectation clock 0.460, walk 1.653
+log distance: to clock 1.575, to walk 0.296
+MC clock: rho1 mean -0.461, P(rho1 <= obs) = 1.000; Dicke mean 0.497, P(Di <= obs) = 1.000
+MC walk: rho1 mean -0.040, P(rho1 <= obs) = 0.789; Dicke mean 1.787, P(Di <= obs) = 0.761
+P1 FAIL (rho1 = +0.115, needs < -0.20)
+P2 FAIL (rho1 = +0.115, needs <= -0.25)
+P3 FAIL (Dicke 2.223: closer to walk)
+P4 pending: no other star has ten recorded cycles
