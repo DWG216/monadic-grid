@@ -1,0 +1,10 @@
+P1 max S (meeting term only): 2
+P2 optimizer max by dimension: {2: np.float64(2.828427125), 3: np.float64(2.828427125), 4: np.float64(2.828427125), 5: np.float64(2.828427125), 6: np.float64(2.828427125)} 2sqrt2 = 2.828427125
+P3 largest of 10^6 random draws: 2.826285
+phase settings 0,90 | 45,-45: 0.0
+P4 PR box: largest minimum Gram eigenvalue over free entries: -0.4209 (must be >= 0 to be inner products)
+
+P1: PASS
+P2: PASS
+P3: PASS
+P4: PASS

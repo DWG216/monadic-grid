@@ -14,3 +14,11 @@ P3 [M]: no draw exceeds 2√2 + 10⁻⁹.
 P4 [M]: the PR box's correlations (E = +1, +1, +1, −1) are not inner products of unit vectors (no Gram matrix fits; semidefinite check).
 Consequence fixed now: all pass → Bell's 2 is the bound of the meeting term alone and Tsirelson's 2√2 is the bound of the record's cross term; the grid allows quantum correlations and nothing stronger.
 Gate: statement about nature; public.
+
+## Scoring (2026-11-28), run 1 (t199_run1.log)
+- P1 PASS: meeting term alone (deterministic ±1 sheets), max S = 2 exactly.
+- P2 PASS: cross-term correlations, max S = 2.828427125 = 2√2 in every dimension 2 to 6; a single phase (2 dimensions) already reaches it.
+- P3 PASS: largest of 10⁶ random draws 2.8263, never above 2√2.
+- P4 PASS: the PR box (S = 4) admits no unit-vector Gram matrix (smallest eigenvalue at best −0.42).
+Unscored information line: the "phase settings" line printed 0 because the script paired the angles with the wrong sign pattern; with a = 0°, a′ = 90°, b = 45°, b′ = 135° the single-phase sum is 2√2 (checked separately).
+Verdict as fixed in advance: Bell's 2 is the bound of the meeting term alone; Tsirelson's 2√2 is the bound of the record's cross term; the record allows quantum correlations and nothing stronger.
