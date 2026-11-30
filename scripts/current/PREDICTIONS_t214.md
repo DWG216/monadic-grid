@@ -12,3 +12,9 @@ P3 [report]: the smallest k and r that close each degree.
 Consequence fixed now: P1 and P2 pass, then the five-voice polygon is written by meetings at a finer tuning (a body, by construction), and with §378 the Hodge conjecture holds for every Fermat fourfold of degree at most 48, conditional only on the standard lemmas. A fail is kept, with what remains.
 Disclosure: nothing tried at k ≥ 3 or r = 3.
 Gate: mathematics; public.
+
+## Scoring (2026-11-29), run 1 (t214_run1.log)
+- P1 FAIL: none of the 4 missed chords at d = 40 closes for any k in {2, 3, 4, 5} with the registered pair counts (search completed).
+- P2 FAIL: none closes at d = 25 (4), 35 (6) or 45 (12).
+- P3 (report): no k, r closes any of them.
+Verdict as fixed in advance: within these bounds the five-voice polygon is not written by meetings at a finer tuning. The controls fail the same way, so this is a property of step-5 polygon chords, not of degree 40: at 25 they are algebraic by Aoki's theorem through cycles that are not meetings of this kind. Remaining at d = 40: these 4 multisets, needing a body of the kind Aoki built for p².

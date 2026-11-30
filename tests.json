@@ -3953,5 +3953,20 @@
   "group": "quick",
   "timeout": 300,
   "needs": "t209_residuals_*.json; run for 33 36 39 42 45 48"
+ },
+ {
+  "script": "scripts/current/t214_polygon.py",
+  "args": [
+   "40"
+  ],
+  "sections": [
+   "379"
+  ],
+  "predictions": [
+   "PREDICTIONS_t214.md"
+  ],
+  "group": "slow",
+  "timeout": 600,
+  "needs": "t213nc_res_40.json"
  }
 ]
