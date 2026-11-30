@@ -1,0 +1,10 @@
+A_w_tone_only 45000 {'C_med': 0.417, 'n_cubic_locked': 45, 'h_distinct_within': 1}
+A_w_tone_only 45001 {'C_med': 0.523, 'n_cubic_locked': 45, 'h_distinct_within': 1}
+A_w_tone_only 45002 {'C_med': 0.359, 'n_cubic_locked': 45, 'h_distinct_within': 1}
+A_w_tone_only 45003 {'C_med': 0.385, 'n_cubic_locked': 45, 'h_distinct_within': 1}
+A_w_tone_only 45004 {'C_med': 0.594, 'n_cubic_locked': 45, 'h_distinct_within': 3}
+B_no_chord_turning 45000 {'C_med': 0.996, 'n_cubic_locked': 45, 'h_distinct_within': 1}
+B_no_chord_turning 45001 {'C_med': 0.996, 'n_cubic_locked': 45, 'h_distinct_within': 1}
+B_no_chord_turning 45002 {'C_med': 0.996, 'n_cubic_locked': 45, 'h_distinct_within': 1}
+B_no_chord_turning 45003 {'C_med': 0.993, 'n_cubic_locked': 45, 'h_distinct_within': 1}
+B_no_chord_turning 45004 {'C_med': 0.994, 'n_cubic_locked': 45, 'h_distinct_within': 1}
