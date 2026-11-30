@@ -4059,5 +4059,26 @@
   "group": "slow",
   "timeout": 900,
   "note": "parts A B C D E run separately"
+ },
+ {
+  "script": "scripts/current/t222_same_family.py",
+  "args": [
+   "rot",
+   "44000",
+   "44001",
+   "600",
+   "100",
+   "0.2",
+   "0.0",
+   "300"
+  ],
+  "sections": [
+   "387"
+  ],
+  "predictions": [
+   "PREDICTIONS_t222.md"
+  ],
+  "group": "slow",
+  "timeout": 600
  }
 ]

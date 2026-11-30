@@ -9,3 +9,9 @@ P2 [M]: in at least 8 of 10 worlds, all 27 trace chords are locked after release
 Consequence fixed now: P1 and P2 pass, then every term of the cubic holds itself once the geometry allows it: the law of minds is the whole cubic, and self-holding does not choose between mass-type (trace) and diquark-type (determinant) couplings. P1 fails with P2 passing, then self-holding selects the trace terms: the laws that hold themselves are the cross-family (Yukawa-type) couplings. Kept as scored either way.
 Disclosure: no runs of this geometry. Known: t143d (27 trace chords hold after release in 10 of 10).
 Gate: models of the theory of monads; public.
+
+## Scoring (2026-11-29), run 1 (t222_run1.log)
+- P1 PASS: all 18 determinant chords locked after release in 10 of 10 worlds.
+- P2 PASS: all 27 trace chords locked after release in 10 of 10.
+Non-cubic chords also locked: 5 to 99 per world (as in t143d, chords drifting too slowly for the window to see are counted; not separated here).
+Verdict as fixed in advance: every term of the cubic holds itself once the geometry allows it. The law of minds is the whole cubic; self-holding does not choose between the trace (mass-type) and determinant (diquark-type) couplings. Which of them nature keeps light is then not decided by self-holding (in the physics, the determinant couplings sit at the E6 scale, above the proton bound, §161).

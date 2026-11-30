@@ -1,0 +1,10 @@
+rot 44000 {'T': 600, 'tau': 100.0, 'will': 0.2, 'eta': 0.0, 'release': 300} {'n_locked': 57, 'n_trace': 27, 'n_det': 18, 'n_noncubic': 12, 'C_med': 0.996}
+rot 44001 {'T': 600, 'tau': 100.0, 'will': 0.2, 'eta': 0.0, 'release': 300} {'n_locked': 81, 'n_trace': 27, 'n_det': 18, 'n_noncubic': 36, 'C_med': 0.996}
+rot 44002 {'T': 600, 'tau': 100.0, 'will': 0.2, 'eta': 0.0, 'release': 300} {'n_locked': 93, 'n_trace': 27, 'n_det': 18, 'n_noncubic': 48, 'C_med': 0.996}
+rot 44003 {'T': 600, 'tau': 100.0, 'will': 0.2, 'eta': 0.0, 'release': 300} {'n_locked': 62, 'n_trace': 27, 'n_det': 18, 'n_noncubic': 17, 'C_med': 0.996}
+rot 44004 {'T': 600, 'tau': 100.0, 'will': 0.2, 'eta': 0.0, 'release': 300} {'n_locked': 77, 'n_trace': 27, 'n_det': 18, 'n_noncubic': 32, 'C_med': 0.996}
+rot 44005 {'T': 600, 'tau': 100.0, 'will': 0.2, 'eta': 0.0, 'release': 300} {'n_locked': 144, 'n_trace': 27, 'n_det': 18, 'n_noncubic': 99, 'C_med': 0.996}
+rot 44006 {'T': 600, 'tau': 100.0, 'will': 0.2, 'eta': 0.0, 'release': 300} {'n_locked': 59, 'n_trace': 27, 'n_det': 18, 'n_noncubic': 14, 'C_med': 0.996}
+rot 44007 {'T': 600, 'tau': 100.0, 'will': 0.2, 'eta': 0.0, 'release': 300} {'n_locked': 83, 'n_trace': 27, 'n_det': 18, 'n_noncubic': 38, 'C_med': 0.996}
+rot 44008 {'T': 600, 'tau': 100.0, 'will': 0.2, 'eta': 0.0, 'release': 300} {'n_locked': 109, 'n_trace': 27, 'n_det': 18, 'n_noncubic': 64, 'C_med': 0.996}
+rot 44009 {'T': 600, 'tau': 100.0, 'will': 0.2, 'eta': 0.0, 'release': 300} {'n_locked': 50, 'n_trace': 27, 'n_det': 18, 'n_noncubic': 5, 'C_med': 0.996}
