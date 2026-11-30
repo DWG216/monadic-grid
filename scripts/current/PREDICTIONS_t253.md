@@ -10,3 +10,11 @@ Prior knowledge, disclosed: from t249's log I have already seen that "3 is a cub
 - P4 (real, out-of-sample): whatever P3 finds, the same statement holds on every p = 1 mod 9 in (400, 2000).
 - P5 (real): the share of p = 1 mod 9 in (400, 2000) with L(1) = 0 lies between 0.3 and 0.8.
 Reading registered in advance: if P3 and P4 hold, the split between a second rational point and order-9 hidden commas is set by the prime 2, the other hand's prime, in the aether's degree 3.
+
+## Scoring (2026-11-30), t253_run1.log; post hoc t253_posthoc.log
+- P1 PASS: the Jacobi-sum formula matches direct point counts for every q < 500 at p = 19 and 73.
+- P2 PASS: L-values agree with t251 to 1e-8 below 400 (t-independence to 3e-15 throughout).
+- P3 FAIL: "2 is a cube mod p" does not decide the split (in-sample it neither matches nor anti-matches).
+- P4 NOT APPLICABLE as registered (no in-sample law survived); out of sample "zero iff 2 a cube" also fails.
+- P5 PASS: 15 of 35 primes = 1 mod 9 in (400, 2000) have L(1) = 0 (share 0.429).
+Post hoc (labelled): by the cubic characters of 2 and 3 the zero counts are 11/21, 4/13, 6/11, 1/2: no character of 2 or 3 decides it. But every p = 1 mod 9 with L(1) != 0 (25 of 47 below 2000) has 9R = 3^4 times 1 or 4: the 3-part of the hidden commas is 9 every time, never 1. With t252's full Selmer group of 9, for p = 1 mod 9 the curve has either two independent points or order-9 hidden commas, nothing between: the descent's two dimensions are always filled, by points or by commas.

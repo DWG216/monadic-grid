@@ -4399,5 +4399,17 @@
   ],
   "group": "slow",
   "timeout": 1800
+ },
+ {
+  "script": "scripts/current/t253_rank2_law.py",
+  "args": [],
+  "sections": [
+   "421"
+  ],
+  "predictions": [
+   "PREDICTIONS_t253.md"
+  ],
+  "group": "slow",
+  "timeout": 1800
  }
 ]

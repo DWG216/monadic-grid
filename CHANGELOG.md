@@ -287,3 +287,4 @@
 - t250: golden Sabra shells: triads are Fibonacci; 2D second invariant = advancing strand squared (smooth, inverse cascade), 3D = reversing strand (-phi)^n (enstrophy x1.6e7, under-resolved). P2-P4 pass; P1 fail as worded (integration error, post hoc), P5 fail (0.159 vs 0.1).
 - t251: L-values of x^3+y^3=p, 78 primes: zeros exactly where the rank needs them (P2, P5 pass), normalised values integral (P3 pass); conductor prior wrong (P1 fail); square parts 1 or 4 after a class-2 factor 2 (P4 fail as worded).
 - t252: descent over Q(w) for x^3+y^3=p, 76 primes: rank carried by w exactly for p = 8 mod 9 (P3), by pi pibar^2 for 4, 7 mod 9 (P4); s' = rank except five p = 1 mod 9 with Sha[phi] of order 9, matching t251's extra 3^2 (P2 fail).
+- t253: p = 1 mod 9 up to 2000: no cubic-character law of 2 or 3 decides rank 2 against hidden commas (P3 fail); post hoc, every nonvanishing case carries 3-part Sha of exactly 9 (25 of 47).
