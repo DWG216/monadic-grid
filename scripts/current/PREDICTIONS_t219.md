@@ -8,3 +8,8 @@ P2 [M]: n = 6, d = 25: every balanced chord is reached (Aoki's standard characte
 Consequence fixed now: P1 and P2 pass, then the sixfold frontier up to 32 is empty, and d = 44 is the first sixfold degree where the classical certificate stops (among those run). A fail lists the chords.
 Disclosure: nothing computed for n = 6 between 25 and 43.
 Gate: mathematics; public.
+
+## Scoring (2026-11-29), run 1 (t219_run1.log)
+- P1 PASS: n = 6, d = 26 to 32: every balanced chord reached by the classical rules (5,336; 2,658; 8,612; 2,380; 43,824; 3,060; 9,502 multisets).
+- P2 PASS: n = 6, d = 25: all 1,413 reached.
+Verdict as fixed in advance: the sixfold frontier up to 32 is empty; d = 44 is the first sixfold degree run where the classical certificate stops.

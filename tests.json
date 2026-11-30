@@ -4019,5 +4019,19 @@
   ],
   "group": "quick",
   "timeout": 600
+ },
+ {
+  "script": "scripts/current/t215_sixfolds.py",
+  "args": [
+   "32"
+  ],
+  "sections": [
+   "384"
+  ],
+  "predictions": [
+   "PREDICTIONS_t219.md"
+  ],
+  "group": "slow",
+  "timeout": 1500
  }
 ]
