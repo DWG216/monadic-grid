@@ -4351,5 +4351,17 @@
   ],
   "group": "fast",
   "timeout": 120
+ },
+ {
+  "script": "scripts/current/t249_selmer.py",
+  "args": [],
+  "sections": [
+   "416"
+  ],
+  "predictions": [
+   "PREDICTIONS_t249.md"
+  ],
+  "group": "fast",
+  "timeout": 120
  }
 ]

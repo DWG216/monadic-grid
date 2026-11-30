@@ -283,3 +283,4 @@
 - t244: ensemble unison: full bodies of 27 or more, all placed, in 10 of 10 keys (P1, P2 pass; control 4 of 10); read off: no voice focuses (1/9 throughout).
 - t247: Z3 flux sectors pilot: phases separate as expected; P1, P2 fail on sampling (L = 6 too correlated; deconfined twist never accepted); P3 pass (dyonic directions suppressed in the confined phase). Fixes for the full runs: longer chains, reweighted twist updates.
 - t248: cube sums on the aether: CM by w on the Fermat flexes is the counting step T (P1-P3 pass); Galois twist is T^-1 for the registered generator (P4 fail as worded); search finds all six primes 4,7,8 mod 9 below 60 but also 2 = 1+1 (P5 fail, premise error).
+- t249: rational-side 3-isogeny Selmer group of the cube-sum curve is <p> for all 78 primes below 400 (P1-P4 pass; P5 fail); exact post hoc reason: valuations at 2 and 3 are forced distinct. All rank sits on the Q(w) side.
