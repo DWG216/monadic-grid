@@ -1,0 +1,9 @@
+cubic on the circulant plane = (1 + s^3 + u^3) a0 a1 a2 - s u (a0^3 + a1^3 + a2^3): largest relative gap over 500 points 9.845570430350418e-15
+so in eigen-coordinates it is the Hesse cubic a0^3 + a1^3 + a2^3 - 3 t a0 a1 a2 with 3t = (1 + s^3 + u^3)/(s u): every t is reached
+shift and clock have determinant 1: True True  D S = w S D: True
+shifts on both SU(3) indices translate the tone plane by (x, y): True
++ laws (even) = orbits of shifting both indices together: True ; - laws (odd) = orbits of shifting them oppositely: True
+clocks: g = D^x, h = D^y multiply tone (c,l) by w^(x c - y l), a phase linear in the tone: the discrete place phases w . x
+(S, 1): left shift keeps the circulant plane and permutes the 9 flexes: True [2, 0, 1, 5, 3, 4, 8, 6, 7]
+(D, D): clock on both keeps the circulant plane and permutes the 9 flexes: True [3, 4, 5, 6, 7, 8, 0, 1, 2]
+Fourier pairing sends directions to their annihilators: {(0, 1): (1, 0), (1, 0): (0, 1), (1, 1): (1, 1), (1, 2): (1, 2)} (rows (0,1) and columns (1,0) are labels; (1,1), (1,2) are laws)
