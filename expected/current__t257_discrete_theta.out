@@ -1,0 +1,19 @@
+P1 R_p(e,m) = R_0(e - p m, m) on 50 random ratio pairs: False
+confined L=6 p=0: free sectors [(0, 1), (0, 2)]; R(0,1) = 0.974, R(1,1) = 0.016, R(2,1) = 0.016, R(1,0) = -0.006
+confined L=6 p=1: free sectors [(1, 2), (2, 1)]; R(0,1) = 0.016, R(1,1) = 0.016, R(2,1) = 0.974, R(1,0) = -0.006
+confined L=6 p=2: free sectors [(1, 1), (2, 2)]; R(0,1) = 0.016, R(1,1) = 0.974, R(2,1) = 0.016, R(1,0) = -0.006
+confined L=8 p=0: free sectors [(0, 1), (0, 2)]; R(0,1) = 0.973, R(1,1) = 0.017, R(2,1) = 0.017, R(1,0) = -0.008
+confined L=8 p=1: free sectors [(1, 2), (2, 1)]; R(0,1) = 0.017, R(1,1) = 0.017, R(2,1) = 0.973, R(1,0) = -0.008
+confined L=8 p=2: free sectors [(1, 1), (2, 2)]; R(0,1) = 0.017, R(1,1) = 0.973, R(2,1) = 0.017, R(1,0) = -0.008
+confined L=10 p=0: free sectors [(0, 1), (0, 2)]; R(0,1) = 1.003, R(1,1) = -0.001, R(2,1) = -0.001, R(1,0) = -0.002
+confined L=10 p=1: free sectors [(1, 2), (2, 1)]; R(0,1) = -0.001, R(1,1) = -0.001, R(2,1) = 1.003, R(1,0) = -0.002
+confined L=10 p=2: free sectors [(1, 1), (2, 2)]; R(0,1) = -0.001, R(1,1) = 1.003, R(2,1) = -0.001, R(1,0) = -0.002
+confined L=12 p=0: free sectors [(0, 1), (0, 2)]; R(0,1) = 1.053, R(1,1) = -0.035, R(2,1) = -0.035, R(1,0) = 0.017
+confined L=12 p=1: free sectors [(1, 2), (2, 1)]; R(0,1) = -0.035, R(1,1) = -0.035, R(2,1) = 1.053, R(1,0) = 0.017
+confined L=12 p=2: free sectors [(1, 1), (2, 2)]; R(0,1) = -0.035, R(1,1) = 1.053, R(2,1) = -0.035, R(1,0) = 0.017
+deconfined L=6: R(1,0) = 1.000000 at every p: True
+deconfined L=8: R(1,0) = 1.000000 at every p: True
+deconfined L=10: R(1,0) = 1.000000 at every p: True
+deconfined L=12: R(1,0) = 1.000000 at every p: True
+T applied to the magnetic label (0,1) gives (np.int64(1), np.int64(1))
+SCORES  P1 False  P2 False  P3 True  P4 True

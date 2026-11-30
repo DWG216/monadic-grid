@@ -4459,5 +4459,17 @@
   ],
   "group": "aws",
   "timeout": 7200
+ },
+ {
+  "script": "scripts/current/t257_discrete_theta.py",
+  "args": [],
+  "sections": [
+   "425"
+  ],
+  "predictions": [
+   "PREDICTIONS_t257.md"
+  ],
+  "group": "fast",
+  "timeout": 60
  }
 ]
