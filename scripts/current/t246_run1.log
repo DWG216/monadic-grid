@@ -1,0 +1,8 @@
+S on directions: {'electric': 'magnetic', 'magnetic': 'electric', 'dyonic (1,1)': 'dyonic (1,2)', 'dyonic (1,2)': 'dyonic (1,1)'}
+T on directions: {'electric': 'electric', 'magnetic': 'dyonic (1,1)', 'dyonic (1,1)': 'dyonic (1,2)', 'dyonic (1,2)': 'magnetic'}
+S and T preserve the Dirac pairing e m' - m e' (det 1 mod 3): True True
+S and T generate a group of order 24 (SL(2,3) = 2T has 24)
+S swaps the labels and swaps the laws (as phi^2 = i does, Theorem 4): True
+T fixes one label and cycles the other through both laws (as the counting step does): True
+isotropic under the Dirac pairing (every line can condense alone): ['electric', 'magnetic', 'dyonic (1,1)', 'dyonic (1,2)']
+self-dual under the aether pairing x c - y l (the laws): ['dyonic (1,1)', 'dyonic (1,2)']
