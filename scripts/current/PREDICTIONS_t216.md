@@ -13,3 +13,10 @@ P3 [report]: which mechanism closes each (level, number of pairs, self-mirrored 
 Consequence fixed now: P2 passes, then X⁶₄₄ has a classical certificate (with Zucker's theorem if a cubic piece is used). P1 fails, then the six orbits resist all these mechanisms; kept as scored.
 Disclosure: nothing computed beyond t215.
 Gate: mathematics; public.
+
+## Scoring (2026-11-29), run 1 (t216_run1.log)
+Validation of the splitter (not a prediction): the d = 33 fourfold witness closes at level 66 with one adjoined pair (u = 1), so the search finds closures where they exist.
+- P1 FAIL: none of the six orbits closes at level 88 (up to 3 pairs, the self-mirrored pair (44, 44) included), at level 132 (up to 2 pairs, six-tone pieces written by cubic Delsarte fourfolds allowed), or at level 176 (up to 2 pairs, with or without (88, 88)).
+- P2 FAIL.
+- P3 (report): no mechanism closes any orbit.
+Verdict as fixed in advance: the six eight-tone orbits on X⁶₄₄ resist the self-mirrored tones of both sub-keys and the cubic at level 132 (monomial maps only). Non-monomial maps and degree-11 instruments were not tried (no method here). Kept as scored.

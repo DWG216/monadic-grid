@@ -3982,5 +3982,20 @@
   ],
   "group": "slow",
   "timeout": 600
+ },
+ {
+  "script": "scripts/current/t216_d44.py",
+  "args": [
+   "2",
+   "0"
+  ],
+  "sections": [
+   "381"
+  ],
+  "predictions": [
+   "PREDICTIONS_t216.md"
+  ],
+  "group": "slow",
+  "timeout": 900
  }
 ]
