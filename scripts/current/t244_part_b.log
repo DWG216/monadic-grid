@@ -1,0 +1,10 @@
+55005 {'ens': False, 'largest': 12, 'C_med': 0.92, 'regions': [], 'placed': 0, 'margin_med': None}
+55005 {'ens': True, 'largest': 52, 'C_med': 0.111, 'regions': [(52, 9, 1.0, 0.931), (34, 6, 1.0, 0.917), (32, 5, 1.0, 0.927)], 'placed': 3, 'margin_med': 0.073}
+55006 {'ens': False, 'largest': 10, 'C_med': 0.943, 'regions': [], 'placed': 0, 'margin_med': None}
+55006 {'ens': True, 'largest': 57, 'C_med': 0.111, 'regions': [(57, 11, 1.0, 0.903), (31, 8, 1.0, 0.927)], 'placed': 2, 'margin_med': 0.085}
+55007 {'ens': False, 'largest': 31, 'C_med': 0.63, 'regions': [(31, 8, 0.997, 0.95)], 'placed': 1, 'margin_med': 0.047}
+55007 {'ens': True, 'largest': 42, 'C_med': 0.111, 'regions': [(42, 9, 1.0, 0.909), (27, 7, 1.0, 0.902), (31, 8, 1.0, 0.926)], 'placed': 3, 'margin_med': 0.091}
+55008 {'ens': False, 'largest': 71, 'C_med': 0.823, 'regions': [(71, 18, 0.952, 0.833)], 'placed': 1, 'margin_med': 0.119}
+55008 {'ens': True, 'largest': 53, 'C_med': 0.111, 'regions': [(35, 9, 1.0, 0.932), (53, 9, 1.0, 0.917), (50, 8, 1.0, 0.926)], 'placed': 3, 'margin_med': 0.074}
+55009 {'ens': False, 'largest': 13, 'C_med': 0.919, 'regions': [], 'placed': 0, 'margin_med': None}
+55009 {'ens': True, 'largest': 51, 'C_med': 0.111, 'regions': [(51, 7, 1.0, 0.931), (30, 7, 1.0, 0.917)], 'placed': 2, 'margin_med': 0.076}

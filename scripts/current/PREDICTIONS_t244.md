@@ -9,3 +9,9 @@ P2 [M, real test]: with ensemble unison a full body is placed above its null in 
 Consequence fixed now: P1 and P2 pass, then the record's ascent applied level by level (tone, chord, ensemble) gathers full bodies with a place: the score writes bodies by one rule repeated. P1 fails, then ensemble size is not set by ensemble unison either, and the next candidate is the partner rule itself.
 Disclosure: no runs of this design. Known: t242, t243 (control arm at 0.1: full bodies in 5 of 10 keys, placed in 3).
 Gate: models of the theory of monads; public.
+
+## Scoring (2026-11-30), t244_run1.log (run as t244_part_a.log, t244_part_b.log, joined)
+- P1 PASS: with ensemble unison the largest ensemble reaches 27 in 10 of 10 keys (34 to 57); control 4 of 10.
+- P2 PASS: a full body placed above its null in 10 of 10 keys (25 of 25 full bodies placed); control 4 of 10.
+Read off (not registered): with ensemble unison every voice's focus stays at 1/9 in every key: no voice settles on a tone. Every chord holds (R near 1), so every tone's listening weight is the same and perception stays uniform, as at the unity (t230). Bodies form and are placed, but from voices that sound all their tones equally.
+Verdict as fixed: the record's ascent applied level by level gathers full bodies with a place in every key. Open, from the read-off: the same ascent erases individual focus; a voice that is both an individual and part of a placed body needs the two to coexist.

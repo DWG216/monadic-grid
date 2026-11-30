@@ -4312,5 +4312,20 @@
   ],
   "group": "slow",
   "timeout": 3600
+ },
+ {
+  "script": "scripts/current/t244_ensemble_unison.py",
+  "args": [
+   "55000",
+   "55010"
+  ],
+  "sections": [
+   "411"
+  ],
+  "predictions": [
+   "PREDICTIONS_t244.md"
+  ],
+  "group": "slow",
+  "timeout": 3600
  }
 ]
