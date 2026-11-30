@@ -4490,5 +4490,24 @@
   ],
   "group": "aws",
   "timeout": 10800
+ },
+ {
+  "script": "scripts/current/t258_su3_flux.py",
+  "args": [
+   "6,8",
+   "5.7",
+   "10000",
+   "300",
+   "12",
+   "16"
+  ],
+  "sections": [
+   "428"
+  ],
+  "predictions": [
+   "PREDICTIONS_t259.md"
+  ],
+  "group": "aws",
+  "timeout": 14400
  }
 ]

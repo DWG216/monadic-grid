@@ -8,3 +8,12 @@ Prior knowledge, disclosed: t258 at 1000 sweeps (errors 0.4 to 0.9 on ln r; ln r
 - P3 (control): R(electric) < 0.2 at L = 8.
 - P4 (real, the aether): R(dyonic) < 0.2 at L = 8: the laws are suppressed with the electric label, as in Z3 confinement.
 - P5 (real): R(dyonic) <= R(electric) + 0.1 at L = 8.
+
+## Scoring (2026-11-30), t259_aws_results.log (68 minutes on the c7i.4xlarge)
+- P1 PASS: error on ln r1 at L = 8 is 0.176 (< 0.2).
+- P2 PASS: R(magnetic) = 1.06 at L = 8 (1.04 at L = 6).
+- P3 PASS: R(electric) = 0.14 at L = 8 (about +- 0.06; 0.01 at L = 6).
+- P4 PASS: R(dyonic) = -0.10 at L = 8 (about +- 0.1; -0.03 at L = 6).
+- P5 PASS: R(dyonic) = -0.10 <= R(electric) + 0.1 = 0.24.
+Read off: in SU(3) at beta 5.7 (boxes of 1.0 and 1.4 fm) the confined pattern found in Z3 holds: the magnetic label is free, the electric label and the laws are suppressed, and the laws at least as strongly as the electric label. ln r1 at L = 8 is -0.41 +- 0.18 (2.3 sigma from 0), a small residual cost of the magnetic twist in the 1.4 fm box or a fluctuation; at L = 6 it is consistent with 0.
+Cost: about 70 minutes of c7i.4xlarge (about $0.85).
