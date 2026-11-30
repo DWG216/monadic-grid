@@ -4131,5 +4131,34 @@
   ],
   "group": "slow",
   "timeout": 2400
+ },
+ {
+  "script": "scripts/current/t226_transform_place.py",
+  "args": [
+   "controls"
+  ],
+  "sections": [
+   "392"
+  ],
+  "predictions": [
+   "PREDICTIONS_t226.md"
+  ],
+  "group": "fast",
+  "timeout": 120
+ },
+ {
+  "script": "scripts/current/t226_transform_place.py",
+  "args": [
+   "46000",
+   "46010"
+  ],
+  "sections": [
+   "392"
+  ],
+  "predictions": [
+   "PREDICTIONS_t226.md"
+  ],
+  "group": "slow",
+  "timeout": 2400
  }
 ]

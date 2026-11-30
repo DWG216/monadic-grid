@@ -13,3 +13,10 @@ P3 [M, real test, the main one]: each family cloud's dimension is at most D_null
 Consequence fixed now: P2 and P3 pass, then the voices' own phases carry places on a set of the measured dimension. P2 fails, then a single voice carries no place: focus on one tone leaves its other phases unwritten, as Fourier uncertainty says of a pure tone, and place belongs to regions of the score written by many voices (bodies); the next test reads place from the joint record of a group.
 Disclosure: no runs of this design. Expectation before running, scored against: unattended tones barely turn (gain scales with p), so P2 is more likely to fail than pass.
 Gate: models of the theory of monads; public.
+
+## Scoring (2026-11-30), run 1 (t226_controls.log; t226_run1.log, run as t226_part_a.log and t226_part_b.log, joined)
+- P0 PASS: planted dimensions 1, 2, 3 return 1.06, 1.98, 3.24; planted fits exact (F = 1). Null: F median 0.788, 95th percentile 0.929; D_null 3.99.
+- P1 FAIL as worded: relative places fixed (to 1e-6) for 100% of pairs in 29 of 30 families, 98% in one (world 46000). The translation is exact mathematics; the misses are the fit landing on a different optimum for a few voices (the estimator, not the dynamics).
+- P2 FAIL: median F 0.774 to 0.808 in every world, at the null's median (0.788), never above its 95th percentile (0.929). A single voice's phases are not placed.
+- P3 FAIL: all three families at most 3.49 in 3 of 10 worlds (19 of 30 families). Read off: some families come out at 1.55 to 2.07, but with F at the null these are not places; most likely voices sharing a hub copy its phases (not checked).
+Verdict against the consequence fixed in advance: P2 fails, so a single voice carries no place. A focused voice is a pure tone, and by Fourier uncertainty a pure tone has no position: its other phases are unwritten. Place belongs to regions of the score written by many voices (bodies); the next test reads place from the joint record of a group.

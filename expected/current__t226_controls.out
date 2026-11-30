@@ -1,0 +1,1 @@
+controls {'planted_1': {'F_min': 1.0, 'D': 1.06}, 'planted_2': {'F_min': 1.0, 'D': 1.98}, 'planted_3': {'F_min': 1.0, 'D': 3.24}, 'null_F95': 0.929, 'null_F50': 0.788, 'D_null': 3.99}
