@@ -4411,5 +4411,17 @@
   ],
   "group": "slow",
   "timeout": 1800
+ },
+ {
+  "script": "scripts/current/t254_resolution.py",
+  "args": [],
+  "sections": [
+   "422"
+  ],
+  "predictions": [
+   "PREDICTIONS_t254.md"
+  ],
+  "group": "slow",
+  "timeout": 1800
  }
 ]
