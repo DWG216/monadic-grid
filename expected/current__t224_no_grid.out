@@ -1,0 +1,10 @@
+45000 {'C_med': 0.446, 'P1_maxerr': 1.0378867099092304e-08, 'n_cubic_locked': 45, 'min_cubic_R': 0.949, 'n_noncubic_locked': 34, 'sets_equal': True, 'h_cross_max': 0.0, 'h_distinct_within': 1}
+45001 {'C_med': 0.533, 'P1_maxerr': 5.410116798998388e-13, 'n_cubic_locked': 45, 'min_cubic_R': 0.948, 'n_noncubic_locked': 58, 'sets_equal': True, 'h_cross_max': 0.0, 'h_distinct_within': 1}
+45002 {'C_med': 0.759, 'P1_maxerr': 1.0235146064019318e-12, 'n_cubic_locked': 45, 'min_cubic_R': 0.949, 'n_noncubic_locked': 116, 'sets_equal': True, 'h_cross_max': 0.0, 'h_distinct_within': 1}
+45003 {'C_med': 0.456, 'P1_maxerr': 9.028009073652754e-08, 'n_cubic_locked': 45, 'min_cubic_R': 0.946, 'n_noncubic_locked': 66, 'sets_equal': True, 'h_cross_max': 0.0, 'h_distinct_within': 1}
+45004 {'C_med': 0.353, 'P1_maxerr': 0.01984365678606001, 'n_cubic_locked': 45, 'min_cubic_R': 0.95, 'n_noncubic_locked': 82, 'sets_equal': True, 'h_cross_max': 0.0, 'h_distinct_within': 1}
+45005 {'C_med': 0.475, 'P1_maxerr': 8.79296635503124e-13, 'n_cubic_locked': 45, 'min_cubic_R': 0.951, 'n_noncubic_locked': 102, 'sets_equal': True, 'h_cross_max': 0.0, 'h_distinct_within': 1}
+45006 {'C_med': 0.943, 'P1_maxerr': 0.054178936425044844, 'n_cubic_locked': 45, 'min_cubic_R': 0.93, 'n_noncubic_locked': 39, 'sets_equal': False, 'h_cross_max': 0.0, 'h_distinct_within': 5}
+45007 {'C_med': 0.494, 'P1_maxerr': 0.08686991279716183, 'n_cubic_locked': 45, 'min_cubic_R': 0.94, 'n_noncubic_locked': 63, 'sets_equal': False, 'h_cross_max': 0.0, 'h_distinct_within': 1}
+45008 {'C_med': 0.575, 'P1_maxerr': 6.382672168570025e-13, 'n_cubic_locked': 45, 'min_cubic_R': 0.942, 'n_noncubic_locked': 29, 'sets_equal': True, 'h_cross_max': 0.0, 'h_distinct_within': 1}
+45009 {'C_med': 0.398, 'P1_maxerr': 0.001200872824924426, 'n_cubic_locked': 45, 'min_cubic_R': 0.947, 'n_noncubic_locked': 70, 'sets_equal': True, 'h_cross_max': 0.0, 'h_distinct_within': 1}

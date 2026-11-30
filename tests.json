@@ -4101,5 +4101,20 @@
   ],
   "group": "slow",
   "timeout": 900
+ },
+ {
+  "script": "scripts/current/t224_no_grid.py",
+  "args": [
+   "45000",
+   "45010"
+  ],
+  "sections": [
+   "389"
+  ],
+  "predictions": [
+   "PREDICTIONS_t224.md"
+  ],
+  "group": "slow",
+  "timeout": 600
  }
 ]
