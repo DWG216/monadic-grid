@@ -258,3 +258,4 @@
 - t212: residual chords written by a cubic Delsarte fourfold. P1 pass (Favero-Kelly alpha reproduced: loop-5 + Fermat, 2^5 + 1 = 33); P2 fail (33 all written; 36, 48 none); P3 pass (39, 42, 45 none). t210's 'forced' claim withdrawn: two adjoined odd pairs close the 33 witness at level 66 (checked).
 - t213: closure at double the degree (two adjoined pairs, split, descent). P1 pass (33, reproduces Jumagulov), P2 pass (36, 42, 48 all close), P3 39, 45 all close; 192 closures verified independently. Post hoc without the cycle rule: all close except d = 25, 35, 40, 45.
 - t214: step-5 polygon chords (d = 25, 35, 40, 45) do not close by meetings at levels 2d to 5d with up to 2 (or 3) adjoined pairs; P1, P2 fail. Polygons are not meetings in this range.
+- t215: Fermat sixfolds. P1 pass (d = 17-24 all reached by classical rules); P2 fail (d = 44: 120 eight-tone chords in 6 Galois orbits not reached, none closes at 2d).

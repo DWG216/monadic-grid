@@ -3968,5 +3968,19 @@
   "group": "slow",
   "timeout": 600,
   "needs": "t213nc_res_40.json"
+ },
+ {
+  "script": "scripts/current/t215_sixfolds.py",
+  "args": [
+   "24"
+  ],
+  "sections": [
+   "380"
+  ],
+  "predictions": [
+   "PREDICTIONS_t215.md"
+  ],
+  "group": "slow",
+  "timeout": 600
  }
 ]

@@ -1,0 +1,9 @@
+n = 6, d = 17: balanced multisets 330; not reached by rules 0; closed at 2d 0; remaining 0
+n = 6, d = 18: balanced multisets 3413; not reached by rules 0; closed at 2d 0; remaining 0
+n = 6, d = 19: balanced multisets 495; not reached by rules 0; closed at 2d 0; remaining 0
+n = 6, d = 20: balanced multisets 4483; not reached by rules 0; closed at 2d 0; remaining 0
+n = 6, d = 21: balanced multisets 1915; not reached by rules 0; closed at 2d 0; remaining 0
+n = 6, d = 22: balanced multisets 3121; not reached by rules 0; closed at 2d 0; remaining 0
+n = 6, d = 23: balanced multisets 1001; not reached by rules 0; closed at 2d 0; remaining 0
+n = 6, d = 24: balanced multisets 11617; not reached by rules 0; closed at 2d 0; remaining 0
+n = 6, d = 44: balanced multisets 29610; not reached by rules 120; closed at 2d 0; remaining 120; e.g. [(1, 4, 5, 13, 33, 37, 41, 42), (1, 5, 8, 9, 33, 37, 41, 42), (1, 5, 9, 16, 29, 33, 41, 42)] (run separately, 2 min 10 s)
