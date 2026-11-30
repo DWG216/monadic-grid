@@ -13,7 +13,7 @@ P1 [M]: n_s within 2σ of Planck 2018 + BICEP/Keck, 0.9649 ± 0.0042.
 P2 [M]: n_s within 2σ of SPT-3G + Planck + ACT (CMB-SPA), 0.9679 ± 0.0033.
 P3 [report, expected to fail]: n_s against Planck + ACT + DESI (P-ACT-LB), 0.9743 ± 0.0034.
 P4 [M]: r below the current bound, r < 0.036.
-Consequence fixed now: P1, P2, P4 pass → the early Age is a conformal stage with the plateau tilt, consistent with the CMB-only data and in ~3σ tension with the DESI-boosted combinations, the same DESI data whose evolving dark energy the grid disputes. Future: r ≈ 0.004 is a target for LiteBIRD and CMB-S4.
+Consequence fixed now: P1, P2, P4 pass, then the early Age is a conformal stage with the plateau tilt, consistent with the CMB-only data and in ~3σ tension with the DESI-boosted combinations, the same DESI data whose evolving dark energy the grid disputes. Future: r ≈ 0.004 is a target for LiteBIRD and CMB-S4.
 Gate: statement about nature; public.
 
 ## Scoring (2026-11-28), run 1 (t200_run1.log)
