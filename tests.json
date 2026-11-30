@@ -4220,5 +4220,21 @@
   ],
   "group": "slow",
   "timeout": 2400
+ },
+ {
+  "script": "scripts/current/t231_phase_distinct.py",
+  "args": [
+   "49000",
+   "49005",
+   "1e-6,1e-3,0.1,0.3,1,3.141592653589793"
+  ],
+  "sections": [
+   "396"
+  ],
+  "predictions": [
+   "PREDICTIONS_t231.md"
+  ],
+  "group": "slow",
+  "timeout": 3600
  }
 ]

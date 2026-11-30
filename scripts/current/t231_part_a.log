@@ -1,0 +1,15 @@
+49000 {'e': 1e-06, 'distinct_start': 2.4153836055695876e-06, 'distinct_end': 1.814682775602705e-06, 'C_med': 0.1111, 'n_cubic_locked': 45}
+49000 {'e': 0.001, 'distinct_start': 0.0024153836058871114, 'distinct_end': 0.0018146653191024598, 'C_med': 0.1111, 'n_cubic_locked': 45}
+49000 {'e': 0.1, 'distinct_start': 0.24153836058870137, 'distinct_end': 0.1830208371007842, 'C_med': 0.1116, 'n_cubic_locked': 45}
+49001 {'e': 1e-06, 'distinct_start': 2.4153836055695876e-06, 'distinct_end': 1.8274472211032844e-06, 'C_med': 0.1111, 'n_cubic_locked': 45}
+49001 {'e': 0.001, 'distinct_start': 0.0024153836058871114, 'distinct_end': 0.0018275396346041362, 'C_med': 0.1111, 'n_cubic_locked': 45}
+49001 {'e': 0.1, 'distinct_start': 0.24153836058870137, 'distinct_end': 0.18583444788228576, 'C_med': 0.1116, 'n_cubic_locked': 45}
+49002 {'e': 1e-06, 'distinct_start': 2.4153836055695876e-06, 'distinct_end': 8.697076392394365e-07, 'C_med': 0.1111, 'n_cubic_locked': 45}
+49002 {'e': 0.001, 'distinct_start': 0.0024153836058871114, 'distinct_end': 0.0008697150356287153, 'C_med': 0.1111, 'n_cubic_locked': 45}
+49002 {'e': 0.1, 'distinct_start': 0.24153836058870137, 'distinct_end': 0.49975997905531244, 'C_med': 0.1115, 'n_cubic_locked': 45}
+49003 {'e': 1e-06, 'distinct_start': 2.4153836055695876e-06, 'distinct_end': 6.570370487679611e-07, 'C_med': 0.1111, 'n_cubic_locked': 45}
+49003 {'e': 0.001, 'distinct_start': 0.0024153836058871114, 'distinct_end': 0.0006570525804647787, 'C_med': 0.1111, 'n_cubic_locked': 45}
+49003 {'e': 0.1, 'distinct_start': 0.24153836058870137, 'distinct_end': 0.08181350511719643, 'C_med': 0.1112, 'n_cubic_locked': 45}
+49004 {'e': 1e-06, 'distinct_start': 2.4153836055695876e-06, 'distinct_end': 1.7549948836403928e-06, 'C_med': 0.1111, 'n_cubic_locked': 45}
+49004 {'e': 0.001, 'distinct_start': 0.0024153836058871114, 'distinct_end': 0.0017548971583494222, 'C_med': 0.1111, 'n_cubic_locked': 45}
+49004 {'e': 0.1, 'distinct_start': 0.24153836058870137, 'distinct_end': 0.17682652307665592, 'C_med': 0.1115, 'n_cubic_locked': 45}

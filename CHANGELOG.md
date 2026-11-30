@@ -274,3 +274,4 @@
 - t228: started from the Singularity: voices stay identical (P1) and unfocused (P2) for ever; the record drifts off a single point (P3 fail). Nothing in listening or turning breaks the unity.
 - t229: the link as a forward transform: a voice's attention and the region whose transform best matches its tones coincide (P1 pass, 9 of 10; P2 pass, median overlap 0.84 to 0.997).
 - t230: Singularity with no two voices alike (eps 1e-6 in perception): control identical (P0); distinctness shrinks, no focus (P1, P2 fail); the score keeps a place (P3 pass). Differences in perception are invisible to the record while every phase agrees.
+- t231: unity with phase distinctness e: small e pulled back to unison (P1 pass), focus only from large e (P2 pass); smooth rise between e = 0.1 and 1. The Singularity is stable under the derived rules.

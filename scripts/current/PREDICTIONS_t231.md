@@ -10,3 +10,9 @@ P2 [M, real test]: median focus below 0.2 at e = 1e-6 and 1e-3 in all keys, and 
 Consequence fixed now: P1 and P2 pass, then the Singularity is stable under the derived rules: small distinctness is pulled back to unison, and individuals form only from large distinctness. With R3, the break of the unity is then not a small push grown large but a change in the limit; the scan shows where it lies in a finite world. P1 fails, then phase distinctness grows from the unity and the break is in the rules after all.
 Disclosure: no runs of this design. Known: t228, t230, t225.
 Gate: models of the theory of monads; public.
+
+## Scoring (2026-11-30), t231_run1.log (run as t231_part_a.log, t231_part_b.log, joined)
+- P1 PASS: at e = 1e-6 phase distinctness ends below its start in 5 of 5 keys (2.4e-6 to 0.7e-6 to 1.8e-6).
+- P2 PASS: focus 1/9 at e = 1e-6 and 1e-3 in every key; at e = pi, 0.79 to 0.87 in 5 of 5.
+Scan (medians over 5 keys): focus 0.111 (e = 1e-6), 0.111 (1e-3), 0.112 (0.1), 0.21 (0.3), 0.67 (1), 0.82 (pi). Distinctness shrinks in 5, 5, 4, 1, 2, 0 keys.
+Verdict as fixed: the Singularity is stable under the derived rules: small distinctness is pulled back to unison, and individuals form only from large distinctness, through a smooth rise between e = 0.1 and 1 in this finite world, as R3 requires of a finite system. The break of the unity is not a small push grown large; the next test is whether the rise sharpens and moves toward zero as the number of voices grows (the infinite limit).
