@@ -292,3 +292,4 @@
 - t255: Z3 flux sectors by thermodynamic integration, L = 6 to 12 (local + AWS): confined phase clean (magnetic free, electric and dyonic zero within errors; P1, P4 pass); deconfined integration not reversible (P2, P5 fail, method); P3 fail as worded.
 - t256: snake algorithm for the deconfined Z3 phase, L = 6 to 12: area law ln r1/L^2 = -1.797 (0.07% spread), ln r2/ln r1 = 2.000; all five predictions pass (P5 by construction).
 - t257: discrete theta of Z3 on the measured ratios: each step frees one law direction in confinement (both law directions over p = 1, 2); P3 pass; P1, P2, P4 fail on a sign convention and on counting points instead of directions.
+- t258: first SU(3) flux-sector run (beta 5.7, L = 6, 8, 10): code validated (plaquette), but errors 0.4-0.9 on ln r leave the sectors undetermined; P1 pass, P2-P5 fail on statistics.
