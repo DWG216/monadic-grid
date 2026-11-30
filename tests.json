@@ -4033,5 +4033,16 @@
   ],
   "group": "slow",
   "timeout": 1500
+ },
+ {
+  "script": "scripts/current/t220_recheck44.py",
+  "sections": [
+   "385"
+  ],
+  "predictions": [
+   "PREDICTIONS_t220.md"
+  ],
+  "group": "slow",
+  "timeout": 600
  }
 ]

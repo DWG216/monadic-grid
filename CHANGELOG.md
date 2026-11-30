@@ -263,3 +263,4 @@
 - t217: d = 44 orbits not held by the Q(i, sqrt -11) sub-key (P1 fail, forced by counting) nor by Q(i) or Q(sqrt -11) alone (P2 pass); D_low 21-25. Post hoc: held by no mirror-free sub-key at all.
 - t218: d = 44 sixfold orbits have no Lefschetz pairing (P1 pass; P0 control pass): exceptional Hodge classes on degenerate CM abelian varieties; Markman's proved cases do not apply.
 - t219: sixfolds d = 25-32 all reached by classical rules (P1, P2 pass); d = 44 is the first sixfold frontier among degrees run.
+- t220: d = 44 sixfold frontier re-checked by independent code: 29,610 balanced (P1 pass), none of 120 decomposable or quasi-decomposable (P2 pass; run 1 had a checker bug, found and fixed, recorded); one-silent-tone-per-key shape fails (P3).

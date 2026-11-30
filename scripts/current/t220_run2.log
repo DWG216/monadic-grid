@@ -1,0 +1,4 @@
+P1 PASS (balanced eight-tone multisets at 44: 29610)
+frontier chords from the six orbits: 120
+P2 PASS (no frontier chord decomposable or quasi-decomposable)
+P3 FAIL (one tone silent in each key) [(3, 7, 11, 22, 27, 31, 32, 43), (1, 5, 13, 22, 24, 33, 37, 41), (5, 9, 16, 21, 22, 29, 33, 41)]
