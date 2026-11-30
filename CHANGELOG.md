@@ -251,3 +251,4 @@
 - t205: Fermat fourfold chord census, d = 3-24. P0 pass (Picard 7, 20, 37, 86). P1 fail as registered (pairs and pair + four-block miss chords for composite d); design fault: Shioda's 3 + 3 inductive structure omitted. Post hoc, unscored: with it, every balanced chord is reached.
 - t206: nested joins on Fermat varieties. n = 4, d = 25-36: P1 fail, chords not reached at d = 25, 32, 33, 35, 36 (first: d = 25, (1, 6, 11, 16, 20, 21)). n = 6, d = 3-16: P2 pass. Post hoc: missed chords at 25, 35 contain a full step-5 cycle (Hasse-Davenport type); at 33 none.
 - t207: equal-step cycle rule (Hasse-Davenport). P1 pass: gaps at d = 25, 32, 35 (and 40) close; P2 pass: d = 33 stays open. Remaining after the rule (d <= 40): 33, 36 (84 of 96 multisets), 39.
+- t208: residual chords d = 41-48. P1 pass (41, 43, 47 reached); P2 pass (residuals at 42, 45, 48 only, all divisible by 3). With t207: residual degrees up to 48 are exactly 33, 36, ..., 48.

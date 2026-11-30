@@ -3872,5 +3872,20 @@
   ],
   "group": "slow",
   "timeout": 900
+ },
+ {
+  "script": "scripts/current/t208_residual.py",
+  "args": [
+   "41",
+   "48"
+  ],
+  "sections": [
+   "372"
+  ],
+  "predictions": [
+   "PREDICTIONS_t208.md"
+  ],
+  "group": "slow",
+  "timeout": 1800
  }
 ]
