@@ -4363,5 +4363,17 @@
   ],
   "group": "fast",
   "timeout": 120
+ },
+ {
+  "script": "scripts/current/t250_golden_shells.py",
+  "args": [],
+  "sections": [
+   "418"
+  ],
+  "predictions": [
+   "PREDICTIONS_t250.md"
+  ],
+  "group": "slow",
+  "timeout": 900
  }
 ]

@@ -1,0 +1,2 @@
+rtol 1e-11: H(0) = -2.2361, max |H - H(0)| = 4.349e-04, relative to max scale sum 4.98e-09; highest shell reached log10|u_25|^2 = -1.2
+rtol 1e-13: H(0) = -2.2361, max |H - H(0)| = 2.035e-06, relative to max scale sum 2.69e-11; highest shell reached log10|u_25|^2 = -0.9

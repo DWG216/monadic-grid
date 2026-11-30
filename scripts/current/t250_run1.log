@@ -1,0 +1,8 @@
+P1 3D: z = a/c = -1.618034; energy drift 2.34e-09; second-invariant drift 1.94e-04
+P1 2D: z = a/c = 2.618034; energy drift 9.66e-12; second-invariant drift 1.93e-11
+3D: solver status 0, t reached 40.00; enstrophy max/initial 15930277.455 at t = 1.99; energy final/initial 0.0077; mean shell 1.50 to 2.23
+2D: solver status 0, t reached 40.00; enstrophy max/initial 1.000 at t = 0.00; energy final/initial 0.9999; mean shell 1.50 to 1.22
+P4: 3D mean shell 1.50 to 4.48 at the peak; 2D 1.50 to 0.94
+P5: shells above 10 at the 3D peak: helicity 7.014e+02, scale sum phi^n|u|^2 4.422e+03, ratio 0.1586
+spectrum at the 3D peak, log10 |u_n|^2: [-0.4, -0.3, -2.0, -0.8, -0.8, -1.5, -1.8, -1.2, -1.3, -1.3, -1.3, -1.5, -1.6, -1.7, -1.7, -1.7, -1.7, -1.8, -1.8, -1.9, -2.0, -2.0, -2.3, -2.9, -1.7, -2.1]
+SCORES  P1 False  P2 True  P3 True  P4 True  P5 False
