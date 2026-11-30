@@ -4375,5 +4375,17 @@
   ],
   "group": "slow",
   "timeout": 900
+ },
+ {
+  "script": "scripts/current/t251_lvalues.py",
+  "args": [],
+  "sections": [
+   "419"
+  ],
+  "predictions": [
+   "PREDICTIONS_t251.md"
+  ],
+  "group": "fast",
+  "timeout": 300
  }
 ]
