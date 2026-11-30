@@ -1,0 +1,7 @@
+golden step: order 8, determinant-1 part 4
+golden step + hand swap: order 16, determinant-1 part 8 (quaternions Q8: every element of order 4 squares to -1: True )
++ counting step: order 48, determinant-1 part 24 (SL(2,3) = binary tetrahedral 2T, centre {1, -1}: True )
+with the 9 shifts: affine group order 432 ; determinant-1 affine group (Hessian, ASL(2,3)) order 216
+GL(2,3) moves the 4 directions as 24 permutations (S4 = 24)
+in family coordinates: elements keeping laws as laws: 8 ; keeping each sign: 4
+9 points on every cubic of the Hesse pencil (Fermat included): True ; collinear triples: 12 ; lines through each point: {4}
