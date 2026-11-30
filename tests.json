@@ -4297,5 +4297,20 @@
   ],
   "group": "slow",
   "timeout": 3600
+ },
+ {
+  "script": "scripts/current/t243_ensembles.py",
+  "args": [
+   "54000",
+   "54010"
+  ],
+  "sections": [
+   "409"
+  ],
+  "predictions": [
+   "PREDICTIONS_t243.md"
+  ],
+  "group": "slow",
+  "timeout": 3600
  }
 ]

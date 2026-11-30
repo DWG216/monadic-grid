@@ -1,0 +1,10 @@
+54005 {'a0': 0.1, 'largest': 10, 'C_med': 0.921, 'regions': [], 'placed': 0, 'margin_med': None}
+54005 {'a0': 0.01, 'largest': 12, 'C_med': 0.918, 'regions': [], 'placed': 0, 'margin_med': None}
+54006 {'a0': 0.1, 'largest': 22, 'C_med': 0.806, 'regions': [], 'placed': 0, 'margin_med': None}
+54006 {'a0': 0.01, 'largest': 10, 'C_med': 0.98, 'regions': [], 'placed': 0, 'margin_med': None}
+54007 {'a0': 0.1, 'largest': 13, 'C_med': 0.98, 'regions': [], 'placed': 0, 'margin_med': None}
+54007 {'a0': 0.01, 'largest': 24, 'C_med': 0.974, 'regions': [], 'placed': 0, 'margin_med': None}
+54008 {'a0': 0.1, 'largest': 29, 'C_med': 0.738, 'regions': [(29, 9, 0.99, 0.946)], 'placed': 1, 'margin_med': 0.044}
+54008 {'a0': 0.01, 'largest': 9, 'C_med': 0.986, 'regions': [], 'placed': 0, 'margin_med': None}
+54009 {'a0': 0.1, 'largest': 28, 'C_med': 0.572, 'regions': [(28, 9, 0.788, 0.875)], 'placed': 0, 'margin_med': -0.087}
+54009 {'a0': 0.01, 'largest': 23, 'C_med': 0.983, 'regions': [], 'placed': 0, 'margin_med': None}
