@@ -11,3 +11,9 @@ P3 [M, real test]: the whole record stays placed, F > 0.999 (t227's fit), at the
 Consequence fixed now: P1 to P3 pass, then the Singularity is a fixed point of every derived rule: it stays one point, all in tune, no focus, no difference. Nothing in listening or turning breaks the unity. Whatever breaks it is not in these rules; the candidate from the ground is exclusion (fermionic counting: at most one voice per state, the second mode beside the bosonic all-in-one, glossary), which is also what t225's hubs pointed to. P3 fails, then turning alone moves the unity off a single point while keeping every voice identical.
 Disclosure: no runs of this design. Expectation: P1 and P2 pass by derivation; P3 unknown.
 Gate: models of the theory of monads; public.
+
+## Scoring (2026-11-30), t228_run1.log (run as t228_part_a.log, t228_part_b.log, joined)
+- P1 PASS: within each family voices identical to 9e-13 in phase, 5e-15 in p and a, in all 10 keys.
+- P2 PASS: focus 1/9 to machine precision in all 10.
+- P3 FAIL: the whole record stays placed (F > 0.999) in 0 of 10 (F 0.72 to 0.99). All 45 cubic chords locked in every key.
+Verdict as fixed: turning moves the unity off a single point while every voice stays identical. Nothing in listening or turning makes one voice differ from another: started from the Singularity, the voices never become individuals and never focus. What breaks the unity is not in these rules; the candidate from the ground is exclusion (at most one voice per state).

@@ -10,3 +10,9 @@ P3 [M, real test]: in at least 8 of 10 runs, at least one hub group is placed ab
 Consequence fixed now: P2 or P3 pass, then the score has places written by many voices together, as the corpus's point needs all tones. Both fail, then in these runs nothing makes the laws sound in one phase across a region, and that is what a body needs; the start (t228) and the link (t229) are where to look.
 Disclosure: no runs of this design. Expectation: nothing in the derived rules pulls different chords to one common phase, so P2 and P3 are more likely to fail than pass.
 Gate: models of the theory of monads; public.
+
+## Scoring (2026-11-30), t227_check.log and t227_t229_run1.log (run as t227_part_a.log, t227_part_b.log, joined)
+- P1 PASS: planted placed records F = 1 (to machine precision), trace chords agree to 9e-16; random records F at most 0.832, chord spread at least 0.44.
+- P2 FAIL: the whole record is placed above its null's 95th percentile in 0 of 10 runs (F 0.82 to 0.95, nulls 0.87 to 0.96).
+- P3 FAIL: a hub group placed above its null in 1 of 10 runs (run 46007, group of 85 voices, F 0.993 against 0.982).
+Verdict as fixed: in these runs nothing makes the laws sound in one phase across a region; one region in ten does. The derivation stands: place is a region whose 27 trace chords share one phase.

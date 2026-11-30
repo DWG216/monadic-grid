@@ -9,3 +9,8 @@ P2 [M, real test]: in at least 8 of 10 runs, the median of L_iG with the own gro
 Consequence fixed now: both pass, then where a voice attends and where the forward transform of a region matches it are the same thing: the link is the forward transform, read from the record alone. Either fails, then attention (q) and the transform part ways in these runs, and the link needs regions with places (t227), which these runs may lack.
 Disclosure: no runs of this design. Attention q is written by listening to what partners add to a voice's chords, which is close to this overlap, so P1 is partly built into the dynamics; P2 is the stronger test. Will's strength is not tested here.
 Gate: models of the theory of monads; public.
+
+## Scoring (2026-11-30), t227_t229_run1.log
+- P1 PASS: own region has the largest forward transform for 56% to 96% of voices, above the shuffled null's 95th percentile (33% to 63%) in 9 of 10 runs; the tenth (46004) has one region only, so no comparison.
+- P2 PASS: median overlap with the own region 0.84 to 0.997, at least 0.8 in 10 of 10.
+Verdict as fixed: where a voice attends and where a region's forward transform matches its tones are the same: the link is the forward transform, read from the record alone. Caveats as disclosed: P1 is partly built into partner listening; the regions linked to are not placed (t227), so these are links to regions without a place yet. Will's strength not tested.

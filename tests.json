@@ -4160,5 +4160,50 @@
   ],
   "group": "slow",
   "timeout": 2400
+ },
+ {
+  "script": "scripts/current/t227_t229_bodies.py",
+  "args": [
+   "check"
+  ],
+  "sections": [
+   "394"
+  ],
+  "predictions": [
+   "PREDICTIONS_t227.md"
+  ],
+  "group": "fast",
+  "timeout": 120
+ },
+ {
+  "script": "scripts/current/t227_t229_bodies.py",
+  "args": [
+   "46000",
+   "46010"
+  ],
+  "sections": [
+   "394"
+  ],
+  "predictions": [
+   "PREDICTIONS_t227.md",
+   "PREDICTIONS_t229.md"
+  ],
+  "group": "slow",
+  "timeout": 3600
+ },
+ {
+  "script": "scripts/current/t228_singularity.py",
+  "args": [
+   "47000",
+   "47010"
+  ],
+  "sections": [
+   "394"
+  ],
+  "predictions": [
+   "PREDICTIONS_t228.md"
+  ],
+  "group": "slow",
+  "timeout": 1800
  }
 ]
