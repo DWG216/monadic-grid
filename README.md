@@ -4,6 +4,8 @@ The monadic grid derives quantum mechanics and gravity from one record, and the 
 
 Paper: `paper/monadic_grid.pdf` ("QM and GR from one record: The Monadic Grid"). DOI: [10.5281/zenodo.24484068](https://doi.org/10.5281/zenodo.24484068).
 
+Mathematics paper: "The Aether and the Mathematical Frontier" (thirteen theorems on the aether, E6's cubic, the Hesse configuration and the Fermat cubic; the Millennium problems in the grid's shorthand). DOI: [10.5281/zenodo.24679976](https://doi.org/10.5281/zenodo.24679976). Its computational checks are tests t223 and t227 to t241 in `scripts/current`.
+
 ## Why read this: what it solves
 
 | Long-standing problem | What the grid does | Scripts |
