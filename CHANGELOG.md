@@ -282,3 +282,4 @@
 - t243: lower starting capacity made focus faster and ensembles smaller (P1, P2 fail; P3 pass); at capacity 0.1 full bodies of 27 or more form in 5 of 10 keys, 3 placed.
 - t244: ensemble unison: full bodies of 27 or more, all placed, in 10 of 10 keys (P1, P2 pass; control 4 of 10); read off: no voice focuses (1/9 throughout).
 - t247: Z3 flux sectors pilot: phases separate as expected; P1, P2 fail on sampling (L = 6 too correlated; deconfined twist never accepted); P3 pass (dyonic directions suppressed in the confined phase). Fixes for the full runs: longer chains, reweighted twist updates.
+- t248: cube sums on the aether: CM by w on the Fermat flexes is the counting step T (P1-P3 pass); Galois twist is T^-1 for the registered generator (P4 fail as worded); search finds all six primes 4,7,8 mod 9 below 60 but also 2 = 1+1 (P5 fail, premise error).

@@ -4339,5 +4339,17 @@
   ],
   "group": "slow",
   "timeout": 1200
+ },
+ {
+  "script": "scripts/current/t248_cube_sums.py",
+  "args": [],
+  "sections": [
+   "415"
+  ],
+  "predictions": [
+   "PREDICTIONS_t248.md"
+  ],
+  "group": "fast",
+  "timeout": 120
  }
 ]

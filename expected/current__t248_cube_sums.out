@@ -1,0 +1,17 @@
+flexes on the cubic: True ; collinear triples: 12 (AG(2,3) has 12)
+coordinates are a bijection onto F3^2: True
+P1: W affine on the plane: True ; order 3 ; fixed flexes [(2, 0), (2, 1), (2, 2)] ; (L-1)^2 = 0: True ; L != 1: True
+P2: L = [[2, 1], [2, 0]] det 1 ; conjugate in SL(2,3) to T: True , to T^-1: False
+P3: the coordinate lines x=0, y=0, z=0 are parallel lines of the plane: True ; W fixes direction [(np.int64(1), np.int64(2))] ; coordinate-triangle direction [(np.int64(1), np.int64(2))]
+twisted flexes on X^3+Y^3=17Z^3: True
+P4: Galois sigma (c to wc) on the twist: {(0, 0): (0, 1), (0, 1): (0, 2), (0, 2): (0, 0), (1, 0): (1, 2), (1, 1): (1, 0), (1, 2): (1, 1), (2, 0): (2, 0), (2, 1): (2, 1), (2, 2): (2, 2)}
+    W on the Fermat flexes:           {(0, 0): (0, 2), (0, 1): (0, 0), (0, 2): (0, 1), (1, 0): (1, 1), (1, 1): (1, 2), (1, 2): (1, 0), (2, 0): (2, 0), (2, 1): (2, 1), (2, 2): (2, 2)}
+    sigma equals W: False ; sigma equals W^-1: True
+  p = 7 ( 7 mod 9): -1^3 + 2^3 = 7 * 1^3
+  p = 13 ( 4 mod 9): 2^3 + 7^3 = 13 * 3^3
+  p = 17 ( 8 mod 9): -1^3 + 18^3 = 17 * 7^3
+  p = 31 ( 4 mod 9): -65^3 + 137^3 = 31 * 42^3
+  p = 43 ( 7 mod 9): 1^3 + 7^3 = 43 * 2^3
+  p = 53 ( 8 mod 9): -1819^3 + 1872^3 = 53 * 217^3
+  p = 2, 5 mod 9: {2: (1, 1, 1), 5: None, 11: None, 23: None, 29: None, 41: None}
+SCORES  P1 True  P2 True  P3 True  P4 False  P5 False

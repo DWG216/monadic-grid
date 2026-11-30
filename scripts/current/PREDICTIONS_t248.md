@@ -10,3 +10,11 @@ Setting: the 9 flexes of x^3 + y^3 + z^3 = 0 are the aether plane (t238). W = th
 - P4 (exact): for the twist X^3 + Y^3 = pZ^3 (p = 17), the Galois element sending p^(1/3) to w p^(1/3) (over Q(w)) permutes its 9 flexes by the same permutation as W, under the labelling of flexes by (which coordinate is zero, which cube root).
 - P5 (computed): a direct search a^3 + b^3 = p c^3 with |a|, |b|, c <= 3000 finds a representation for at least 5 of the 6 primes 7, 13, 17, 31, 43, 53 (all = 4, 7, 8 mod 9), and finds none for the primes 2, 5, 11, 23, 29, 41 (= 2, 5 mod 9; none can exist).
 Reading registered in advance: if P1 to P4 hold, the cube-sum problem's descent operator (1 - w) is the aether's counting step, and the twist by p is that step acting through Galois; the division boundary lives on the fixed line of the counting step, the electric label in the t246 dictionary.
+
+## Scoring (2026-11-30), t248_run1.log
+- P1 PASS: W is affine on the plane, order 3, fixes exactly the three flexes on z = 0, linear part L = [[2,1],[2,0]] with (L - 1)^2 = 0 and L != 1.
+- P2 PASS: L has determinant 1 and is conjugate in SL(2,3) to T (not to T^-1).
+- P3 PASS: the lines x = 0, y = 0, z = 0 are three parallel lines of the plane, and W fixes exactly their direction.
+- P4 FAIL as worded: the Galois element p^(1/3) to w p^(1/3) acts on the twisted flexes as W^-1, not W (same fixed line, inverse step); the other generator (to w^2 p^(1/3)) gives W. The registration fixed the generator, so it fails.
+- P5 FAIL as worded, premise error: the search found all six primes 4, 7, 8 mod 9 (7, 13, 17, 31, 43, 53; 53 needs 1872^3 - 1819^3 = 53 * 217^3), and none of 5, 11, 23, 29, 41, but it found 2 = 1^3 + 1^3. Sylvester's exclusion is for primes p = 2, 5 mod 9 other than 2 (the point comes from torsion); I listed 2 wrongly.
+Read off: the descent operator 1 - w of the cube-sum problem is the aether's counting step: it fixes one line (the coordinate triangle direction, where the lambda-torsion and the division boundary live) and cycles the other label and both laws; cubic twisting by p is the same step acting through Galois.
