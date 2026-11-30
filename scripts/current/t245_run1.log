@@ -1,0 +1,11 @@
+chords 2925 laws 45 others 2880
+(i) smallest |sum of weights| over non-law chords: 1.414214  (squared 2.0 )
+(ii) distinct hyperplanes of keys on which some non-law chord stands still: 531
+(iii) non-law chords neutral under the centre (sum in the root lattice): 936  charged: 1944
+(iv) share of unit keys with gap below 0.001: 0.3417  (ratio to eps: 341.65)
+(iv) share of unit keys with gap below 0.003: 0.7441  (ratio to eps: 248.03)
+(iv) share of unit keys with gap below 0.01: 0.9981  (ratio to eps: 99.81)
+(iv) share of unit keys with gap below 0.03: 1.0000  (ratio to eps: 33.33)
+(iv) median gap over unit keys: 0.0016
+(v) E6 roots found: 72 ; non-law chords at the minimum: 1080 ; all of them sum to a root: True
+(v) squared lengths of non-law sums that occur: [2.0, 4.0, 6.0]
