@@ -17,3 +17,7 @@ Gate: models of the theory of monads; public.
 - P3 PASS: median focus at least 0.5 in 8 of 10 (0.33 to 0.97).
 Read off: wherever chord unison forms regions, they have a place: 13 of 14 regions placed (F 0.95 to 0.999 against nulls 0.86 to 0.97), against 1 of 36 regions with exclusion only. In 4 keys partners did not gather into regions of 10 or more.
 Verdict against the consequence fixed in advance: P1 passes and P2 fails on the keys with no regions. Where the score forms regions, chord unison gives them a place: bodies with a place from the record's own ascent applied to chords. What remains is why regions do not form in some keys.
+
+## Post hoc (labelled; t242_posthoc.py, t242_posthoc.log): why some keys form no regions
+Keys with no region of 10 (53003, 53004, 53006, 53008): attention splits into many small ensembles, the largest drawing 5 to 9 voices; effective partners 2.1 to 2.5; focus 0.84 to 0.97. Keys with regions (53000, 53005): one or more voices draw 20 to 38. Small ensembles of 5 to 9 are placed in 4 of 26 (they hold too few of the 27 tones to fix a place, as in t234); in 53005, 7 of 11 small ensembles are placed. The key's spread of frequencies is the same in both (0.14 to 0.15). Seen in these six keys only: fragmentation goes with fast, high focus.
+A full body holds all 27 tones, one voice each under exclusion, so its natural size is 27 voices, not the 10 used as the region threshold.
