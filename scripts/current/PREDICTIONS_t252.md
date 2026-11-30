@@ -8,3 +8,11 @@ Prior knowledge, disclosed: t249 (rational side = torsion only, s = 1) and t251 
 - P3 (real, the aether): for p = 2 mod 3, w lies in S'(p) exactly when p = 8 mod 9: the unit of the counting step carries the rank.
 - P4 (real): for p = 4, 7 mod 9 (p = 1 mod 3, rank 1), S'(p) has order 3, and its generator is never w itself.
 Reading registered in advance: the rank of x^3 + y^3 = p lives on the Q(w) side; where p is inert it is carried by w, the counting step's unit.
+
+## Scoring (2026-11-30), t252_run1.log + t252_run1b.log (76 primes, 5 <= p < 400)
+Implementation note: the first launch used (pi pibar^2)^2 without reducing mod cubes, so its p-adic test for that class was not run on a cube-free form (groups came out unclosed); it was stopped after p = 71, kept as t252_run0_aborted.log, and the candidates were replaced by cube-free representatives w^i pi^j pibar^(2j mod 3) before the scored run. The run hit its time limit after p = 367; the last five primes were run separately (t252_run1b.log). Every S'(p) is closed under products.
+- P1 PASS: alpha = 1 passes every local test for every p.
+- P2 FAIL: s' equals the analytic rank for 71 of 76 primes; the five exceptions are exactly the primes = 1 mod 9 with L(1) != 0 (73, 109, 181, 199, 307), where s' = 2 but the rank is 0.
+- P3 PASS: for p = 2 mod 3, w lies in S'(p) exactly when p = 8 mod 9 (every 8 mod 9 prime yes; every 2, 5 mod 9 prime no).
+- P4 PASS: for p = 4, 7 mod 9, S'(p) has order 3 and its generator always involves pi pibar^2 (never w alone).
+Read off (post hoc, labelled): the five P2 exceptions are where Sha[phi] has order 9. t251 found 9 L p^(1/3)/Omega0 = 3^4 for exactly these primes against 3^2 elsewhere: the extra 3^2 on the analytic side is the order-9 Sha found here on the descent side. The two sides agree on all 76 primes. Correction to t251's scoring note: the count is 76 primes (5 <= p < 400), not 78.

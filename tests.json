@@ -4387,5 +4387,17 @@
   ],
   "group": "fast",
   "timeout": 300
+ },
+ {
+  "script": "scripts/current/t252_kw_descent.py",
+  "args": [],
+  "sections": [
+   "420"
+  ],
+  "predictions": [
+   "PREDICTIONS_t252.md"
+  ],
+  "group": "slow",
+  "timeout": 1800
  }
 ]

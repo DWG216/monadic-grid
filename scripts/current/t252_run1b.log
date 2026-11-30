@@ -1,0 +1,8 @@
+p 373 (4 mod 9): S' = [(0, 0), (1, 1), (2, 2)]  s' = 1  analytic rank 1  closed True  first failing prime per candidate {(0, 0): None, (0, 1): 3, (0, 2): 3, (1, 0): 3, (1, 1): None, (1, 2): 3, (2, 0): 3, (2, 1): 3, (2, 2): None}
+p 379 (1 mod 9): S' = [(0, 0), (0, 1), (0, 2), (1, 0), (1, 1), (1, 2), (2, 0), (2, 1), (2, 2)]  s' = 2  analytic rank 2  closed True  first failing prime per candidate {(0, 0): None, (0, 1): None, (0, 2): None, (1, 0): None, (1, 1): None, (1, 2): None, (2, 0): None, (2, 1): None, (2, 2): None}
+p 383 (5 mod 9): S' = [(0, 0)]  s' = 0  analytic rank 0  closed True  first failing prime per candidate {(0, 0): None, (1, 0): 3, (2, 0): 3}
+p 389 (2 mod 9): S' = [(0, 0)]  s' = 0  analytic rank 0  closed True  first failing prime per candidate {(0, 0): None, (1, 0): 3, (2, 0): 3}
+p 397 (1 mod 9): S' = [(0, 0), (0, 1), (0, 2), (1, 0), (1, 1), (1, 2), (2, 0), (2, 1), (2, 2)]  s' = 2  analytic rank 2  closed True  first failing prime per candidate {(0, 0): None, (0, 1): None, (0, 2): None, (1, 0): None, (1, 1): None, (1, 2): None, (2, 0): None, (2, 1): None, (2, 2): None}
+mismatches s' vs rank: []
+tree cap hits: 28
+SCORES  P1 True  P2 True  P3 True  P4 True
