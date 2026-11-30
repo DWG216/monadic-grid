@@ -278,3 +278,4 @@
 - t232: break threshold against number of voices: decreases as registered (P1, P2 pass), explained post hoc by a confound (start spread grows with M); scaled by spread, the threshold stays near 0.2. The unity does not break of itself as voices grow.
 - t234: the climb from the balanced zero runs (P1 pass, 10 of 10); no place, whole or regional (P2, P3 fail): focused regions sound too few tones to fix a place.
 - t235: exclusion (blocking 1 - n) within regions: regions spread over about five times more tones (P1 pass, up to 18 of 27); places in 1 of 10 (P2 fail); focus weaker (P3 fail, 6 of 10).
+- t242: chord unison (the record's ascent applied to a voice's chords together): regions placed in 5 of 10 keys (P1 pass; 13 of 14 regions placed where regions form, against 1 of 36 without); P2 fail (4 keys formed no regions); P3 pass.

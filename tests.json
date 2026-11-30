@@ -4282,5 +4282,20 @@
   ],
   "group": "slow",
   "timeout": 3600
+ },
+ {
+  "script": "scripts/current/t242_chord_unison.py",
+  "args": [
+   "53000",
+   "53010"
+  ],
+  "sections": [
+   "408"
+  ],
+  "predictions": [
+   "PREDICTIONS_t242.md"
+  ],
+  "group": "slow",
+  "timeout": 3600
  }
 ]

@@ -10,3 +10,10 @@ P3 [M, real test]: with chord unison, median focus at least 0.5 in at least 6 of
 Consequence fixed now: P1 and P2 pass, then the score writes bodies with a place by the record's own ascent applied to chords: place is derived from the ground, and the frequency catalogue has its first entries. P2 passes and P1 fails, then chord unison moves regions toward a place without reaching it in 600 beats. P2 fails, then chord unison does not bring a region's chords together, and the missing piece is elsewhere.
 Disclosure: no runs of this design. Known: t227, t234, t235.
 Gate: models of the theory of monads; public.
+
+## Scoring (2026-11-30), t242_run1.log (run as t242_part_a.log, t242_part_b.log, joined)
+- P1 PASS: with chord unison a region is placed above its null in 5 of 10 keys (53000: 4 of 4 regions; 53002: 1 of 1; 53005: 4 of 4; 53007: 1 of 1; 53009: 3 of 3). Exclusion only: 1 of 10 keys.
+- P2 FAIL: the median margin is larger with chord unison in 6 of 10 keys; in the other 4 (53003, 53004, 53006, 53008) chord unison formed no region of 10 or more voices, so there is nothing to compare.
+- P3 PASS: median focus at least 0.5 in 8 of 10 (0.33 to 0.97).
+Read off: wherever chord unison forms regions, they have a place: 13 of 14 regions placed (F 0.95 to 0.999 against nulls 0.86 to 0.97), against 1 of 36 regions with exclusion only. In 4 keys partners did not gather into regions of 10 or more.
+Verdict against the consequence fixed in advance: P1 passes and P2 fails on the keys with no regions. Where the score forms regions, chord unison gives them a place: bodies with a place from the record's own ascent applied to chords. What remains is why regions do not form in some keys.
