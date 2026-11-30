@@ -1,0 +1,7 @@
+12 lines of AG(2,3) = rows + columns + determinant chords: True 12
+resonant (weights sum 0) lines per direction: {(0, 1): np.int64(0), (1, 0): np.int64(0), (1, 1): np.int64(3), (1, 2): np.int64(3)}
+identifications with hand swap (Frobenius) = 3 <-> 3bar (transpose): 4
+ golden step on directions (rows (0,1), columns (1,0), laws (1,1), (1,2)): {(0, 1): (1, 1), (1, 0): (1, 2), (1, 1): (1, 0), (1, 2): (0, 1)}  two steps (phi^2 = i): {(0, 1): (1, 0), (1, 0): (0, 1), (1, 1): (1, 2), (1, 2): (1, 1)}
+ golden step on directions (rows (0,1), columns (1,0), laws (1,1), (1,2)): {(0, 1): (1, 1), (1, 0): (1, 2), (1, 1): (1, 0), (1, 2): (0, 1)}  two steps (phi^2 = i): {(0, 1): (1, 0), (1, 0): (0, 1), (1, 1): (1, 2), (1, 2): (1, 1)}
+ golden step on directions (rows (0,1), columns (1,0), laws (1,1), (1,2)): {(0, 1): (1, 2), (1, 0): (1, 1), (1, 1): (0, 1), (1, 2): (1, 0)}  two steps (phi^2 = i): {(0, 1): (1, 0), (1, 0): (0, 1), (1, 1): (1, 2), (1, 2): (1, 1)}
+ golden step on directions (rows (0,1), columns (1,0), laws (1,1), (1,2)): {(0, 1): (1, 2), (1, 0): (1, 1), (1, 1): (0, 1), (1, 2): (1, 0)}  two steps (phi^2 = i): {(0, 1): (1, 0), (1, 0): (0, 1), (1, 1): (1, 2), (1, 2): (1, 1)}
