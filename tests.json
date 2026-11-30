@@ -3938,5 +3938,20 @@
   "group": "quick",
   "timeout": 600,
   "needs": "t209_residuals_*.json"
+ },
+ {
+  "script": "scripts/current/t213_double_closure.py",
+  "args": [
+   "33"
+  ],
+  "sections": [
+   "378"
+  ],
+  "predictions": [
+   "PREDICTIONS_t213.md"
+  ],
+  "group": "quick",
+  "timeout": 300,
+  "needs": "t209_residuals_*.json; run for 33 36 39 42 45 48"
  }
 ]
