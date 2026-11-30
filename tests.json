@@ -4267,5 +4267,20 @@
   ],
   "group": "slow",
   "timeout": 2400
+ },
+ {
+  "script": "scripts/current/t235_exclusion.py",
+  "args": [
+   "52000",
+   "52010"
+  ],
+  "sections": [
+   "400"
+  ],
+  "predictions": [
+   "PREDICTIONS_t235.md"
+  ],
+  "group": "slow",
+  "timeout": 3600
  }
 ]

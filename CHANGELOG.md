@@ -277,3 +277,4 @@
 - t231: unity with phase distinctness e: small e pulled back to unison (P1 pass), focus only from large e (P2 pass); smooth rise between e = 0.1 and 1. The Singularity is stable under the derived rules.
 - t232: break threshold against number of voices: decreases as registered (P1, P2 pass), explained post hoc by a confound (start spread grows with M); scaled by spread, the threshold stays near 0.2. The unity does not break of itself as voices grow.
 - t234: the climb from the balanced zero runs (P1 pass, 10 of 10); no place, whole or regional (P2, P3 fail): focused regions sound too few tones to fix a place.
+- t235: exclusion (blocking 1 - n) within regions: regions spread over about five times more tones (P1 pass, up to 18 of 27); places in 1 of 10 (P2 fail); focus weaker (P3 fail, 6 of 10).
