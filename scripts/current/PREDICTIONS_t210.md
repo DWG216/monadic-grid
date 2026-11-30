@@ -15,3 +15,10 @@ P4 [report]: for each d, how many are reached at k = 2, at k = 3, and how (pair,
 Consequence fixed now: P2 and P3 pass, then every residual chord to d = 48 is algebraic by a known construction (pull back, reach, push forward), and the frontier closes in this range by one principle: the partner is a tone of a larger key. A fail is kept as scored, with the chords that remain.
 Disclosure: for (b), no computation done and no pulled-back chord examined.
 Gate: mathematics; public.
+
+## Scoring (2026-11-29), run 1 (t210_run1.log)
+- P1 FAIL, as predicted: δ_ℓ = 0.03536 turn; nearest k/m with m ≤ 27 is 1/27, off 0.0017 turn. The Koide chord and the three-cycle share form only.
+- P2 FAIL: none of the 28 residual chords at d = 33, 39, 42, 45 is reached at d′ = 2d (nor at 3d).
+- P3 FAIL: none of the 164 at d = 36, 48 is reached at 2d or 3d.
+Design fault, recorded: the failure of (b) was forced and could have been seen before registering. A pulled-back chord has every tone divisible by k; a mediator u not divisible by k makes S + (u) sum to something not divisible by k, so it can never be balanced at kd; and every equal-step cycle the rule can use inside the image needs m dividing d, with a replacement that stays in the image. So the rules on the pulled-back chord are the same rules as on the original: a larger key of the same Fermat family adds no partner. The registration's claim of "new mediator tones" was wrong.
+Verdict: (a) syntactic match only; (b) a partner cannot come from a larger key of the same family. It has to come from outside the family's own combinatorics (other cycles, as for Weil classes).

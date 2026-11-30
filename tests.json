@@ -3902,5 +3902,17 @@
   "group": "quick",
   "timeout": 120,
   "needs": "t209_residuals_*.json from the compute step"
+ },
+ {
+  "script": "scripts/current/t210_partner.py",
+  "sections": [
+   "374"
+  ],
+  "predictions": [
+   "PREDICTIONS_t210.md"
+  ],
+  "group": "slow",
+  "timeout": 900,
+  "needs": "t209_residuals_*.json"
  }
 ]
