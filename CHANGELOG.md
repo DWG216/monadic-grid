@@ -254,3 +254,4 @@
 - t208: residual chords d = 41-48. P1 pass (41, 43, 47 reached); P2 pass (residuals at 42, 45, 48 only, all divisible by 3). With t207: residual degrees up to 48 are exactly 33, 36, ..., 48.
 - t209: residual-chord structure, d = 33-48. P1 fail (held by a mirror-free sub-key in the registered form only at 33, 39, 42); P2 pass (every residual chord balanced only jointly); P3 fail (rule mis-written). Post hoc: all residual chords held mod some divisor of d (12, 15, 24).
 - t210: (a) Koide phase is not a finite-key tone (0.0354 turn; P1 fail as predicted): syntactic match only. (b) Pull-back to 2d, 3d reaches none of the residual chords (P2, P3 fail); design fault: forced by divisibility, the image closes on itself.
+- t211: residual chords as CM pieces. P1 pass (none covered by the dim <= 5 theorem; needed dimension at least 7 to 25); P2 pass (33, 39 meet Q(zeta_33), Q(zeta_39)). Label 'degenerate' in the log means non-primitive CM type only.

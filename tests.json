@@ -3914,5 +3914,17 @@
   "group": "slow",
   "timeout": 900,
   "needs": "t209_residuals_*.json"
+ },
+ {
+  "script": "scripts/current/t211_cm_pieces.py",
+  "sections": [
+   "375"
+  ],
+  "predictions": [
+   "PREDICTIONS_t211.md"
+  ],
+  "group": "quick",
+  "timeout": 600,
+  "needs": "t209_residuals_*.json"
  }
 ]
