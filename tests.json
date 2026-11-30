@@ -4327,5 +4327,17 @@
   ],
   "group": "slow",
   "timeout": 3600
+ },
+ {
+  "script": "scripts/current/t247_flux_sectors.py",
+  "args": [],
+  "sections": [
+   "414"
+  ],
+  "predictions": [
+   "PREDICTIONS_t247.md"
+  ],
+  "group": "slow",
+  "timeout": 1200
  }
 ]

@@ -10,3 +10,10 @@ P3 [M, real test, the aether's laws]: at beta = 0.4 and L = 6, both dyonic direc
 Consequence fixed now: P1 and P2 pass, then the method is sound and the full runs (larger L, SU(3)) go to the rented machine. P3 passes, then in the confining phase the gap holds on three of the aether's four directions, everything but the condensing label.
 Disclosure: no runs of this design; the phase structure of Z_N lattice gauge theory is known (confinement at strong coupling).
 Gate: public.
+
+## Scoring (2026-11-30), t247_run1.log
+R values (value, block error): beta 0.4, L 4: electric 0.057 (0.074), magnetic 0.939 (0.097), dyonic (1,1) 0.000 (0.025), (1,2) -0.024 (0.057); L 6: electric -0.029 (0.069), magnetic 0.571 (0.248), dyonic (1,1) 0.026 (0.081), (1,2) 0.166 (0.145). beta 1.2, L 4 and 6: electric 1.000, magnetic 0, both dyonic 0 (the twist never left (0,0)).
+- P1 FAIL as worded: electric small and falling (0.057 to -0.029), but magnetic at L = 6 is 0.571 with error 0.248, below 0.8; the twist samples at L = 6 are too correlated (the shares of m = 1 are 0.06 to 0.09 against 0.11 expected).
+- P2 FAIL as worded: electric 1.000 at both L and magnetic 0 at L = 6, but 0 at L = 4 too, so "below its L = 4 value" cannot hold: in the deconfined phase the twist is never accepted, so its cost is not measured, only bounded.
+- P3 PASS as worded: both dyonic directions below 0.2 at beta 0.4, L 6 (0.026, 0.166), with large errors.
+Read off: the method separates the phases as expected (confined: electric and dyonic suppressed, magnetic near free; deconfined: the reverse), but the twist sampling is too weak for numbers: at L = 6 it needs many more sweeps, and in the deconfined phase a reweighted or multicanonical twist update. Those are the changes for the full runs on the rented machine.

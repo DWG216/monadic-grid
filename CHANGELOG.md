@@ -281,3 +281,4 @@
 - t242: chord unison (the record's ascent applied to a voice's chords together): regions placed in 5 of 10 keys (P1 pass; 13 of 14 regions placed where regions form, against 1 of 36 without); P2 fail (4 keys formed no regions); P3 pass.
 - t243: lower starting capacity made focus faster and ensembles smaller (P1, P2 fail; P3 pass); at capacity 0.1 full bodies of 27 or more form in 5 of 10 keys, 3 placed.
 - t244: ensemble unison: full bodies of 27 or more, all placed, in 10 of 10 keys (P1, P2 pass; control 4 of 10); read off: no voice focuses (1/9 throughout).
+- t247: Z3 flux sectors pilot: phases separate as expected; P1, P2 fail on sampling (L = 6 too correlated; deconfined twist never accepted); P3 pass (dyonic directions suppressed in the confined phase). Fixes for the full runs: longer chains, reweighted twist updates.
