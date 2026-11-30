@@ -4423,5 +4423,23 @@
   ],
   "group": "slow",
   "timeout": 1800
+ },
+ {
+  "script": "scripts/current/t255_flux_ti.py",
+  "args": [
+   "6,8",
+   "3000",
+   "500",
+   "12",
+   "2"
+  ],
+  "sections": [
+   "423"
+  ],
+  "predictions": [
+   "PREDICTIONS_t255.md"
+  ],
+  "group": "aws",
+  "timeout": 7200
  }
 ]
