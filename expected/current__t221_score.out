@@ -1,0 +1,87 @@
+A poised seed 22100: block law with touch 0.2 = 10, with touch 2.0 = 10
+A poised seed 22101: block law with touch 0.2 = 40, with touch 2.0 = 40
+A poised seed 22102: block law with touch 0.2 = 40, with touch 2.0 = 40
+A poised seed 22103: block law with touch 0.2 = 40, with touch 2.0 = 40
+A poised seed 22104: block law with touch 0.2 = 10, with touch 2.0 = 10
+A poised seed 22105: block law with touch 0.2 = 10, with touch 2.0 = 10
+A poised seed 22106: block law with touch 0.2 = 40, with touch 2.0 = 40
+A poised seed 22107: block law with touch 0.2 = 10, with touch 2.0 = 10
+A poised seed 22108: block law with touch 0.2 = 40, with touch 2.0 = 40
+A poised seed 22109: block law with touch 0.2 = 10, with touch 2.0 = 10
+A poised: differs in 0 of 10
+A settled seed 22100: block law with touch 0.2 = 10, with touch 2.0 = 10
+A settled seed 22101: block law with touch 0.2 = 10, with touch 2.0 = 10
+A settled seed 22102: block law with touch 0.2 = 10, with touch 2.0 = 10
+A settled seed 22103: block law with touch 0.2 = 10, with touch 2.0 = 10
+A settled seed 22104: block law with touch 0.2 = 10, with touch 2.0 = 10
+A settled seed 22105: block law with touch 0.2 = 10, with touch 2.0 = 10
+A settled seed 22106: block law with touch 0.2 = 10, with touch 2.0 = 10
+A settled seed 22107: block law with touch 0.2 = 10, with touch 2.0 = 10
+A settled seed 22108: block law with touch 0.2 = 10, with touch 2.0 = 10
+A settled seed 22109: block law with touch 0.2 = 10, with touch 2.0 = 10
+A settled: differs in 0 of 10
+B seed 22100: held before 1.000, kept after release 0.000
+B seed 22101: held before 0.901, kept after release 0.000
+B seed 22102: held before 0.844, kept after release 0.000
+B seed 22103: held before 0.814, kept after release 0.000
+B seed 22104: held before 0.755, kept after release 0.000
+B seed 22105: held before 0.936, kept after release 0.000
+B seed 22106: held before 1.000, kept after release 0.000
+B seed 22107: held before 0.931, kept after release 0.000
+B seed 22108: held before 0.733, kept after release 0.000
+B seed 22109: held before 0.819, kept after release 0.000
+B min kept share 0.0
+C settled seed 22100: law 10
+C settled seed 22101: law 10
+C settled seed 22102: law 10
+C settled seed 22103: law 10
+C settled seed 22104: law 10
+C settled seed 22105: law 10
+C settled seed 22106: law 10
+C settled seed 22107: law 10
+C settled seed 22108: law 10
+C settled seed 22109: law 10
+C settled: tone 10 in 10, tone 40 in 0 of 10
+C poised seed 22100: law 40
+C poised seed 22101: law 40
+C poised seed 22102: law 40
+C poised seed 22103: law 40
+C poised seed 22104: law 40
+C poised seed 22105: law 40
+C poised seed 22106: law 40
+C poised seed 22107: law 40
+C poised seed 22108: law 40
+C poised seed 22109: law 40
+C poised: tone 10 in 0, tone 40 in 10 of 10
+D generic one tone 777 of 1000; tied maxima split 982 of 1000
+E whole seed 22100: complete after move 2 = 1.000
+E offset seed 22100: complete after move 2 = 0.533
+E reset seed 22100: complete after move 2 = 0.380
+E whole seed 22101: complete after move 2 = 1.000
+E offset seed 22101: complete after move 2 = 1.000
+E reset seed 22101: complete after move 2 = 0.325
+E whole seed 22102: complete after move 2 = 1.000
+E offset seed 22102: complete after move 2 = 1.000
+E reset seed 22102: complete after move 2 = 0.259
+E whole seed 22103: complete after move 2 = 1.000
+E offset seed 22103: complete after move 2 = 1.000
+E reset seed 22103: complete after move 2 = 0.378
+E whole seed 22104: complete after move 2 = 1.000
+E offset seed 22104: complete after move 2 = 0.616
+E reset seed 22104: complete after move 2 = 0.273
+E whole seed 22105: complete after move 2 = 0.747
+E offset seed 22105: complete after move 2 = 0.826
+E reset seed 22105: complete after move 2 = 0.292
+E whole seed 22106: complete after move 2 = 1.000
+E offset seed 22106: complete after move 2 = 0.679
+E reset seed 22106: complete after move 2 = 0.262
+E whole seed 22107: complete after move 2 = 0.569
+E offset seed 22107: complete after move 2 = 0.394
+E reset seed 22107: complete after move 2 = 0.486
+E whole seed 22108: complete after move 2 = 1.000
+E offset seed 22108: complete after move 2 = 0.729
+E reset seed 22108: complete after move 2 = 0.312
+E whole seed 22109: complete after move 2 = 0.736
+E offset seed 22109: complete after move 2 = 1.000
+E reset seed 22109: complete after move 2 = 0.365
+E medians {'whole': 1.0, 'offset': 0.778, 'reset': 0.319}

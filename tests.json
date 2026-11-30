@@ -4044,5 +4044,20 @@
   ],
   "group": "slow",
   "timeout": 600
+ },
+ {
+  "script": "scripts/current/t221_score.py",
+  "args": [
+   "C"
+  ],
+  "sections": [
+   "386"
+  ],
+  "predictions": [
+   "PREDICTIONS_t221.md"
+  ],
+  "group": "slow",
+  "timeout": 900,
+  "note": "parts A B C D E run separately"
  }
 ]
