@@ -1,0 +1,9 @@
+P1 PASS (Favero-Kelly character reproduced at d = 33) ((('F', 1), ('L', 5)), 'row', (1, 1, 1, 0, 0, 0))
+d = 33: residual 4, written by a cubic 4; cubic-written balanced chords at d: 5; e.g. (1, 4, 16, 22, 25, 31) by ((('F', 1), ('L', 5)), 'row', (1, 1, 1, 0, 0, 0))
+d = 36: residual 84, written by a cubic 0; cubic-written balanced chords at d: 43
+d = 39: residual 12, written by a cubic 0; cubic-written balanced chords at d: 1
+d = 42: residual 6, written by a cubic 0; cubic-written balanced chords at d: 11
+d = 45: residual 6, written by a cubic 0; cubic-written balanced chords at d: 7
+d = 48: residual 80, written by a cubic 0; cubic-written balanced chords at d: 36
+P2 FAIL (all residual chords at 33, 36, 48 written by a cubic)
+P3 PASS (none at 39, 42, 45)

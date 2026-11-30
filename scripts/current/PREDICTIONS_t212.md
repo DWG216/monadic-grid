@@ -14,3 +14,10 @@ P3 [M]: no residual chord at d = 39, 42 or 45 is written by a cubic (no admissib
 Consequence fixed now: P1, P2, P3 pass, then sufficient reason holds for the cubic-written residuals: they are algebraic (pull-back from a cubic fourfold, where Hodge is known), and the residual set splits into cubic-written chords (33, 36, 48) and chords needing another reason (39, 42, 45). A fail is kept as scored.
 Disclosure: the arithmetic in the derivation and in P3 was worked while designing; no character has been computed.
 Gate: mathematics; public.
+
+## Scoring (2026-11-29), run 1 (t212_run1.log)
+- P1 PASS: the loop-5 + Fermat cubic (determinant 2⁵ + 1 = 33) with the monomial x₀x₁x₂ reproduces Favero–Kelly's α = (19, 7, 13, 10, 28, 22) at d = 33 (row convention).
+- P2 FAIL: at d = 33 all 4 residual multisets are written by that cubic; at d = 36 and 48 none of the 84 and 80 are written by any cubic Delsarte fourfold through a monomial Shioda map (43 and 36 cubic-written balanced chords exist there, all already reached).
+- P3 PASS: none at 39, 42, 45.
+Verdict as fixed in advance: sufficient reason holds for d = 33: its residual chords are written by a cubic, a loop of five voices and one voice cubed, and are algebraic by Zucker's theorem on cubic fourfolds and pull-back. The residual chords at 36, 39, 42, 45, 48 need another reason. Limits: only monomial Shioda maps from Delsarte cubics were tried.
+Note on t210 (item 1 of §376, closed): Jumagulov's level-66 closure adjoins two pairs at once, {1, 65} and {25, 41}; 2w with both splits into the balanced quadruple (1, 25, 44, 62) and a six-tone S that closes through the self-mirrored pair (33, 33) as (2, 32, 33, 65) and (8, 33, 41, 50). All three blocks were checked balanced here. t210's divisibility argument assumed one adjoined pair; with two odd pairs a block can hold one odd tone from each. The argument was wrong; t210's scores stand as run, but its "forced" claim and §374(b) are withdrawn.

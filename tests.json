@@ -3926,5 +3926,17 @@
   "group": "quick",
   "timeout": 600,
   "needs": "t209_residuals_*.json"
+ },
+ {
+  "script": "scripts/current/t212_cubic_writers.py",
+  "sections": [
+   "377"
+  ],
+  "predictions": [
+   "PREDICTIONS_t212.md"
+  ],
+  "group": "quick",
+  "timeout": 600,
+  "needs": "t209_residuals_*.json"
  }
 ]
