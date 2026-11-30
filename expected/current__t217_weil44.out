@@ -1,0 +1,9 @@
+H_K (Q(i, sqrt -11)): [1, 5, 9, 25, 37]  H_Q(i): 10  H_Q(sqrt -11): 10  -1 in H_K: False
+(1, 4, 5, 13, 33, 37, 41, 42): held by H_K False; by H_Q(i) False; by H_Q(sqrt -11) False; D_low 25, conductors [22, 44]
+(1, 5, 8, 9, 33, 37, 41, 42): held by H_K False; by H_Q(i) False; by H_Q(sqrt -11) False; D_low 21, conductors [22, 44]
+(1, 5, 9, 16, 29, 33, 41, 42): held by H_K False; by H_Q(i) False; by H_Q(sqrt -11) False; D_low 25, conductors [22, 44]
+(1, 5, 9, 24, 26, 33, 37, 41): held by H_K False; by H_Q(i) False; by H_Q(sqrt -11) False; D_low 21, conductors [22, 44]
+(1, 5, 12, 13, 33, 34, 37, 41): held by H_K False; by H_Q(i) False; by H_Q(sqrt -11) False; D_low 25, conductors [22, 44]
+(1, 5, 13, 22, 24, 33, 37, 41): held by H_K False; by H_Q(i) False; by H_Q(sqrt -11) False; D_low 22, conductors [4, 22, 44]
+P1 FAIL (all six held by the meeting field's sub-key)
+P2 PASS (none held by either sub-key's field alone)

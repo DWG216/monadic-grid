@@ -14,3 +14,11 @@ P3 [report]: D_low per orbit and conductors met.
 Consequence fixed now: P1 and P2 pass, then the six orbits are Weil-type classes for the meeting field and for neither sub-key alone: the place where secant-sheaf bodies are the known candidates. A fail is kept as scored.
 Disclosure: nothing computed on these orbits beyond t215–t216.
 Gate: mathematics; public.
+
+## Scoring (2026-11-29), run 1 (t217_run1.log)
+H_K for K = Q(i, √−11) is {1, 5, 9, 25, 37} (order 5); −1 is not in it.
+- P1 FAIL: no orbit is held by H_K. Forced by counting, and visible before registering: a chord held by a subgroup of order 5 is a union of 5-element orbits and of tones fixed by H_K (multiples of 11); eight tones with a single 33 cannot be such a union. Recorded as a design fault.
+- P2 PASS: none is held by the subgroup for Q(i) or for Q(√−11) alone.
+- P3 (report): chained into six Fermat-curve characters, the smallest total simple dimension is 21 to 25, with CM by Q(ζ₄₄) and Q(ζ₂₂) (and Q(ζ₄) for one orbit).
+Post hoc, unscored (t217_posthoc.py, t217_posthoc.log): with t209's wider criterion (any divisor q of 44), no orbit is held by any sub-key without its mirror. Unlike every fourfold residual (all held in that sense, §373), these six are balanced with no sub-key symmetry at all.
+Verdict as fixed in advance: the six orbits are not Weil-type classes for Q(i, √−11) in this arithmetic sense, nor for either quadratic field.

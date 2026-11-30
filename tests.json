@@ -3997,5 +3997,16 @@
   ],
   "group": "slow",
   "timeout": 900
+ },
+ {
+  "script": "scripts/current/t217_weil44.py",
+  "sections": [
+   "382"
+  ],
+  "predictions": [
+   "PREDICTIONS_t217.md"
+  ],
+  "group": "quick",
+  "timeout": 600
  }
 ]
