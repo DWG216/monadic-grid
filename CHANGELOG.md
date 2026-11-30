@@ -290,3 +290,4 @@
 - t253: p = 1 mod 9 up to 2000: no cubic-character law of 2 or 3 decides rank 2 against hidden commas (P3 fail); post hoc, every nonvanishing case carries 3-part Sha of exactly 9 (25 of 47).
 - t254: golden shells resolved at N = 22, 26, 30: the reversing strand's small-scale share grows with resolution (0.008, 0.051, 0.089), P2 fail; P1, P3 pass.
 - t255: Z3 flux sectors by thermodynamic integration, L = 6 to 12 (local + AWS): confined phase clean (magnetic free, electric and dyonic zero within errors; P1, P4 pass); deconfined integration not reversible (P2, P5 fail, method); P3 fail as worded.
+- t256: snake algorithm for the deconfined Z3 phase, L = 6 to 12: area law ln r1/L^2 = -1.797 (0.07% spread), ln r2/ln r1 = 2.000; all five predictions pass (P5 by construction).

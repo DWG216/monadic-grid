@@ -4441,5 +4441,23 @@
   ],
   "group": "aws",
   "timeout": 7200
+ },
+ {
+  "script": "scripts/current/t256_snake.py",
+  "args": [
+   "6",
+   "1.2",
+   "1000",
+   "200",
+   "2"
+  ],
+  "sections": [
+   "424"
+  ],
+  "predictions": [
+   "PREDICTIONS_t256.md"
+  ],
+  "group": "aws",
+  "timeout": 7200
  }
 ]

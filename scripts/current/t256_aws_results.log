@@ -1,0 +1,6 @@
+# console log of i-02ce89eea982b6bc9 (c7i.4xlarge, us-east-2), second boot, 2026-11-30
+RESULT L=8 beta=1.2 ln r1=-114.9599+-0.0851 ln r2=-230.0298+-0.1045 ln r1/L^2=-1.7962 R_e=1.000000 R_m=1.185e-50 R_d=1.185e-50
+RESULT L=10 beta=1.2 ln r1=-179.8011+-0.0751 ln r2=-359.3312+-0.1415 ln r1/L^2=-1.7980 R_e=1.000000 R_m=8.192e-79 R_d=8.192e-79
+RESULT L=12 beta=1.2 ln r1=-258.8197+-0.1047 ln r2=-517.6497+-0.1477 ln r1/L^2=-1.7974 R_e=1.000000 R_m=3.945e-113 R_d=3.945e-113
+ELAPSED 1258 s
+DONE Mon Nov 30 17:01:02 UTC 2026
