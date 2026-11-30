@@ -1,0 +1,28 @@
+n = 4, d = 25: |B| =    185280 (368 multisets), not reached = 2880, e.g. [(1, 6, 11, 16, 20, 21), (2, 7, 12, 15, 17, 22), (3, 8, 10, 13, 18, 23)]
+n = 4, d = 26: |B| =    439081 (851 multisets), not reached = 0
+n = 4, d = 27: |B| =    301940 (565 multisets), not reached = 0
+n = 4, d = 28: |B| =    644121 (1200 multisets), not reached = 0
+n = 4, d = 29: |B| =    295120 (560 multisets), not reached = 0
+n = 4, d = 30: |B| =   2106431 (3844 multisets), not reached = 0
+n = 4, d = 31: |B| =    365700 (680 multisets), not reached = 0
+n = 4, d = 32: |B| =    727201 (1344 multisets), not reached = 2880, e.g. [(1, 9, 17, 20, 24, 25), (3, 8, 11, 19, 27, 28), (4, 5, 13, 21, 24, 29)]
+n = 4, d = 33: |B| =    557600 (990 multisets), not reached = 2880, e.g. [(1, 4, 16, 22, 25, 31), (2, 8, 11, 17, 29, 32), (5, 11, 14, 20, 23, 26)]
+n = 4, d = 34: |B| =    909921 (1657 multisets), not reached = 0
+n = 4, d = 35: |B| =    543220 (975 multisets), not reached = 4320, e.g. [(1, 8, 15, 22, 29, 30), (2, 9, 16, 23, 25, 30), (3, 10, 17, 20, 24, 31)]
+n = 4, d = 36: |B| =   1923971 (3362 multisets), not reached = 69120, e.g. [(1, 4, 13, 27, 29, 34), (1, 5, 6, 29, 33, 34), (1, 5, 12, 27, 29, 34)]
+P1 FAIL (n = 4, degrees with chords not reached: [25, 32, 33, 35, 36])
+n = 6, d =  3: |B| =        70 (1 multisets), not reached = 0
+n = 6, d =  4: |B| =      1107 (5 multisets), not reached = 0
+n = 6, d =  5: |B| =      4900 (5 multisets), not reached = 0
+n = 6, d =  6: |B| =     38165 (33 multisets), not reached = 0
+n = 6, d =  7: |B| =     44730 (15 multisets), not reached = 0
+n = 6, d =  8: |B| =    219871 (63 multisets), not reached = 0
+n = 6, d =  9: |B| =    343000 (57 multisets), not reached = 0
+n = 6, d = 10: |B| =   1225449 (222 multisets), not reached = 0
+n = 6, d = 11: |B| =    551950 (70 multisets), not reached = 0
+n = 6, d = 12: |B| =   4882179 (638 multisets), not reached = 0
+n = 6, d = 13: |B| =   1281420 (126 multisets), not reached = 0
+n = 6, d = 14: |B| =   8729365 (772 multisets), not reached = 0
+n = 6, d = 15: |B| =   8970850 (624 multisets), not reached = 0
+n = 6, d = 16: |B| =  11328759 (840 multisets), not reached = 0
+P2 PASS (n = 6, degrees with chords not reached: [])

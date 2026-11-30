@@ -18,3 +18,10 @@ Consequence fixed now: P1 and P2 pass, then in this range every balanced count's
 Derivation for the prediction [S, §368 G4]: sufficient reason asks every phase-blind count to have a reason ending in bodies; joins through a tone and its mirror (u, d − u) are bodies by joining. The prediction that known joins suffice in this range is stronger than G4 and may fail.
 Disclosure: no computation done for these ranges. Known: t205's result for d ≤ 24, n = 4; a 2026 preprint reports gap classes for even-degree Fermat fourfolds up to degree 250, at degrees I do not know. So P1 may fail at some even d.
 Gate: mathematics; public.
+
+## Scoring (2026-11-29), run 1 (t206_run1.log)
+- P1 FAIL: n = 4, chords not reached by R0, R2, Rp, Rj at d = 25, 32, 33, 35, 36 (2,880; 2,880; 2,880; 4,320; 69,120 of them). All other d from 25 to 34 fully reached, including every prime d.
+- P2 PASS: n = 6, every chord reached for every d from 3 to 16; nested joins close every gap in this range.
+- P3 (report): first chord not reached, d = 25: (1, 6, 11, 16, 20, 21).
+Post hoc, unscored (t206_posthoc_cycles.py, t206_posthoc.log): every missed chord at d = 25 and 35 contains a full step-5 cycle a, a + d/5, …, a + 4d/5 (e.g. 1, 6, 11, 16, 21 at d = 25); at d = 32 a step-8 cycle (m = 4); at d = 33 none with m ≤ 6; at d = 36, 24 of 96 multisets. A full equal-step cycle is where the Hasse–Davenport product relation applies (m tones a + k d/m behave as the single tone m·a); whether such classes are algebraic is not decided here.
+Verdict as fixed in advance: P1 gives the first chords where the known joins stop, the place where §368's premise needs bodies not built here. It does not decide the Hodge conjecture.

@@ -3850,5 +3850,16 @@
   ],
   "group": "quick",
   "timeout": 120
+ },
+ {
+  "script": "scripts/current/t206_fermat_joins.py",
+  "sections": [
+   "370"
+  ],
+  "predictions": [
+   "PREDICTIONS_t206.md"
+  ],
+  "group": "slow",
+  "timeout": 900
  }
 ]
