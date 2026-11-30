@@ -273,3 +273,4 @@
 - t227: place of a group: derived and checked that a record is placed exactly when its 27 trace chords share one phase (P1); whole record not placed (P2 fail, 0 of 10); one region placed in 1 of 10 runs (P3 fail).
 - t228: started from the Singularity: voices stay identical (P1) and unfocused (P2) for ever; the record drifts off a single point (P3 fail). Nothing in listening or turning breaks the unity.
 - t229: the link as a forward transform: a voice's attention and the region whose transform best matches its tones coincide (P1 pass, 9 of 10; P2 pass, median overlap 0.84 to 0.997).
+- t230: Singularity with no two voices alike (eps 1e-6 in perception): control identical (P0); distinctness shrinks, no focus (P1, P2 fail); the score keeps a place (P3 pass). Differences in perception are invisible to the record while every phase agrees.

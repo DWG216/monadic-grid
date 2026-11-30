@@ -4205,5 +4205,20 @@
   ],
   "group": "slow",
   "timeout": 1800
+ },
+ {
+  "script": "scripts/current/t230_indiscernibles.py",
+  "args": [
+   "48000",
+   "48010"
+  ],
+  "sections": [
+   "395"
+  ],
+  "predictions": [
+   "PREDICTIONS_t230.md"
+  ],
+  "group": "slow",
+  "timeout": 2400
  }
 ]
