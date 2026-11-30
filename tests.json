@@ -4008,5 +4008,16 @@
   ],
   "group": "quick",
   "timeout": 600
+ },
+ {
+  "script": "scripts/current/t218_lefschetz44.py",
+  "sections": [
+   "383"
+  ],
+  "predictions": [
+   "PREDICTIONS_t218.md"
+  ],
+  "group": "quick",
+  "timeout": 600
  }
 ]

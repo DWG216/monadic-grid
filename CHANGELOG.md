@@ -261,3 +261,4 @@
 - t215: Fermat sixfolds. P1 pass (d = 17-24 all reached by classical rules); P2 fail (d = 44: 120 eight-tone chords in 6 Galois orbits not reached, none closes at 2d).
 - t216: the six d = 44 sixfold orbits resist closure at levels 88 (up to 3 pairs, self-mirrored pair), 132 (cubic pieces), 176 (self-mirrored pair); P1, P2 fail. Splitter validated on the d = 33 witness.
 - t217: d = 44 orbits not held by the Q(i, sqrt -11) sub-key (P1 fail, forced by counting) nor by Q(i) or Q(sqrt -11) alone (P2 pass); D_low 21-25. Post hoc: held by no mirror-free sub-key at all.
+- t218: d = 44 sixfold orbits have no Lefschetz pairing (P1 pass; P0 control pass): exceptional Hodge classes on degenerate CM abelian varieties; Markman's proved cases do not apply.

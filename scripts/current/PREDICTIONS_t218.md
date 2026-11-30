@@ -11,3 +11,8 @@ P1 [M]: none of the six orbit representatives has a Lefschetz pairing in any cha
 Consequence fixed now: P0 and P1 pass, then the six orbits have no reason from divisors or from any sub-key symmetry; their only symmetry is the Mumford–Tate torus, and the body that writes them, if any, is an exceptional cycle of the kind the Hodge conjecture is about. A fail of P1 shows a Lefschetz pairing, which makes the orbit algebraic.
 Disclosure: nothing computed.
 Gate: mathematics; public.
+
+## Scoring (2026-11-29), run 1 (t218_run1.log)
+- P0 PASS: the linear chord (1, 2, 3, 4, 40, 41, 42, 43) pairs into three balanced line pairs in a chain.
+- P1 PASS: none of the six orbit representatives has a Lefschetz pairing in any chain.
+Verdict as fixed in advance: the six d = 44 orbits are exceptional Hodge classes on degenerate CM abelian varieties (CM by Q(ζ₄₄), Q(ζ₂₂); simple dimension 21 to 25): not in the Lefschetz ring, held by no sub-key, not of Weil type for any of the quadratic or biquadratic fields in Q(ζ₄₄), and outside the proved cases of Markman's theorem (part 2, from the abstract).
