@@ -4116,5 +4116,20 @@
   ],
   "group": "slow",
   "timeout": 600
+ },
+ {
+  "script": "scripts/current/t225_partners.py",
+  "args": [
+   "46000",
+   "46010"
+  ],
+  "sections": [
+   "391"
+  ],
+  "predictions": [
+   "PREDICTIONS_t225.md"
+  ],
+  "group": "slow",
+  "timeout": 2400
  }
 ]

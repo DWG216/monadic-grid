@@ -1,0 +1,5 @@
+46005 {'C_med': 0.9, 'partners_med': 2.2, 'n_cubic_locked': 45, 'n_noncubic_locked': 63, 'd_s': None, 'd_s_points': 1, 'same_family_partner_share': 0.265}
+46006 {'C_med': 0.982, 'partners_med': 1.6, 'n_cubic_locked': 44, 'n_noncubic_locked': 95, 'd_s': None, 'd_s_points': 1, 'same_family_partner_share': 0.441}
+46007 {'C_med': 0.97, 'partners_med': 1.2, 'n_cubic_locked': 45, 'n_noncubic_locked': 100, 'd_s': None, 'd_s_points': 1, 'same_family_partner_share': 0.29}
+46008 {'C_med': 0.878, 'partners_med': 1.1, 'n_cubic_locked': 45, 'n_noncubic_locked': 70, 'd_s': None, 'd_s_points': 1, 'same_family_partner_share': 0.003}
+46009 {'C_med': 0.825, 'partners_med': 1.3, 'n_cubic_locked': 45, 'n_noncubic_locked': 77, 'd_s': None, 'd_s_points': 1, 'same_family_partner_share': 0.085}

@@ -1,0 +1,5 @@
+46000 {'C_med': 0.783, 'partners_med': 1.2, 'n_cubic_locked': 45, 'n_noncubic_locked': 65, 'd_s': None, 'd_s_points': 0, 'same_family_partner_share': 0.006}
+46001 {'C_med': 0.94, 'partners_med': 1.4, 'n_cubic_locked': 45, 'n_noncubic_locked': 92, 'd_s': None, 'd_s_points': 1, 'same_family_partner_share': 0.163}
+46002 {'C_med': 0.929, 'partners_med': 1.2, 'n_cubic_locked': 45, 'n_noncubic_locked': 96, 'd_s': None, 'd_s_points': 1, 'same_family_partner_share': 0.338}
+46003 {'C_med': 0.968, 'partners_med': 1.1, 'n_cubic_locked': 45, 'n_noncubic_locked': 54, 'd_s': None, 'd_s_points': 0, 'same_family_partner_share': 0.156}
+46004 {'C_med': 0.973, 'partners_med': 1.2, 'n_cubic_locked': 45, 'n_noncubic_locked': 152, 'd_s': None, 'd_s_points': 0, 'same_family_partner_share': 0.328}

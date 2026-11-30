@@ -14,3 +14,11 @@ P4 [M, real test, the main one]: d_s between 2.5 and 4.5 in at least 7 of 10 wor
 Consequence fixed now: P1 to P4 pass, then partners written by the voices restore the climb, keep the laws, and carry a pattern of about three dimensions: place read from the cross terms, nothing placed by hand. P4 fails, then the value of d_s names what partner choice still lacks (large or undefined: an all-reaching pattern with no locality, which points to an exclusion such as one of one; near 1 or 2: too little reach). P1 fails, then listening alone does not give partners, and a further rule is needed.
 Disclosure: no runs of this design. Known: t224 and its post hoc, t128 global. Expectation before running, stated so it is scored against: nothing in this design forces a dimension near 3, and partner patterns written without constraint tend to be all-reaching, so P4 is more likely to fail than pass.
 Gate: models of the theory of monads; public.
+
+## Scoring (2026-11-29), run 1 (t225_run1.log; run as two processes, t225_part_a.log and t225_part_b.log, joined)
+- P1 FAIL: median focus at least 0.9 in 7 of 10 (needed 8): 0.78 to 0.98, three worlds at 0.78, 0.83, 0.88. Partners restore most of the climb (t224: 1 of 10).
+- P2 PASS: median effective partners 1.1 to 2.2 in all 10.
+- P3 PASS: cubic chord types locked after release 45 of 45 in 9 worlds, 44 in one.
+- P4 FAIL: d_s undefined in all 10: the walk's return probability falls below 5/M by t = 2 or 3.
+Post hoc, labelled (t225_posthoc.py, two seeds): attention collapses onto 2 to 4 hub voices (in-attention 244 and 52 of 300 in one world; 114, 97, 44, 42 in the other), top partners almost never reciprocal (0.7%), 86 to 88% in another family. The pattern is a few stars: everyone listens to a few voices, no locality, no dimension. Multiplicative listening, applied to partners, is winner-take-all, as it is for tones.
+Verdict against the consequence fixed in advance: P4 fails with an all-reaching pattern, which points to an exclusion (such as one of one). The corpus review (record §390) adds: who sings with whom is a frequency-level relation, all in contact there; distance belongs to the transformed side. Both point the next test to reading place from the transform of the record (t226).
