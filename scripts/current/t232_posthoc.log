@@ -1,0 +1,6 @@
+48 rms spread of d across voices 0.235 max pair difference 0.903
+96 rms spread of d across voices 0.323 max pair difference 1.763
+192 rms spread of d across voices 0.557 max pair difference 1.999
+50000 {48: 0.193, 96: 0.157, 192: 0.222}
+50001 {48: 0.191, 96: 0.178, 192: 0.214}
+50002 {48: 0.197, 96: 0.2, 192: 0.302}
