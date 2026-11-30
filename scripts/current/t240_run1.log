@@ -1,0 +1,7 @@
+j at t = 0 (Fermat): -0.0
+t = 1.0 is singular (j infinite): t^3 - 1 = 0.0
+t = (-0.5+0.866j) is singular (j infinite): t^3 - 1 = (-0-0j)
+t = infinity: the cubic is x y z = 0, three lines (singular)
+the other j = 0 members, t^3 = -8: [np.complex128(-0j), np.complex128(-0-0j), np.complex128(-0j)]
+Fermat curve smooth: gradient (3x^2, 3y^2, 3z^2) is zero only at x = y = z = 0: True by inspection
+example: (1, s, u) = (1, -1, 0) gives 1 + s^3 + u^3 = 0.0
