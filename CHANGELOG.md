@@ -252,3 +252,4 @@
 - t206: nested joins on Fermat varieties. n = 4, d = 25-36: P1 fail, chords not reached at d = 25, 32, 33, 35, 36 (first: d = 25, (1, 6, 11, 16, 20, 21)). n = 6, d = 3-16: P2 pass. Post hoc: missed chords at 25, 35 contain a full step-5 cycle (Hasse-Davenport type); at 33 none.
 - t207: equal-step cycle rule (Hasse-Davenport). P1 pass: gaps at d = 25, 32, 35 (and 40) close; P2 pass: d = 33 stays open. Remaining after the rule (d <= 40): 33, 36 (84 of 96 multisets), 39.
 - t208: residual chords d = 41-48. P1 pass (41, 43, 47 reached); P2 pass (residuals at 42, 45, 48 only, all divisible by 3). With t207: residual degrees up to 48 are exactly 33, 36, ..., 48.
+- t209: residual-chord structure, d = 33-48. P1 fail (held by a mirror-free sub-key in the registered form only at 33, 39, 42); P2 pass (every residual chord balanced only jointly); P3 fail (rule mis-written). Post hoc: all residual chords held mod some divisor of d (12, 15, 24).

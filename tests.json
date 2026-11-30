@@ -3887,5 +3887,20 @@
   ],
   "group": "slow",
   "timeout": 1800
+ },
+ {
+  "script": "scripts/current/t209_residual_structure.py",
+  "args": [
+   "score"
+  ],
+  "sections": [
+   "373"
+  ],
+  "predictions": [
+   "PREDICTIONS_t209.md"
+  ],
+  "group": "quick",
+  "timeout": 120,
+  "needs": "t209_residuals_*.json from the compute step"
  }
 ]

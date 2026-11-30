@@ -1,0 +1,17 @@
+d = 36: 84 residual; held mod d (units only) 0
+   held mod 4: 0
+   held mod 6: 0
+   held mod 9: 0
+   held mod 12: 84
+   held mod 18: 0
+d = 45: 6 residual; held mod d (units only) 6
+   held mod 5: 0
+   held mod 9: 0
+   held mod 15: 6
+d = 48: 80 residual; held mod d (units only) 80
+   held mod 4: 0
+   held mod 6: 0
+   held mod 8: 0
+   held mod 12: 80
+   held mod 16: 0
+   held mod 24: 80

@@ -14,3 +14,10 @@ P2 [M]: every residual chord is a non-product for every coprime split: its two p
 P3 [M, threshold]: for d = 3q with gcd(3, q) = 1 and 5 ≤ q ≤ 16, residual chords occur at d exactly when (Z/q)^* has a subgroup H with −1 ∉ H and |H| ∈ {3, 5}: predicted at q = 11, 13, 14, 16 (d = 33, 39, 42, 48), and not at q = 5, 7, 8, 10 (d = 15, 21, 24, 30). Known already: 15, 21, 24, 30 have none; 33, 39, 42, 48 have some. So P3 is a fit to known data, scored only as a consistency check.
 Consequence fixed now: P1 and P2 pass, then the frontier chords are held sub-key chords whose mirror lies outside the sub-key, balanced only as products: the arithmetic shape of Weil classes. Fails are kept as scored.
 Gate: mathematics; public.
+
+## Scoring (2026-11-29), run 1 (t209_compute.log, t209_run1.log)
+- P1 FAIL: held (as registered: coprime factor q, all tones nonzero mod q a union of H-cosets, −1 ∉ H) for every residual chord at d = 33 (q = 11, H = the squares {1, 3, 4, 5, 9}), 39 (q = 13, H = {1, 3, 9}) and 42 (q = 21, H = {1, 8}); for none at 36, 45, 48.
+- P2 PASS: every residual chord at every d is a non-product: its parts are never both balanced alone.
+- P3 FAIL: as registered it is internally inconsistent (its |H| ∈ {3, 5} rule predicts d = 21 through H = {1, 2, 4} mod 7, and excludes d = 48), so it is scored as failed. The error was in writing the rule.
+Post hoc, unscored (t209_posthoc_full.py, t209_posthoc.log), with a wider criterion (any divisor q of d; the tones that are units mod q, carried by H, stay among the chord's tones mod q): every residual chord at 36 is held mod 12, at 45 mod 15 (and mod 45), at 48 mod 12 and 24 (and mod 48). With that criterion every residual chord up to 48 is held by a sub-key without its mirror. The criterion was chosen after seeing the fail.
+Verdict as fixed in advance: P2 passes, so the frontier chords are balanced only jointly (Weil-type in arithmetic shape). P1 holds in its registered form only for d = 3q with q = 11, 13 (and 42 via 21); the wider form fits everything but is post hoc.
