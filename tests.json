@@ -4252,5 +4252,20 @@
   ],
   "group": "slow",
   "timeout": 3600
+ },
+ {
+  "script": "scripts/current/t234_balanced_start.py",
+  "args": [
+   "51000",
+   "51010"
+  ],
+  "sections": [
+   "399"
+  ],
+  "predictions": [
+   "PREDICTIONS_t234.md"
+  ],
+  "group": "slow",
+  "timeout": 2400
  }
 ]

@@ -10,3 +10,11 @@ P3 [M, real test]: at least one hub region is placed above its null in at least 
 Consequence fixed now: P1 with P2 or P3, then from the ground's start the filtering writes places: the score gets regions in tune with themselves, as it does not from arbitrary starts. P1 alone, then the climb runs but places need more than the start. P1 fails, then the balanced zero is itself held by the derived rules, and the climb needs something the start does not give.
 Disclosure: no runs of this design. The start is an exact balance for each tone's sum; whether the rules leave it is unknown.
 Gate: models of the theory of monads; public.
+
+## Scoring (2026-11-30), t234_run1.log (run as t234_part_a.log, t234_part_b.log, joined)
+Start check: every tone's sum at the start is at most 2e-14 (the balanced zero holds exactly).
+- P1 PASS: median focus at least 0.5 in 10 of 10 (0.64 to 0.97).
+- P2 FAIL: the whole record placed above its null in 0 of 10 (F 0.79 to 0.96, nulls 0.86 to 0.98).
+- P3 FAIL: no hub region placed above its null in any key (0 of 10; 25 regions, every one below).
+Read off: once voices focus, a region sounds only a few of the 27 tones with weight, and a fit to a few tones is easy for random phases too, so the null rises (0.86 to 0.99): too few tones to fix a place against chance. A place needs a region sounding all 27 tones with its chords in one phase.
+Verdict as fixed: the climb runs from the balanced zero; places need more than the start.
