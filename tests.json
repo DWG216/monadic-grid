@@ -3861,5 +3861,16 @@
   ],
   "group": "slow",
   "timeout": 900
+ },
+ {
+  "script": "scripts/current/t207_cycle_rule.py",
+  "sections": [
+   "371"
+  ],
+  "predictions": [
+   "PREDICTIONS_t207.md"
+  ],
+  "group": "slow",
+  "timeout": 900
  }
 ]

@@ -13,3 +13,10 @@ P3 [report]: d = 36, and the new range d = 37 to 40: chords not reached without 
 Consequence fixed now: P1 passes, then the d = 25, 32, 35 gaps close by one principle: an equal-step cycle sounds as one tone. P2 passes, then d = 33 needs a different reason. Failures are kept as scored.
 Disclosure: from t206's post hoc check I know which missed chords contain cycles; I have not applied the replacement to any of them, except that while designing I noticed (1, 6, 11, 16, 21, 20) at d = 25 becomes (5, 5, 10, 15, 20, 20), which splits into three pairs. That one case is known before the run.
 Gate: mathematics; public.
+
+## Scoring (2026-11-29), run 1 (t207_run1.log)
+- P1 PASS: with the cycle rule, every chord missed in t206 at d = 25, 32 and 35 is reached.
+- P2 PASS: d = 33's four missed multisets stay unreached (no full cycle).
+- P3 (report): d = 36: 96 missed multisets, 84 remain with the rule. New range: d = 37, 38 fully reached; d = 39: 12 missed, all remain; d = 40: 4 missed, all closed by the rule.
+Noted, not scored: d = 33's remaining chords have every tone in one class mod 3 (e.g. (1, 4, 16, 22, 25, 31), all ≡ 1 mod 3) and one tone divisible by 11.
+Verdict as fixed in advance: the gaps at 25, 32, 35 and 40 close by one principle, an equal-step cycle sounding as one tone; d = 33, 39 and most of 36 need a different reason. The rule's arithmetic is exact; that it carries cycles to cycles is open.
