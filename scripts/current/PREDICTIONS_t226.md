@@ -1,0 +1,15 @@
+# PREDICTIONS t226: place read from the transform
+
+Registered 2026-11-30, committed before t226_transform_place.py is written or run.
+
+Ground and corpus. The corpus: the physical world is produced by "a Cartesian spacetime coordinate grid ... combined with inverse Fourier transforms" representing frequency functions in terms of spacetime functions (corpus 0aee8127); a point's precise location is carried by all frequencies with their phases, "the Fourier transform of the Dirac delta function" (7f85e5bf). Mathematics (shift theorem, exact): a record whose tone phases are phi_f = w_f . x + c is the transform of a point at x. For E6's 27 the weights of a family are w = (u_first) minus (u_second) on two of the three SU(3) factors, so a voice's 3 x 3 phase matrix is placed exactly when it factors, phi_xy = alpha_x - beta_y + c; alpha and beta, each 3 phases up to a common one, are the voice's point on two 2-tori (one per SU(3) factor its family sees), 4 coordinates in all.
+Derived consequences (exact). Free evolution adds omega_f = w_f . v each beat, so every placed point moves by the same vector: the score translates rigidly and relative places are fixed. A cubic chord's phase is blind to x (its weights sum to zero): the laws hold everywhere.
+
+Design, fixed now. Worlds: t225's dynamics and seeds 46000 to 46009 (re-run, deterministic), phases taken at the end of release. Fit per voice, unweighted over its 9 tones: maximise F = |sum_xy e^{i(phi_xy - alpha_x + beta_y)}|/9 by alternating updates from 8 starts. Null: the same fit on uniform random 3 x 3 phases (2,000 draws). Correlation dimension of each family's cloud of 4-coordinate points on the 4-torus (periodic distance): slope of ln C(r) against ln r over the r where the pair fraction C lies in [0.02, 0.3]; the same estimator on 100 random-phase voices gives D_null.
+P0 [M, positive control]: on planted voices (100, phases exactly alpha - beta with points on a flat k-dimensional subtorus, k = 1, 2, 3), the estimator returns k within 0.4.
+P1 [M, derived, exact]: during release, each family's fitted points move rigidly: relative places change by less than 1e-6 over the 300 beats for at least 99% of voice pairs, in every world.
+P2 [M, real test]: median F over voices exceeds the null's 95th percentile in at least 8 of 10 worlds (the climb writes placed phase patterns).
+P3 [M, real test, the main one]: each family cloud's dimension is at most D_null - 0.5 in at least 7 of 10 worlds (the voices sit on a lower-dimensional set, not a random filling).
+Consequence fixed now: P2 and P3 pass, then the voices' own phases carry places on a set of the measured dimension. P2 fails, then a single voice carries no place: focus on one tone leaves its other phases unwritten, as Fourier uncertainty says of a pure tone, and place belongs to regions of the score written by many voices (bodies); the next test reads place from the joint record of a group.
+Disclosure: no runs of this design. Expectation before running, scored against: unattended tones barely turn (gain scales with p), so P2 is more likely to fail than pass.
+Gate: models of the theory of monads; public.
