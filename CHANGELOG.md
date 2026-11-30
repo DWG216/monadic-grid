@@ -266,3 +266,4 @@
 - t220: d = 44 sixfold frontier re-checked by independent code: 29,610 balanced (P1 pass), none of 120 decomposable or quasi-decomposable (P2 pass; run 1 had a checker bug, found and fixed, recorded); one-silent-tone-per-key shape fails (P3).
 - t221: The Score items. A (touch tips a poised region) fail; B (bodies self-hold, noise 0.3) fail, post hoc pass with noise 0; C (hearing, not command) pass; D (selector, 2,000 updates) fail as registered, near-ties slow; E (relative phases cross an Age) pass.
 - t222: same-family chords allowed: all 18 determinant and all 27 trace cubic chords hold themselves after release in 10 of 10 (P1, P2 pass). The law of minds is the whole cubic.
+- t223: release law of chords derived in closed form and checked against t222 worlds to 1.7e-12 (P1), every cubic instance ends above 0.902 (P2), predicted and counted locked sets equal (P3). Step 8 derived and checked.

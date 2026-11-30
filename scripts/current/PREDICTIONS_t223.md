@@ -15,3 +15,10 @@ P3 [M]: in each world the set of chords counted as locked (R > 0.8 on at least 5
 Consequence fixed now: all pass, then step 8 is derived (checked by t223), not only computed: once no one turns, a chord's phase relation is fixed for every key exactly when it is a term of the cubic, and the non-cubic survivors of t143d and t222 are chords drifting slower than the window resolves.
 Disclosure: the formula was derived tonight after seeing t143d and t222 (both registered and scored earlier). The derivation assumes eta = 0, the case run in t143d and t222; with eta > 0 every phase wanders and no chord holds exactly.
 Gate: models of the theory of monads; public.
+
+## Scoring (2026-11-29), run 1 (t223_run1.log)
+- P1 PASS: largest gap between the model's final |Eb| and the closed form, over all chord instances in three worlds: 1.1e-12, 1.1e-12, 1.7e-12.
+- P2 PASS: smallest final |Eb| over the 81,648 cubic instances per world: 0.924, 0.926, 0.924 (bound 0.902). Their detuning is 0 to 6e-17 in every world.
+- P3 PASS: the locked set equals the predicted set in all three worlds (57, 81, 93 chords, of them all 45 cubic; the locked counts match t222's for the same seeds).
+Read off: the non-cubic chords still locked after 300 beats have |delta| up to 0.0089, above the limit's 0.0075 = 0.75/tau, because 300 beats is not yet the limit: they are still decaying from the will's hold, at the rate the formula gives.
+Verdict as fixed in advance: step 8 is derived and checked. Once no one turns, a chord's phase relation is fixed for every key exactly when it is a term of the cubic.

@@ -4080,5 +4080,26 @@
   ],
   "group": "slow",
   "timeout": 600
+ },
+ {
+  "script": "scripts/current/t223_release_law.py",
+  "args": [
+   "rot",
+   "44000",
+   "44003",
+   "600",
+   "100",
+   "0.2",
+   "0.0",
+   "300"
+  ],
+  "sections": [
+   "388"
+  ],
+  "predictions": [
+   "PREDICTIONS_t223.md"
+  ],
+  "group": "slow",
+  "timeout": 900
  }
 ]

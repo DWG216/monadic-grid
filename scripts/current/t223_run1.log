@@ -1,0 +1,7 @@
+rot 44000 {'T': 600, 'tau': 100.0, 'will': 0.2, 'eta': 0.0, 'release': 300} {'P1_maxerr': 1.1056711102241934e-12, 'P2_min_cubic_R': 0.9242100041518049, 'n_cubic_inst': 81648, 'max_cubic_absdelta': 5.551115123125783e-17, 'P3_equal': True, 'n_locked': 57, 'n_cubic_locked': 45, 'noncubic_locked_absdelta_max': 0.008891153877592926, 'bound_075_over_tau': 0.0075}
+rot 44001 {'T': 600, 'tau': 100.0, 'will': 0.2, 'eta': 0.0, 'release': 300} {'P1_maxerr': 1.1418643808269735e-12, 'P2_min_cubic_R': 0.9262455119911526, 'n_cubic_inst': 81648, 'max_cubic_absdelta': 5.551115123125783e-17, 'P3_equal': True, 'n_locked': 81, 'n_cubic_locked': 45, 'noncubic_locked_absdelta_max': 0.007347023651746373, 'bound_075_over_tau': 0.0075}
+rot 44002 {'T': 600, 'tau': 100.0, 'will': 0.2, 'eta': 0.0, 'release': 300} {'P1_maxerr': 1.7154055953483294e-12, 'P2_min_cubic_R': 0.9243708278765755, 'n_cubic_inst': 81648, 'max_cubic_absdelta': 5.551115123125783e-17, 'P3_equal': True, 'n_locked': 93, 'n_cubic_locked': 45, 'noncubic_locked_absdelta_max': 0.008222917273051335, 'bound_075_over_tau': 0.0075}
+
+real	6m56.661s
+user	6m52.003s
+sys	0m0.334s
