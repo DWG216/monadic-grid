@@ -1,0 +1,5 @@
+(a) Fibonacci step and counting step mod 3: group order 48, determinant-1 part 24 (SL(2,3) = 2T, 24)
+(a) Fibonacci step and counting step mod 5: group order 240, determinant-1 part 120 (SL(2,5) = 2I, 120)
+(b) 27 lines on x^3 + y^3 + z^3 + w^3 = 0: 27 , all on the surface: True , each meets {np.int64(10)} others
+    lines met within the same group of 9: {np.int64(4)} (in a group, two lines (a,b), (a2,b2) meet exactly when a = a2 or b = b2: rows and columns of the aether plane)
+    checked: True
