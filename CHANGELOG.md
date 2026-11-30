@@ -247,3 +247,5 @@
 - t201: a held beat in the Sun's cycle (ruling voice holds the beat: clock with jitter, rho1 <= -1/4). SILSO minima 1755-2019: rho1 = +0.115, Dicke ratio 2.22 (clock 0.46, walk 1.65). P1-P3 fail, kept; P4 (other stars, ten cycles) pending.
 - t202: the Sun's rests as phrases. 27 grand minima (Usoskin et al. 2007): Rayleigh modulo 208 yr p = 0.068, modulo 2400 yr p = 0.073; P1, P2 fail, kept. Scan 150-300 yr: best 161 yr, global p = 0.60.
 - t203: mutual locking of stars that share a sky. Four systems (61 Cyg, alpha Cen, zeta Ret, Gl 375): ratios 1.60, 1.50, 2.38, 1.00; 3 locked against 2.71 by chance, p = 0.61. P1 fail, P2 pass; design had almost no power (10% default errors), recorded.
+- t204 parked before run (knock not independent; readout coarse; dynamo predicts the same; measure borrowed).
+- t205: Fermat fourfold chord census, d = 3-24. P0 pass (Picard 7, 20, 37, 86). P1 fail as registered (pairs and pair + four-block miss chords for composite d); design fault: Shioda's 3 + 3 inductive structure omitted. Post hoc, unscored: with it, every balanced chord is reached.

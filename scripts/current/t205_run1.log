@@ -1,0 +1,48 @@
+P0 Picard numbers of Fermat surfaces: {3: 7, 4: 20, 5: 37, 6: 86}
+P0 PASS (registered 7, 20, 37, 86)
+d =  3 (primes [3]): |B^4| =      20, not reached =      0, multisets not reached = 0
+d =  4 (primes [2]): |B^4| =     141, not reached =      0, multisets not reached = 0
+d =  5 (primes [5]): |B^4| =     400, not reached =      0, multisets not reached = 0
+d =  6 (primes [2, 3]): |B^4| =    1751, not reached =     30, multisets not reached = 2 e.g. (1, 1, 4, 4, 4, 4)
+d =  7 (primes [7]): |B^4| =    1860, not reached =      0, multisets not reached = 0
+d =  8 (primes [2]): |B^4| =    5881, not reached =    180, multisets not reached = 2 e.g. (1, 1, 5, 5, 6, 6)
+d =  9 (primes [3]): |B^4| =    8000, not reached =      0, multisets not reached = 0
+d = 10 (primes [2, 5]): |B^4| =   19881, not reached =    360, multisets not reached = 4 e.g. (1, 1, 6, 6, 8, 8)
+d = 11 (primes [11]): |B^4| =   10900, not reached =      0, multisets not reached = 0
+d = 12 (primes [2, 3]): |B^4| =   52991, not reached =   3570, multisets not reached = 22 e.g. (1, 1, 6, 9, 9, 10)
+d = 13 (primes [13]): |B^4| =   19920, not reached =      0, multisets not reached = 0
+d = 14 (primes [2, 7]): |B^4| =   77401, not reached =   5040, multisets not reached = 20 e.g. (1, 1, 8, 8, 12, 12)
+d = 15 (primes [3, 5]): |B^4| =   78260, not reached =   2160, multisets not reached = 6 e.g. (1, 2, 7, 11, 12, 12)
+d = 16 (primes [2]): |B^4| =   87921, not reached =   6300, multisets not reached = 16 e.g. (1, 1, 9, 9, 14, 14)
+d = 17 (primes [17]): |B^4| =   50560, not reached =      0, multisets not reached = 0
+d = 18 (primes [2, 3]): |B^4| =  264671, not reached =  37470, multisets not reached = 108 e.g. (1, 1, 7, 14, 15, 16)
+d = 19 (primes [19]): |B^4| =   73620, not reached =      0, multisets not reached = 0
+d = 20 (primes [2, 5]): |B^4| =  346381, not reached =  40320, multisets not reached = 108 e.g. (1, 1, 6, 17, 17, 18)
+d = 21 (primes [3, 7]): |B^4| =  215120, not reached =   8640, multisets not reached = 12 e.g. (1, 4, 9, 15, 16, 18)
+d = 22 (primes [2, 11]): |B^4| =  277101, not reached =  33300, multisets not reached = 60 e.g. (1, 1, 12, 12, 20, 20)
+d = 23 (primes [23]): |B^4| =  138820, not reached =      0, multisets not reached = 0
+d = 24 (primes [2, 3]): |B^4| =  745211, not reached = 137430, multisets not reached = 298 e.g. (1, 1, 10, 19, 19, 22)
+P1 FAIL (degrees with chords not reached: [6, 8, 10, 12, 14, 15, 16, 18, 20, 21, 22, 24])
+post hoc (unscored): chords not reached with the 3 + 3 inductive structure added
+d =  3: not reached =      0, multisets = 0
+d =  4: not reached =      0, multisets = 0
+d =  5: not reached =      0, multisets = 0
+d =  6: not reached =      0, multisets = 0
+d =  7: not reached =      0, multisets = 0
+d =  8: not reached =      0, multisets = 0
+d =  9: not reached =      0, multisets = 0
+d = 10: not reached =      0, multisets = 0
+d = 11: not reached =      0, multisets = 0
+d = 12: not reached =      0, multisets = 0
+d = 13: not reached =      0, multisets = 0
+d = 14: not reached =      0, multisets = 0
+d = 15: not reached =      0, multisets = 0
+d = 16: not reached =      0, multisets = 0
+d = 17: not reached =      0, multisets = 0
+d = 18: not reached =      0, multisets = 0
+d = 19: not reached =      0, multisets = 0
+d = 20: not reached =      0, multisets = 0
+d = 21: not reached =      0, multisets = 0
+d = 22: not reached =      0, multisets = 0
+d = 23: not reached =      0, multisets = 0
+d = 24: not reached =      0, multisets = 0

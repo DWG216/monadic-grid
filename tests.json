@@ -3838,5 +3838,17 @@
   ],
   "group": "quick",
   "timeout": 60
+ },
+ {
+  "script": "scripts/current/t205_fermat_chords.py",
+  "sections": [
+   "368",
+   "369"
+  ],
+  "predictions": [
+   "PREDICTIONS_t205.md"
+  ],
+  "group": "quick",
+  "timeout": 120
  }
 ]
