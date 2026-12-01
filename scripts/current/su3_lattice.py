@@ -11,6 +11,7 @@ def reunit(U):
     return np.stack([a, b, c], -2)
 class Lattice:
     def __init__(self, L, beta, seed=0, twist=None):
+        if L % 2: raise ValueError('L must be even: the two-colour checkerboard update is wrong on odd periodic lattices (t263, §436)')
         self.L, self.beta = L, beta; self.rng = np.random.default_rng(seed)
         self.U = np.broadcast_to(np.eye(3, dtype=complex), (4, L, L, L, L, 3, 3)).copy()
         self.T = {(m, n): np.ones((L,)*4, complex) for m in range(4) for n in range(m+1, 4)}   # factor on plaquette (m,n), m < n
