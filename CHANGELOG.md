@@ -299,3 +299,4 @@
 - t262: the mirror cubic symbol (pibar/pi)_3 is identically 1 (degenerate registration, P1 fails); 24 new L-values for p = 1 mod 9 to 3000; the points-or-commas choice is global (Cassels-Tate), not a local symbol.
 - t263: SU(3) flux sectors at three grains, box near 1.0 fm: electric suppressed at every grain (P2, P5 pass); finest grain statistics-limited (P1, P3, P4 fail there); plaquettes 1-2% low, to check.
 - su3_lattice.py: refuses odd L (checkerboard update invalid on odd periodic lattices); t263's beta 6.0, L = 11 point void.
+- t264: SU(3) at beta 6.0, L = 10: magnetic 1.20, electric 0.05, laws -0.12, plaquette 0.5921; all six predictions pass. Confined pattern across three grains (0.17, 0.12, 0.09 fm).

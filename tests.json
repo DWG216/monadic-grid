@@ -4576,5 +4576,23 @@
   ],
   "group": "aws",
   "timeout": 21600
+ },
+ {
+  "script": "scripts/current/t263_grains.py",
+  "args": [
+   "10:6.0",
+   "10000",
+   "1000",
+   "8",
+   "16"
+  ],
+  "sections": [
+   "437"
+  ],
+  "predictions": [
+   "PREDICTIONS_t264.md"
+  ],
+  "group": "aws",
+  "timeout": 14400
  }
 ]
