@@ -1,0 +1,75 @@
+P1 Jacobi formula matches point counts for q < 500 at p = 19, 73: True
+p   19: pi = 2 + -3w; s = w^0; L(1) = 0: True
+p   37: pi = -7 + -3w; s = w^0; L(1) = 0: True
+p   73: pi = -1 + -9w; s = w^0; L(1) = 0: False
+p  109: pi = -7 + -12w; s = w^0; L(1) = 0: False
+p  127: pi = -13 + -6w; s = w^0; L(1) = 0: True
+p  163: pi = 11 + -3w; s = w^0; L(1) = 0: True
+p  181: pi = -4 + -15w; s = w^0; L(1) = 0: False
+p  199: pi = -13 + -15w; s = w^0; L(1) = 0: False
+p  271: pi = -19 + -9w; s = w^0; L(1) = 0: True
+p  307: pi = -1 + -18w; s = w^0; L(1) = 0: False
+p  379: pi = -22 + -15w; s = w^0; L(1) = 0: True
+p  397: pi = 11 + -12w; s = w^0; L(1) = 0: True
+p  433: pi = -13 + -24w; s = w^0; L(1) = 0: True
+p  487: pi = 2 + -21w; s = w^0; L(1) = 0: False
+p  523: pi = 17 + -9w; s = w^0; L(1) = 0: True
+p  541: pi = -25 + -21w; s = w^0; L(1) = 0: False
+p  577: pi = -19 + -27w; s = w^0; L(1) = 0: False
+p  613: pi = -28 + -9w; s = w^0; L(1) = 0: False
+p  631: pi = 14 + -15w; s = w^0; L(1) = 0: True
+p  739: pi = -7 + -30w; s = w^0; L(1) = 0: False
+p  757: pi = -28 + -27w; s = w^0; L(1) = 0: False
+p  811: pi = -31 + -6w; s = w^0; L(1) = 0: False
+p  829: pi = -13 + -33w; s = w^0; L(1) = 0: True
+p  883: pi = -34 + -21w; s = w^0; L(1) = 0: True
+p  919: pi = 17 + -18w; s = w^0; L(1) = 0: True
+p  937: pi = 29 + -3w; s = w^0; L(1) = 0: True
+p  991: pi = 26 + -9w; s = w^0; L(1) = 0: False
+p 1009: pi = 8 + -27w; s = w^0; L(1) = 0: False
+p 1063: pi = -34 + -3w; s = w^0; L(1) = 0: True
+p 1117: pi = -37 + -9w; s = w^0; L(1) = 0: False
+p 1153: pi = -16 + -39w; s = w^0; L(1) = 0: False
+p 1171: pi = -25 + -39w; s = w^0; L(1) = 0: True
+p 1279: pi = 5 + -33w; s = w^0; L(1) = 0: False
+p 1297: pi = -7 + -39w; s = w^0; L(1) = 0: False
+p 1423: pi = -31 + -42w; s = w^0; L(1) = 0: False
+p 1459: pi = -43 + -30w; s = w^0; L(1) = 0: True
+p 1531: pi = -19 + -45w; s = w^0; L(1) = 0: True
+p 1549: pi = -28 + -45w; s = w^0; L(1) = 0: False
+p 1567: pi = 38 + -3w; s = w^0; L(1) = 0: True
+p 1621: pi = 35 + -9w; s = w^0; L(1) = 0: True
+p 1657: pi = 23 + -24w; s = w^0; L(1) = 0: True
+p 1693: pi = -43 + -39w; s = w^0; L(1) = 0: False
+p 1747: pi = 14 + -33w; s = w^0; L(1) = 0: False
+p 1783: pi = -46 + -9w; s = w^0; L(1) = 0: False
+p 1801: pi = -49 + -24w; s = w^0; L(1) = 0: True
+p 1873: pi = -49 + -33w; s = w^0; L(1) = 0: False
+p 1999: pi = 5 + -42w; s = w^0; L(1) = 0: False
+p 2017: pi = -7 + -48w; s = w^0; L(1) = 0: False (L = 1.258408459, t-spread 1.3e-15, new)
+p 2053: pi = -52 + -21w; s = w^0; L(1) = 0: False (L = 1.251009512, t-spread 8.9e-16, new)
+p 2089: pi = -43 + -48w; s = w^0; L(1) = 0: True (L = 0.000000000, t-spread 4.8e-16, new)
+p 2143: pi = -49 + -6w; s = w^0; L(1) = 0: False (L = 1.233245496, t-spread 2.2e-16, new)
+p 2161: pi = -40 + -51w; s = w^0; L(1) = 0: False (L = 1.229811848, t-spread 2.2e-16, new)
+p 2179: pi = 35 + -18w; s = w^0; L(1) = 0: False (L = 1.226416124, t-spread 6.7e-16, new)
+p 2251: pi = -19 + -54w; s = w^0; L(1) = 0: False (L = 4.852792868, t-spread 0.0e+00, new)
+p 2269: pi = -55 + -27w; s = w^0; L(1) = 0: True (L = 0.000000000, t-spread 3.8e-16, new)
+p 2287: pi = -37 + -54w; s = w^0; L(1) = 0: False (L = 1.206798811, t-spread 2.2e-16, new)
+p 2341: pi = -55 + -36w; s = w^0; L(1) = 0: False (L = 4.789789730, t-spread 1.8e-15, new)
+p 2377: pi = 23 + -33w; s = w^0; L(1) = 0: False (L = 4.765485939, t-spread 0.0e+00, new)
+p 2467: pi = -34 + -57w; s = w^0; L(1) = 0: False (L = 4.706815806, t-spread 8.9e-16, new)
+p 2503: pi = -49 + -51w; s = w^0; L(1) = 0: False (L = 1.171035278, t-spread 4.4e-16, new)
+p 2521: pi = 41 + -15w; s = w^0; L(1) = 0: False (L = 1.168241545, t-spread 6.7e-16, new)
+p 2539: pi = -58 + -33w; s = w^0; L(1) = 0: True (L = -0.000000000, t-spread 8.2e-16, new)
+p 2557: pi = -52 + -3w; s = w^0; L(1) = 0: True (L = 0.000000000, t-spread 2.4e-16, new)
+p 2593: pi = -16 + -57w; s = w^0; L(1) = 0: False (L = 4.629308045, t-spread 0.0e+00, new)
+p 2647: pi = -43 + -57w; s = w^0; L(1) = 0: True (L = -0.000000000, t-spread 4.7e-16, new)
+p 2683: pi = 38 + -21w; s = w^0; L(1) = 0: False (L = 1.144238889, t-spread 6.7e-16, new)
+p 2719: pi = -58 + -15w; s = w^0; L(1) = 0: False (L = 1.139166467, t-spread 1.1e-15, new)
+p 2791: pi = -61 + -30w; s = w^0; L(1) = 0: True (L = 0.000000000, t-spread 3.4e-16, new)
+p 2917: pi = 47 + -12w; s = w^0; L(1) = 0: False (L = 1.112785485, t-spread 1.8e-15, new)
+p 2953: pi = 11 + -48w; s = w^0; L(1) = 0: False (L = 1.108244997, t-spread 2.2e-16, new)
+p 2971: pi = -55 + -54w; s = w^0; L(1) = 0: False (L = 4.424009346, t-spread 1.8e-15, new)
+in-sample: 47 primes; symbol values with L = 0: [0] with L != 0: [0]
+out-of-sample: 24 primes; zero share 0.25
+SCORES  P1 False  P2 None  P3 None

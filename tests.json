@@ -4547,5 +4547,16 @@
   ],
   "group": "aws",
   "timeout": 10800
+ },
+ {
+  "script": "scripts/current/t262_mirror_symbol.py",
+  "args": [],
+  "sections": [
+   "435"
+  ],
+  "predictions": [
+   "PREDICTIONS_t262.md"
+  ],
+  "timeout": 3000
  }
 ]
