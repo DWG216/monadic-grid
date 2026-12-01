@@ -297,3 +297,4 @@
 - t260: SU(3) flux sectors at L = 10, beta 5.7: magnetic 1.12, electric 0.13, laws -0.13; P1 (precision) fails, P2 to P5 pass; ln r1 offset persists at about -0.4.
 - t261: SU(3) L = 8 cold versus hot start: ln r1 -0.16 and +0.23, no start dependence beyond scatter; one cold chain drifts 3.2 sigma; quoted errors too small by about 1.8; the t259/t260 offset is scatter.
 - t262: the mirror cubic symbol (pibar/pi)_3 is identically 1 (degenerate registration, P1 fails); 24 new L-values for p = 1 mod 9 to 3000; the points-or-commas choice is global (Cassels-Tate), not a local symbol.
+- t263: SU(3) flux sectors at three grains, box near 1.0 fm: electric suppressed at every grain (P2, P5 pass); finest grain statistics-limited (P1, P3, P4 fail there); plaquettes 1-2% low, to check.

@@ -7,3 +7,12 @@ Run: t263_grains.py, (L, beta) = (6, 5.7), (8, 5.85), (11, 6.0); 8 Gauss points,
 - P3: R(dyonic, the laws) < 0.2 at all three grains.
 - P4: binned error on ln r1 below 0.3 at all three grains.
 - P5: the electric label does not come free as the grain shrinks: R(electric) at beta 6.0 is at most R(electric) at beta 5.7 plus 0.15.
+
+## Scoring (2026-12-01), t263_aws_results.log (2.9 h, about $2.10)
+- P1 FAIL: R(magnetic) = 0.85, 0.86, 0.53; the finest grain (beta 6.0, L = 11) is below 0.7.
+- P2 PASS: R(electric) = -0.03, 0.12, -0.08.
+- P3 FAIL: R(laws) = 0.09, 0.01, 0.28; the finest grain is above 0.2.
+- P4 FAIL: binned errors on ln r1 = 0.19, 0.30, 0.36; the finest grain is above 0.3.
+- P5 PASS: R(electric) does not rise as the grain shrinks (-0.08 at beta 6.0 against -0.03 at 5.7).
+Read off: the electric label stays suppressed at all three grains. The finest grain's R(magnetic) and R(laws) are set by ln r2 = -1.20 +- 0.61 (2 sigma from 0) with the largest errors of the run, so at beta 6.0 the magnetic/law split is not resolved: statistics-limited (P4 fails there).
+Post hoc concern, labelled: the mean plaquettes (0.5437, 0.5724, 0.5823) sit 1 to 2% below the standard values (about 0.549, 0.575, 0.594), most at beta 6.0, although t258 reproduced 0.5947 at beta 6.0, L = 8 from a cold start. The twisted stack is too small to account for this (0.14% of plaquettes at L = 11). Possible incomplete thermalisation from hot starts at L = 11 or a fault in the hot start; the beta 6.0 numbers are not interpreted until the plaquette is checked (per-chain plaquettes, cold against hot, at L = 11).

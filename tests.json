@@ -4558,5 +4558,23 @@
    "PREDICTIONS_t262.md"
   ],
   "timeout": 3000
+ },
+ {
+  "script": "scripts/current/t263_grains.py",
+  "args": [
+   "6:5.7,8:5.85,11:6.0",
+   "10000",
+   "1000",
+   "8",
+   "16"
+  ],
+  "sections": [
+   "436"
+  ],
+  "predictions": [
+   "PREDICTIONS_t263.md"
+  ],
+  "group": "aws",
+  "timeout": 21600
  }
 ]
