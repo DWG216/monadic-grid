@@ -307,3 +307,4 @@
 - t269: 3-covering search (box 1500) finds no points for the four primes t268 left open (P1 fails, P2 passes; post hoc controls nearby find points).
 - t270: L(1) for the four open primes, new a_q from cubic residues (validated against point counts and ten t268 controls): all four nonzero, so rank 0 is proved (Coates-Wiles); both predictions pass. Post hoc: L(1) p^(2/3) is about 16 times the controls', pointing to a 2-part of Sha of order 16 beside the 3-plane.
 - t271: whether 2, 3, 5 or 7 is a cube mod p does not decide points or commas for the 372 primes p = 1 mod 9 below 20000 (shares 0.30 to 0.37 in every class; every large joint cell mixed); all three pass.
+- t272: for all 372 primes p = 1 mod 9 below 20000, p divides the Rodriguez Villegas-Zagier value V_{(p-1)/3}(0) exactly when rank is 2; no exceptions. The Cassels-Tate choice on the plane <chi_9, chi_p> has a closed form in p. Both pass.

@@ -4672,5 +4672,16 @@
    "PREDICTIONS_t271.md"
   ],
   "timeout": 120
+ },
+ {
+  "script": "scripts/current/t272_vz_rule.py",
+  "args": [],
+  "sections": [
+   "449"
+  ],
+  "predictions": [
+   "PREDICTIONS_t272.md"
+  ],
+  "timeout": 600
  }
 ]
