@@ -1,0 +1,15 @@
+P1 monomial support k = 2n mod 3 for n <= 90: True
+V_n(0) for n = 3, 6, ..., 15: [(3, -2), (6, -152), (9, -6848), (12, -8103296), (15, 22483912960)]
+P2 V_n(0) = 0 iff 3 does not divide n, n <= 300: True (zero part True , nonzero part True )
+p 7 (mod 9 = 7): sign +1, conductor 81 p^2, t-spread 2.6e-03, L(1) = 0.039339
+p 13 (mod 9 = 4): sign +1, conductor 81 p^2, t-spread 6.3e-04, L(1) = 0.242277
+p 17 (mod 9 = 8): sign +1, conductor 243 p^2, t-spread 5.6e-04, L(1) = 0.243413
+p 31 (mod 9 = 4): sign +1, conductor 243 p^2, t-spread 1.8e-03, L(1) = 0.193873
+p 43 (mod 9 = 7): sign -1, conductor 243 p^2, t-spread 2.4e-03, L(1) = 0.000000
+p 53 (mod 9 = 8): sign +1, conductor 9 p^2, t-spread 6.7e-04, L(1) = 0.802316
+p 61 (mod 9 = 7): sign +1, conductor 81 p^2, t-spread 4.2e-03, L(1) = 0.118823
+p 67 (mod 9 = 4): sign +1, conductor 81 p^2, t-spread 6.3e-04, L(1) = 0.446003
+p 71 (mod 9 = 8): sign +1, conductor 81 p^2, t-spread 3.7e-04, L(1) = 0.112164
+p 79 (mod 9 = 7): sign -1, conductor 243 p^2, t-spread 2.5e-03, L(1) = 0.000000
+SCORES  P1 True  P2 True  P3 False
+ELAPSED 1 s

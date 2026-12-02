@@ -4683,5 +4683,16 @@
    "PREDICTIONS_t272.md"
   ],
   "timeout": 600
+ },
+ {
+  "script": "scripts/current/t273_counting_step.py",
+  "args": [],
+  "sections": [
+   "450"
+  ],
+  "predictions": [
+   "PREDICTIONS_t273.md"
+  ],
+  "timeout": 600
  }
 ]
