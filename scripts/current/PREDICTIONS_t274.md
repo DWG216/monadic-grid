@@ -1,0 +1,6 @@
+# PREDICTIONS t274: is the cube-sum polynomial the Taylor expansion of eta at the Fermat point?
+Written and pushed before the code runs. Hypothesis (from the shape of the recurrence, §450 follow-up): the V_{n-1} coefficient 4n(2n - 1) x = 8 n(n + k - 1) x with k = 1/2 is Zagier's modified-derivative recursion for a weight-1/2 form, with x proportional to E4 (which vanishes at rho = e^(2 pi i/3), the j = 0 point, the Fermat cubic whose twists are x^3 + y^3 = p). Candidate: eta, Taylor-expanded at rho by the Maass-Shimura derivatives delta^n eta(rho) (canonical Taylor coefficients at a CM point). Then V_n(0) would be these coefficients up to a factor a b^n.
+Test (scale-free): with c_n = delta^n eta(rho), compare R2 = c_6 c_0 / c_3^2 and R3 = c_9 c_0^2 / c_3^3 against W: V_6(0) V_0(0) / V_3(0)^2 = -38 and V_9(0) / V_3(0)^3 = 856.
+- P1: delta^n eta(rho) = 0 (relative size below 1e-30) for n = 1, 2, 4, 5, 7, 8.
+- P2: R2 = -38 and R3 = 856 to 20 digits, either for c_n as defined or for c_n / n! (the two normalizations; the claim passes if one of them matches both ratios).
+If P2 fails, the Hesse/eta identification is not checked and §450's cusp statement stays 'consistent, not derived' or is withdrawn.
