@@ -303,3 +303,4 @@
 - t265: x^3 + y^3 = p, p = 1 mod 9 below 3000: rank exactly 2 certified for all 28 primes with L(1) = 0 (points on all four Selmer lines); no points for the 43 others. P1-P3 pass, P4 fails.
 - t266: one form s^3 - 3s^2t + t^3 certifies 232 cube-sum primes p = 1 mod 9 and 237 with p = 8 mod 9 below 100000; P1, P2, P5 pass; P3, P4 fail on the box.
 - t267: Z3 BF counts with theta: T^4 gives 729, 27, 27; CP^2 gives 3, -i sqrt 3, +i sqrt 3, so theta = pi (p = 2 mod 3) is not time-reversal invariant alone. All pass (P3 a consistency check).
+- t268: PARI 2-descent on the rented machine for all 372 primes p = 1 mod 9 below 20000: ranks agree with t265 below 3000, 368 settled, every settled rank 0 or 2, rank-2 share 0.40 (3000-10000) and 0.29 (10000-20000); all four pass. Unsettled: 10531, 15319, 15859, 19891 (bounds 0 to 2).

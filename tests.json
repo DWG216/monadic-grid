@@ -4627,5 +4627,17 @@
    "PREDICTIONS_t267.md"
   ],
   "timeout": 120
+ },
+ {
+  "script": "scripts/current/t268_pari_ranks.py",
+  "args": [],
+  "sections": [
+   "447"
+  ],
+  "predictions": [
+   "PREDICTIONS_t268.md"
+  ],
+  "group": "aws",
+  "timeout": 3600
  }
 ]
