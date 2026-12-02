@@ -300,3 +300,4 @@
 - t263: SU(3) flux sectors at three grains, box near 1.0 fm: electric suppressed at every grain (P2, P5 pass); finest grain statistics-limited (P1, P3, P4 fail there); plaquettes 1-2% low, to check.
 - su3_lattice.py: refuses odd L (checkerboard update invalid on odd periodic lattices); t263's beta 6.0, L = 11 point void.
 - t264: SU(3) at beta 6.0, L = 10: magnetic 1.20, electric 0.05, laws -0.12, plaquette 0.5921; all six predictions pass. Confined pattern across three grains (0.17, 0.12, 0.09 fm).
+- t265: x^3 + y^3 = p, p = 1 mod 9 below 3000: rank exactly 2 certified for all 28 primes with L(1) = 0 (points on all four Selmer lines); no points for the 43 others. P1-P3 pass, P4 fails.

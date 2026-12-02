@@ -4594,5 +4594,16 @@
   ],
   "group": "aws",
   "timeout": 14400
+ },
+ {
+  "script": "scripts/current/t265_certify.py",
+  "args": [],
+  "sections": [
+   "439"
+  ],
+  "predictions": [
+   "PREDICTIONS_t265.md"
+  ],
+  "timeout": 600
  }
 ]
