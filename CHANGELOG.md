@@ -304,3 +304,5 @@
 - t266: one form s^3 - 3s^2t + t^3 certifies 232 cube-sum primes p = 1 mod 9 and 237 with p = 8 mod 9 below 100000; P1, P2, P5 pass; P3, P4 fail on the box.
 - t267: Z3 BF counts with theta: T^4 gives 729, 27, 27; CP^2 gives 3, -i sqrt 3, +i sqrt 3, so theta = pi (p = 2 mod 3) is not time-reversal invariant alone. All pass (P3 a consistency check).
 - t268: PARI 2-descent on the rented machine for all 372 primes p = 1 mod 9 below 20000: ranks agree with t265 below 3000, 368 settled, every settled rank 0 or 2, rank-2 share 0.40 (3000-10000) and 0.29 (10000-20000); all four pass. Unsettled: 10531, 15319, 15859, 19891 (bounds 0 to 2).
+- t269: 3-covering search (box 1500) finds no points for the four primes t268 left open (P1 fails, P2 passes; post hoc controls nearby find points).
+- t270: L(1) for the four open primes, new a_q from cubic residues (validated against point counts and ten t268 controls): all four nonzero, so rank 0 is proved (Coates-Wiles); both predictions pass. Post hoc: L(1) p^(2/3) is about 16 times the controls', pointing to a 2-part of Sha of order 16 beside the 3-plane.

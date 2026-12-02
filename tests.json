@@ -4639,5 +4639,27 @@
   ],
   "group": "aws",
   "timeout": 3600
+ },
+ {
+  "script": "scripts/current/t269_open_four.py",
+  "args": [],
+  "sections": [
+   "447"
+  ],
+  "predictions": [
+   "PREDICTIONS_t269.md"
+  ],
+  "timeout": 600
+ },
+ {
+  "script": "scripts/current/t270_open_L.py",
+  "args": [],
+  "sections": [
+   "447"
+  ],
+  "predictions": [
+   "PREDICTIONS_t270.md"
+  ],
+  "timeout": 600
  }
 ]

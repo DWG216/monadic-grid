@@ -1,0 +1,17 @@
+combo fitted on q < 200 at p = 19: [(-1, 1, 1), (-1, -1, 0)] ; validated q < 500 at p = 19, 73: True
+p 10099: L(1) = 0.0000000000  t-spread 1.0e-15  (control rank 2)
+p 12097: L(1) = 0.0000000000  t-spread 2.6e-16  (control rank 2)
+p 14149: L(1) = 0.0000000000  t-spread 8.9e-16  (control rank 2)
+p 17011: L(1) = 0.0000000000  t-spread 3.4e-16  (control rank 2)
+p 19927: L(1) = -0.0000000000  t-spread 1.4e-16  (control rank 2)
+p 10009: L(1) = 2.9511187805  t-spread 0.0e+00  (control rank 0)
+p 12007: L(1) = 0.6943505089  t-spread 1.1e-16  (control rank 0)
+p 14221: L(1) = 0.6562664705  t-spread 0.0e+00  (control rank 0)
+p 17029: L(1) = 0.6180076910  t-spread 1.1e-16  (control rank 0)
+p 19963: L(1) = 0.5861134120  t-spread 6.7e-16  (control rank 0)
+p 10531: L(1) = 11.6061195585  t-spread 1.8e-15  (OPEN)
+p 15319: L(1) = 10.2431477921  t-spread 1.8e-15  (OPEN)
+p 15859: L(1) = 10.1255427428  t-spread 0.0e+00  (OPEN)
+p 19891: L(1) = 9.3891160109  t-spread 1.8e-15  (OPEN)
+SCORES  P1 True  P2 True
+ELAPSED 7 s
