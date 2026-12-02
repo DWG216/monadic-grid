@@ -1,0 +1,6 @@
+N =  4, T = 100: g* = 0.65  (sqrt(N/T) = 0.200; ratio 3.25); own prob at g*/2 0.08, at 2 g* 1.00
+N =  8, T = 100: g* = 0.90  (sqrt(N/T) = 0.283; ratio 3.18); own prob at g*/2 0.07, at 2 g* 1.00
+N = 16, T = 100: g* = 1.25  (sqrt(N/T) = 0.400; ratio 3.12); own prob at g*/2 0.06, at 2 g* 1.00
+N =  8, T = 400: g* = 0.45  (sqrt(N/T) = 0.141; ratio 3.18); own prob at g*/2 0.06, at 2 g* 1.00
+g*(N 16)/g*(N 8) = 1.39; g*(T 100)/g*(T 400) = 2.00; false alarm at g = 0: 0.0015
+SCORES  P1 True  P2 True  P3 True

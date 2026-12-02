@@ -4727,5 +4727,16 @@
    "PREDICTIONS_t276.md"
   ],
   "timeout": 7200
+ },
+ {
+  "script": "scripts/current/t278_bicameral.py",
+  "args": [],
+  "sections": [
+   "454"
+  ],
+  "predictions": [
+   "PREDICTIONS_t278.md"
+  ],
+  "timeout": 600
  }
 ]
