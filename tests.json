@@ -4605,5 +4605,16 @@
    "PREDICTIONS_t265.md"
   ],
   "timeout": 600
+ },
+ {
+  "script": "scripts/current/t266_sieve.py",
+  "args": [],
+  "sections": [
+   "441"
+  ],
+  "predictions": [
+   "PREDICTIONS_t266.md"
+  ],
+  "timeout": 600
  }
 ]

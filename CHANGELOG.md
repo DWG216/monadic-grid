@@ -301,3 +301,4 @@
 - su3_lattice.py: refuses odd L (checkerboard update invalid on odd periodic lattices); t263's beta 6.0, L = 11 point void.
 - t264: SU(3) at beta 6.0, L = 10: magnetic 1.20, electric 0.05, laws -0.12, plaquette 0.5921; all six predictions pass. Confined pattern across three grains (0.17, 0.12, 0.09 fm).
 - t265: x^3 + y^3 = p, p = 1 mod 9 below 3000: rank exactly 2 certified for all 28 primes with L(1) = 0 (points on all four Selmer lines); no points for the 43 others. P1-P3 pass, P4 fails.
+- t266: one form s^3 - 3s^2t + t^3 certifies 232 cube-sum primes p = 1 mod 9 and 237 with p = 8 mod 9 below 100000; P1, P2, P5 pass; P3, P4 fail on the box.
