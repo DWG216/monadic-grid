@@ -1,0 +1,15 @@
+max probability of each regime: {'neither': np.float64(0.995), 'R only': np.float64(1.0), 'L only': np.float64(1.0), 'both': np.float64(1.0)}
+g_R = 0: L threshold 0.90, predicted 0.91, ratio 0.99
+g_R = 1: L threshold 0.95, predicted 0.96, ratio 0.99
+g_R = 2: L threshold 1.15, predicted 1.11, ratio 1.04
+g_R = 3: L threshold 1.30, predicted 1.32, ratio 0.99
+both own at g_R = g_L = 2: 0.99
+regime map (rows g_R, cols g_L; n neither, R, L, B both; majority):
+g_R 0.00: n n L L L L L
+g_R 0.50: n n L L L L L
+g_R 1.00: R R B L L L L
+g_R 1.50: R R R B B B B
+g_R 2.00: R R R B B B B
+g_R 2.50: R R R B B B B
+g_R 3.00: R R R B B B B
+SCORES  P1 True  P2 True  P3 True

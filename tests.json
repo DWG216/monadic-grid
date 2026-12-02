@@ -4750,5 +4750,16 @@
   ],
   "group": "aws",
   "timeout": 2400
+ },
+ {
+  "script": "scripts/current/t279_two_wills.py",
+  "args": [],
+  "sections": [
+   "456"
+  ],
+  "predictions": [
+   "PREDICTIONS_t279.md"
+  ],
+  "timeout": 900
  }
 ]
