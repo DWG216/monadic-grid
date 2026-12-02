@@ -4705,5 +4705,16 @@
    "PREDICTIONS_t274.md"
   ],
   "timeout": 120
+ },
+ {
+  "script": "scripts/current/t275_x_is_j_cuberoot.py",
+  "args": [],
+  "sections": [
+   "452"
+  ],
+  "predictions": [
+   "PREDICTIONS_t275.md"
+  ],
+  "timeout": 120
  }
 ]

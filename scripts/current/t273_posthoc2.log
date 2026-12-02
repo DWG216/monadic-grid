@@ -1,0 +1,11 @@
+p 7 (mod 9 = 7): sign -1, conductor 9 p^2, t-spread 1.1e-17, L(1) = 0.000000
+p 13 (mod 9 = 4): sign -1, conductor 27 p^2, t-spread 2.1e-17, L(1) = 0.000000
+p 17 (mod 9 = 8): sign -1, conductor 27 p^2, t-spread 4.9e-17, L(1) = 0.000000
+p 31 (mod 9 = 4): sign -1, conductor 27 p^2, t-spread 1.1e-17, L(1) = 0.000000
+p 43 (mod 9 = 7): sign -1, conductor 9 p^2, t-spread 6.0e-17, L(1) = 0.000000
+p 53 (mod 9 = 8): sign -1, conductor 27 p^2, t-spread 9.1e-17, L(1) = 0.000000
+p 61 (mod 9 = 7): sign -1, conductor 9 p^2, t-spread 1.8e-17, L(1) = 0.000000
+p 67 (mod 9 = 4): sign -1, conductor 27 p^2, t-spread 5.2e-17, L(1) = 0.000000
+p 71 (mod 9 = 8): sign -1, conductor 27 p^2, t-spread 6.5e-17, L(1) = 0.000000
+p 79 (mod 9 = 7): sign -1, conductor 9 p^2, t-spread 1.5e-16, L(1) = 0.000000
+SCORES  P1 True  P2 True  P3 True
