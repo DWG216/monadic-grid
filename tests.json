@@ -4694,5 +4694,16 @@
    "PREDICTIONS_t273.md"
   ],
   "timeout": 600
+ },
+ {
+  "script": "scripts/current/t274_eta_fermat.py",
+  "args": [],
+  "sections": [
+   "451"
+  ],
+  "predictions": [
+   "PREDICTIONS_t274.md"
+  ],
+  "timeout": 120
  }
 ]
