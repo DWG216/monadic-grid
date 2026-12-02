@@ -1,0 +1,6 @@
+# PREDICTIONS t267: the Z3 BF count at theta = pi, exactly
+Written and pushed before the code runs. Context: §435 (time reversal at theta = 0 fixes the electric and magnetic lines; at theta = pi it fixes the electric line and the law (1,1)), Gaiotto-Kapustin-Komargodski-Seiberg section 2.3 (odd N: no anomaly at theta = pi, but no single counterterm keeps time reversal at theta = 0 and theta = pi together).
+Model: the Z3 two-form (BF) gauge field B in H^2(M; Z3) with the theta term weight w^(2 p q(B)), q(B) = the cup square of B and 2 = 1/2 mod 3; theta = 2 pi p, so theta = pi is p = 1/2 = 2 (mod 3). Partition function Z_p(M) = sum over B. Manifolds: the four-torus (even form, 3 hyperbolic planes) and CP^2 (odd form, q(x) = x^2). Time reversal sends p to -p (complex conjugation of Z).
+- P1: on the four-torus, Z_0 = 729 and Z_1 = Z_2 = 27 (real): the torus does not see time reversal.
+- P2: on CP^2, Z_1 and Z_2 are complex conjugates, purely imaginary (plus or minus i sqrt 3), so the theory at theta = pi (p = 2) is not time-reversal invariant by itself.
+- P3: time reversal composed with one counting step (p to p + 1) maps p = 2 to itself only in the combination fixed by GKKS; concretely, the map p to -p + 1 has the fixed point p = 2 (mod 3), and p to -p has the fixed point p = 0, so no p is fixed by both.
