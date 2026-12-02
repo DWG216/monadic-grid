@@ -306,3 +306,4 @@
 - t268: PARI 2-descent on the rented machine for all 372 primes p = 1 mod 9 below 20000: ranks agree with t265 below 3000, 368 settled, every settled rank 0 or 2, rank-2 share 0.40 (3000-10000) and 0.29 (10000-20000); all four pass. Unsettled: 10531, 15319, 15859, 19891 (bounds 0 to 2).
 - t269: 3-covering search (box 1500) finds no points for the four primes t268 left open (P1 fails, P2 passes; post hoc controls nearby find points).
 - t270: L(1) for the four open primes, new a_q from cubic residues (validated against point counts and ten t268 controls): all four nonzero, so rank 0 is proved (Coates-Wiles); both predictions pass. Post hoc: L(1) p^(2/3) is about 16 times the controls', pointing to a 2-part of Sha of order 16 beside the 3-plane.
+- t271: whether 2, 3, 5 or 7 is a cube mod p does not decide points or commas for the 372 primes p = 1 mod 9 below 20000 (shares 0.30 to 0.37 in every class; every large joint cell mixed); all three pass.

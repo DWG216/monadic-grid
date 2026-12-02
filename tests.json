@@ -4661,5 +4661,16 @@
    "PREDICTIONS_t270.md"
   ],
   "timeout": 600
+ },
+ {
+  "script": "scripts/current/t271_residues.py",
+  "args": [],
+  "sections": [
+   "448"
+  ],
+  "predictions": [
+   "PREDICTIONS_t271.md"
+  ],
+  "timeout": 120
  }
 ]
