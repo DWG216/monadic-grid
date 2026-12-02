@@ -4738,5 +4738,17 @@
    "PREDICTIONS_t278.md"
   ],
   "timeout": 600
+ },
+ {
+  "script": "scripts/current/t277_pari_points.py",
+  "args": [],
+  "sections": [
+   "455"
+  ],
+  "predictions": [
+   "PREDICTIONS_t277.md"
+  ],
+  "group": "aws",
+  "timeout": 2400
  }
 ]

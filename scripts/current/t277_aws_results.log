@@ -1,0 +1,5 @@
+t277 on the rented machine (PARI 2.15.4), 2026-12-02, run 18:47:06-18:47:11 UTC; console read back at about 19:00, machine stopped then.
+PARI stack size set to 4000000000 bytes, maximum size set to 4000002048
+primes 215  rank 2 proved 208  open [(32833, 0, 2), (35353, 0, 2), (42283, 0, 2), (66457, 0, 2), (72253, 0, 2), (75169, 0, 2), (86131, 0, 2)]
+SCORES  P1 True  P2 True  P3 True
+ELAPSED 5 s
