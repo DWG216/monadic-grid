@@ -4616,5 +4616,16 @@
    "PREDICTIONS_t266.md"
   ],
   "timeout": 600
+ },
+ {
+  "script": "scripts/current/t267_bf_theta.py",
+  "args": [],
+  "sections": [
+   "443"
+  ],
+  "predictions": [
+   "PREDICTIONS_t267.md"
+  ],
+  "timeout": 120
  }
 ]

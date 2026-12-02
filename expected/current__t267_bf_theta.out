@@ -1,0 +1,5 @@
+p = 0: Z(T^4) = 729.000+0.000i   Z(CP^2) = 3.000+0.000i
+p = 1: Z(T^4) = 27.000+0.000i   Z(CP^2) = -0.000-1.732i
+p = 2: Z(T^4) = 27.000+0.000i   Z(CP^2) = 0.000+1.732i
+time reversal fixed p: [0]  time reversal with a counting step fixed p: [2]
+SCORES  P1 True  P2 True  P3 True
