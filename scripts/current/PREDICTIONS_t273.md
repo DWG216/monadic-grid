@@ -1,0 +1,5 @@
+# PREDICTIONS t273: the counting step inside the Rodriguez Villegas-Zagier polynomials
+Written and pushed before the code runs. Derivation (by hand, §450): the recurrence V_{n+1} = (8x^3 - 1) V_n' - (16n + 3) x^2 V_n - 4n(2n - 1) x V_{n-1} commutes with the counting step x -> w x up to a phase, and by induction V_n(w x) = w^(2n) V_n(x). So V_n contains only monomials x^k with k = 2n (mod 3), and V_n(0) = 0 unless 3 | n. With n = (p - 1)/3 this says: the residue test is trivial (always 0) for p = 4, 7 mod 9 and live only for p = 1 mod 9.
+- P1: for n <= 90, every monomial x^k of V_n (exact integers) has k = 2n mod 3.
+- P2: V_n(0) = 0 for every n <= 300 with 3 not dividing n, and V_n(0) != 0 for every n <= 300 with 3 | n.
+- P3: the trivial vanishing for p = 4, 7 mod 9 agrees with the parity side: the root number of x^3 + y^3 = p is -1 for every prime p = 4, 7, 8 mod 9 below 2000 (computed from the classical formula, cross-checked by the sign of the functional equation numerically for the first ten).
