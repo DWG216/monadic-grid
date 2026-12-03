@@ -1,0 +1,15 @@
+P1: sum |W| of the Strange state = 1.666666666666666 (5/3 = 1.666666666666667)
+point maps: F [[0, 2], [1, 0]] [0, 0]  P [[1, 0], [1, 1]] [0, 0]
+SUM point map (a1, b1 - b2, a1 + a2, b2) verified: True
+measurement indicator (3 W_E): {(0, 0): 1, (0, 1): 1, (0, 2): 1, (1, 0): 0, (1, 1): 0, (1, 2): 0, (2, 0): 0, (2, 1): 0, (2, 2): 0}
+t 1: estimate -0.0013, sd per sample 1.054, M = (5/3)^t = 1.667, exact 0.0000, z -1.24
+t 2: estimate -0.0004, sd per sample 1.758, M = (5/3)^t = 2.778, exact 0.0000, z -0.21
+t 3: estimate 0.4980, sd per sample 2.654, M = (5/3)^t = 4.630, exact 0.5000, z -0.77
+t 4: estimate -0.0112, sd per sample 4.878, M = (5/3)^t = 7.716, exact 0.0000, z -2.30
+t 5: estimate 0.4946, sd per sample 7.480, M = (5/3)^t = 12.860, exact 0.5000, z -0.72
+t 6: estimate -0.0209, sd per sample 13.573, M = (5/3)^t = 21.433, exact 0.0000, z -1.54
+t 7: estimate 0.2664, sd per sample 20.655, M = (5/3)^t = 35.722
+t 8: estimate 0.4690, sd per sample 34.698, M = (5/3)^t = 59.537
+P2: fitted slope of log(sd) vs t = 0.503 (log 5/3 = 0.511, ratio 0.984)
+P4: stabilizer-state sd for t = 1 to 8: [np.float64(0.471), np.float64(0.471), np.float64(0.472), np.float64(0.0), np.float64(0.472), np.float64(0.471), np.float64(0.472), np.float64(0.472)]
+SCORES  P1 True  P2 True  P3 True  P4 True

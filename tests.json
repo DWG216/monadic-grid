@@ -4761,5 +4761,16 @@
    "PREDICTIONS_t279.md"
   ],
   "timeout": 900
+ },
+ {
+  "script": "scripts/current/t287_negativity_cost.py",
+  "args": [],
+  "sections": [
+   "457"
+  ],
+  "predictions": [
+   "PREDICTIONS_t287.md"
+  ],
+  "timeout": 1800
  }
 ]
