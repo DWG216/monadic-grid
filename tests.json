@@ -5008,5 +5008,16 @@
    "PREDICTIONS_t308.md"
   ],
   "timeout": 120
+ },
+ {
+  "script": "scripts/current/t309_m52.py",
+  "args": [],
+  "sections": [
+   "480"
+  ],
+  "predictions": [
+   "PREDICTIONS_t309.md"
+  ],
+  "timeout": 3000
  }
 ]
