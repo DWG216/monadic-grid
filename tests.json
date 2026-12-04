@@ -4783,5 +4783,16 @@
    "PREDICTIONS_t288.md"
   ],
   "timeout": 600
+ },
+ {
+  "script": "scripts/current/t289_fermat51.py",
+  "args": [],
+  "sections": [
+   "459"
+  ],
+  "predictions": [
+   "PREDICTIONS_t289.md"
+  ],
+  "timeout": 600
  }
 ]
