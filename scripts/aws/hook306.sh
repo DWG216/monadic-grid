@@ -1,0 +1,12 @@
+#cloud-boothook
+#!/bin/sh
+mkdir -p /opt/t306
+if [ ! -f /opt/t306/started ]; then
+touch /opt/t306/started
+echo 'IiIidDMwNjogdGhlIGxhc3QgNyBwcmltZXMgb2YgdGhlIGN1YmUtc3VtIHJ1bGUgYmVsb3cgMTAwMDAwOiBlbGxyYW5rIHdpdGggcmlzaW5nIGVmZm9ydCBhbmQgc2V2ZXJhbCBzZWVkcyAocmVudGVkIG1hY2hpbmUsIFBBUkkgdmlhIGN5cGFyaTIpLiIiIgppbXBvcnQgY3lwYXJpMiwgdGltZQpwYXJpID0gY3lwYXJpMi5QYXJpKCk7IHBhcmkuYWxsb2NhdGVtZW0oNCoxMCoqOSkKUCA9IFszMjgzMywgMzUzNTMsIDQyMjgzLCA2NjQ1NywgNzIyNTMsIDc1MTY5LCA4NjEzMV0KZm91bmQgPSB7fTsgdDAgPSB0aW1lLnRpbWUoKQpmb3IgcCBpbiBQOgogICAgRSA9IHBhcmkoZidlbGxpbml0KFswLDAsMCwwLC00MzIqe3B9XjJdKScpOyBiZXN0ID0gTm9uZQogICAgZm9yIGVmZm9ydCBpbiAoMSwgMiwgMywgNCwgNSk6CiAgICAgICAgZm9yIHNlZWQgaW4gcmFuZ2UoMSwgNik6CiAgICAgICAgICAgIHBhcmkuc2V0cmFuZCgxMDAwKmVmZm9ydCArIHNlZWQpCiAgICAgICAgICAgIHIgPSBwYXJpLmVsbHJhbmsoRSwgZWZmb3J0KQogICAgICAgICAgICBsbywgaGkgPSBpbnQoclswXSksIGludChyWzFdKQogICAgICAgICAgICBpZiBsbyA+PSAyOgogICAgICAgICAgICAgICAgcHRzID0gcGFyaS5lbGxzYXR1cmF0aW9uKEUsIHJbM10sIDIwMCkKICAgICAgICAgICAgICAgIGhzID0gW3JvdW5kKGZsb2F0KHBhcmkuZWxsaGVpZ2h0KEUsIFEpKSwgMykgZm9yIFEgaW4gcHRzXQogICAgICAgICAgICAgICAgYmVzdCA9IChlZmZvcnQsIHNlZWQsIGxvLCBoaSwgaHMsIFtzdHIoUSkgZm9yIFEgaW4gcHRzXSk7IGJyZWFrCiAgICAgICAgaWYgYmVzdDogYnJlYWsKICAgIGZvdW5kW3BdID0gYmVzdAogICAgcHJpbnQoZidwIHtwfTogJyArIChmJ3JhbmsgMiBwcm92ZWQgKGVmZm9ydCB7YmVzdFswXX0sIHNlZWQge2Jlc3RbMV19KSwgbG93ZXIge2Jlc3RbMl19LCB1cHBlciB7YmVzdFszXX0sIGhlaWdodHMge2Jlc3RbNF19LCBwb2ludHMge2Jlc3RbNV19JyBpZiBiZXN0IGVsc2UgJ25vdCBwcm92ZWQgdXAgdG8gZWZmb3J0IDUnKSwgZicgIHt0aW1lLnRpbWUoKSAtIHQwOi4wZn0gcycsIGZsdXNoPVRydWUpCm4gPSBzdW0oMSBmb3IgdiBpbiBmb3VuZC52YWx1ZXMoKSBpZiB2KQpwcmludChmJ3Byb3ZlZCB7bn0gb2Yge2xlbihQKX0nKQpwcmludCgnU0NPUkVTICBQMScsIG4gPj0gNSwgJyBQMicsIG4gPT0gNywgJyBQMycsIGFsbCgodiBpcyBOb25lKSBvciB2WzJdID09IDIgZm9yIHYgaW4gZm91bmQudmFsdWVzKCkpKQo=' | base64 -d > /opt/t306/t.py
+( cd /opt/t306 && echo "T306 START $(date -u)" > /dev/ttyS0 && python3 -u t.py 2>&1 | while read l; do echo "$l" >> /opt/t306/out.log; echo "T306 $l" > /dev/ttyS0; done; echo "T306 DONE $(date -u)" > /dev/ttyS0; sleep 20; shutdown -h now ) &
+( sleep 7200; shutdown -h now ) &
+else
+( echo T306LOG-BEGIN; sed 's/^/T306L /' /opt/t306/out.log; echo T306LOG-END ) > /dev/ttyS0 2>&1
+( sleep 120; shutdown -h now ) &
+fi
