@@ -4850,5 +4850,16 @@
    "PREDICTIONS_t294.md"
   ],
   "timeout": 3000
+ },
+ {
+  "script": "scripts/current/t295_shell_steps.py",
+  "args": [],
+  "sections": [
+   "466"
+  ],
+  "predictions": [
+   "PREDICTIONS_t295.md"
+  ],
+  "timeout": 3000
  }
 ]

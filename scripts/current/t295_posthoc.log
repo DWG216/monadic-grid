@@ -1,0 +1,10 @@
+Sabra step: charpoly x^2 - x - 1, irreducible mod 3 True  order mod 3 8  M^4 = -I mod 3 True
+GOY step: charpoly x^2 + x + 1, order over Z 3  mod 3 unipotent, not identity True  order mod 3 3
+exponents in F9: 2D weight phi^2 = phi^2, 3D weight -phi = phi^5
+sabra inviscid dE/dt check 0.0
+goy inviscid dE/dt check 3.183231456205249e-12
+sabra: status 0, 11 s; slope -0.165 decades per shell; log10 spectrum [-1.99, -1.52, -2.14, -2.0, -2.33, -2.35, -2.61, -2.7, -2.91, -3.04, -3.2, -3.4, -3.58, -3.7, -3.97, -4.12, -4.26, -4.62, -4.6, -5.28]
+   residual amplitude by period (decades): {2: np.float64(0.0597), 3: np.float64(0.0081), 4: np.float64(0.0199), 5: np.float64(0.0065), 6: np.float64(0.0164), 7: np.float64(0.0162), 8: np.float64(0.0132)}
+goy: status 0, 8 s; slope -0.159 decades per shell; log10 spectrum [-1.92, -1.22, -2.25, -1.97, -2.46, -2.44, -2.68, -2.79, -2.96, -3.05, -3.3, -3.4, -3.5, -3.76, -3.9, -3.96, -4.32, -4.46, -4.47, -5.18]
+   residual amplitude by period (decades): {2: np.float64(0.0747), 3: np.float64(0.0741), 4: np.float64(0.0238), 5: np.float64(0.0383), 6: np.float64(0.0208), 7: np.float64(0.0274), 8: np.float64(0.0357)}
+SCORES  P1 True  P2 True  P3 True  P4 False
