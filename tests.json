@@ -4828,5 +4828,16 @@
   ],
   "timeout": 3600,
   "remote": "rented machine (PARI); see t291_aws_results.log"
+ },
+ {
+  "script": "scripts/current/t293_glue.py",
+  "args": [],
+  "sections": [
+   "464"
+  ],
+  "predictions": [
+   "PREDICTIONS_t293.md"
+  ],
+  "timeout": 3000
  }
 ]
