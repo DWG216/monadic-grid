@@ -4928,5 +4928,17 @@
    "PREDICTIONS_t301.md"
   ],
   "timeout": 7000
+ },
+ {
+  "script": "scripts/current/t302_mirrors256.py",
+  "args": [],
+  "sections": [
+   "473"
+  ],
+  "predictions": [
+   "PREDICTIONS_t302.md"
+  ],
+  "timeout": 18000,
+  "remote": "rented machine; see t302_aws_results.log"
  }
 ]
