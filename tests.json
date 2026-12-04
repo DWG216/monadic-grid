@@ -4973,5 +4973,17 @@
    "PREDICTIONS_t305.md"
   ],
   "timeout": 60
+ },
+ {
+  "script": "scripts/current/t306_seven_primes.py",
+  "args": [],
+  "sections": [
+   "477"
+  ],
+  "predictions": [
+   "PREDICTIONS_t306.md"
+  ],
+  "timeout": 7200,
+  "remote": "rented machine; see t306_aws_results.log"
  }
 ]

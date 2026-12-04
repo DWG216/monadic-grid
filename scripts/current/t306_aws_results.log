@@ -1,0 +1,11 @@
+t306 on the rented machine (c7i.4xlarge, us-east-2, PARI 2.15.4 via cypari2), 2026-12-04; read back on a second short boot (Output read as plain text).
+p 32833: rank 2 proved (effort 1, seed 2), lower 2, upper 2, heights [5.048], points ['[2757972, 4580203500]']
+p 35353: rank 2 proved (effort 1, seed 1), lower 2, upper 2, heights [3.646, 9.078], points ['[424236/49, 113271012/343]', '[7671601/324, 20811922217/5832]']
+p 42283: rank 2 proved (effort 1, seed 1), lower 2, upper 2, heights [3.68], points ['[507396/49, 199406628/343]']
+p 66457: rank 2 proved (effort 1, seed 1), lower 2, upper 2, heights [4.128], points ['[66457/4, 13092029/8]']
+p 72253: rank 2 proved (effort 1, seed 4), lower 2, upper 2, heights [3.787], points ['[867036/49, 621664812/343]']
+p 75169: rank 2 proved (effort 1, seed 3), lower 2, upper 2, heights [3.795], points ['[902028/49, 668402748/343]']
+p 86131: rank 2 proved (effort 1, seed 3), lower 2, upper 2, heights [3.824], points ['[1033572/49, 852696900/343]']
+proved 7 of 7
+SCORES  P1 True  P2 True  P3 True
+Note (mine, after reading): for six primes PARI returned one point while reporting lower bound 2; the second unit of the bound is a parity deduction, not a second point. See record §477.
