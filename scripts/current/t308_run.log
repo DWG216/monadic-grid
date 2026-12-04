@@ -1,0 +1,9 @@
+q 1: 300 primes from 9239; v2(d+1) = 3 + v2(q) for all: True; 5 | d+1 and 5 a square mod d: True; 24 | d+1 and d = 2 mod 3: True
+q 2: 300 primes from 55439; v2(d+1) = 3 + v2(q) for all: True; 5 | d+1 and 5 a square mod d: True; 24 | d+1 and d = 2 mod 3: True
+q 3: 300 primes from 138599; v2(d+1) = 3 + v2(q) for all: True; 5 | d+1 and 5 a square mod d: True; 24 | d+1 and d = 2 mod 3: True
+q 4: 300 primes from 110879; v2(d+1) = 3 + v2(q) for all: True; 5 | d+1 and 5 a square mod d: True; 24 | d+1 and d = 2 mod 3: True
+q 5: 300 primes from 46199; v2(d+1) = 3 + v2(q) for all: True; 5 | d+1 and 5 a square mod d: True; 24 | d+1 and d = 2 mod 3: True
+q 7: 300 primes from 64679; v2(d+1) = 3 + v2(q) for all: True; 5 | d+1 and 5 a square mod d: True; 24 | d+1 and d = 2 mod 3: True
+q 12: 300 primes from 110879; v2(d+1) = 3 + v2(q) for all: True; 5 | d+1 and 5 a square mod d: True; 24 | d+1 and d = 2 mod 3: True
+primes checked 2100
+SCORES  P1 True  P2 True  P3 True

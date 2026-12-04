@@ -4997,5 +4997,16 @@
   ],
   "timeout": 7200,
   "remote": "rented machine; see t307_aws_results.log"
+ },
+ {
+  "script": "scripts/current/t308_lean_circle.py",
+  "args": [],
+  "sections": [
+   "479"
+  ],
+  "predictions": [
+   "PREDICTIONS_t308.md"
+  ],
+  "timeout": 120
  }
 ]
