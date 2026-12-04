@@ -1,0 +1,8 @@
+DIAG t 0.505  flux through phi^6 1.6530e-08  homochiral 5.4956e-09  heterochiral 1.1034e-08  hetero share 0.668  homo share 0.332  mean|cos(u,w)| at high vorticity 0.0840  max vorticity 4.072
+DIAG t 1.001  flux through phi^6 7.9187e-07  homochiral 2.7723e-07  heterochiral 5.1464e-07  hetero share 0.650  homo share 0.350  mean|cos(u,w)| at high vorticity 0.1573  max vorticity 4.030
+DIAG t 1.502  flux through phi^6 3.9321e-06  homochiral 1.4222e-06  heterochiral 2.5099e-06  hetero share 0.638  homo share 0.362  mean|cos(u,w)| at high vorticity 0.2230  max vorticity 5.656
+DIAG t 2.002  flux through phi^6 7.6884e-06  homochiral 2.9318e-06  heterochiral 4.7566e-06  hetero share 0.619  homo share 0.381  mean|cos(u,w)| at high vorticity 0.2807  max vorticity 7.635
+DIAG t 2.501  flux through phi^6 1.0148e-05  homochiral 3.7492e-06  heterochiral 6.3984e-06  hetero share 0.631  homo share 0.369  mean|cos(u,w)| at high vorticity 0.1849  max vorticity 9.560
+DIAG t 2.808  flux through phi^6 1.7681e-05  homochiral 4.2582e-06  heterochiral 1.3422e-05  hetero share 0.759  homo share 0.241  mean|cos(u,w)| at high vorticity 0.0587  max vorticity 12.236
+energy drift 1.6e-09, wall 261 s
+SCORES  P1 True  P2 True  P3 False  P4 False

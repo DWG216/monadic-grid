@@ -4917,5 +4917,16 @@
   ],
   "timeout": 18000,
   "remote": "rented machine; see t300_aws_results.log"
+ },
+ {
+  "script": "scripts/current/t301_mirrors.py",
+  "args": [],
+  "sections": [
+   "472"
+  ],
+  "predictions": [
+   "PREDICTIONS_t301.md"
+  ],
+  "timeout": 7000
  }
 ]
