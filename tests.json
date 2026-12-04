@@ -5066,5 +5066,16 @@
   ],
   "timeout": 3000,
   "note": "registered script t313_kummer_covering.py crashed before P3 (search range); see t313_run_registered.log"
+ },
+ {
+  "script": "scripts/current/t314_sign_rule.py",
+  "args": [],
+  "sections": [
+   "487"
+  ],
+  "predictions": [
+   "PREDICTIONS_t314.md"
+  ],
+  "timeout": 1200
  }
 ]

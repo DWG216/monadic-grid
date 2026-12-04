@@ -1,0 +1,13 @@
+(i) H drift, |w| normalisation, N = 24
+  c = -3.00: dH = 3.6e-16
+  c = -2.00: dH = 3.0e-16
+  c = -1.00: dH = 7.0e-15
+  c = -0.30: dH = 4.1e-13
+  c = -0.10: dH = 1.3e-13
+  c = +1.10: dH = 8.2e-14
+  c = +2.00: dH = 1.4e-15
+(ii) t*(N) to N = 52
+  c = -3.000: [0.1433, 0.1434, 0.1434, 0.1434, 0.1434]
+  c = -2.000: [0.1846, 0.1848, 0.1848, 0.1848, 0.1848]
+  c = -1.618: [0.2166, 0.2168, 0.217, 0.2169, 0.2171]
+(stopped by hand during c = +1.100 at N = 36 to 52: each run integrates to t = 60 without arrival and took over 10 minutes; c = 1.1, 1.4, 2, 3 not reached)
