@@ -1,0 +1,15 @@
+DIAG t 2.006  strain-side fraction 0.017  strain fraction 0.313  drive -3R 2.8045e+00  pressure tr(AP~) -4.2724e-01  max vorticity 7.574
+   tail 4.7e-07  energy drift 5.8e-12  wall 1684 s
+DIAG t 2.502  strain-side fraction 0.085  strain fraction 0.317  drive -3R 5.2492e+00  pressure tr(AP~) 2.3042e+00  max vorticity 9.685
+   tail 3.0e-06  energy drift 1.1e-10  wall 2086 s
+DIAG t 2.753  strain-side fraction 0.073  strain fraction 0.257  drive -3R 8.1476e+00  pressure tr(AP~) 5.2231e+00  max vorticity 11.479
+   tail 7.2e-06  energy drift 2.2e-10  wall 2320 s
+DIAG t 3.004  strain-side fraction 0.065  strain fraction 0.182  drive -3R 1.6072e+01  pressure tr(AP~) 4.1101e+00  max vorticity 13.754
+   tail 1.8e-05  energy drift 3.7e-10  wall 2582 s
+DIAG t 3.256  strain-side fraction 0.037  strain fraction 0.118  drive -3R 2.7408e+01  pressure tr(AP~) -2.5789e+00  max vorticity 15.734
+   tail 4.0e-05  energy drift 7.3e-10  wall 2871 s
+DIAG t 3.505  strain-side fraction 0.018  strain fraction 0.109  drive -3R 1.9373e+01  pressure tr(AP~) -7.9978e+00  max vorticity 16.547
+   tail 8.1e-05  energy drift 1.7e-09  wall 3165 s
+RESOLUTION LOST at t 3.752: tail 1.3e-04
+last resolved sample t 3.505
+SCORES  P1 True  P2 False  P3 False  P4 True

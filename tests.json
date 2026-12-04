@@ -4940,5 +4940,16 @@
   ],
   "timeout": 18000,
   "remote": "rented machine; see t302_aws_results.log"
+ },
+ {
+  "script": "scripts/current/t303_strain_rotation.py",
+  "args": [],
+  "sections": [
+   "474"
+  ],
+  "predictions": [
+   "PREDICTIONS_t303.md"
+  ],
+  "timeout": 6000
  }
 ]
