@@ -11,7 +11,11 @@ def count(E, pts):
 done = []; t0 = time.time()
 for p in P:
     E = pari(f'ellinit([0,0,0,0,-432*{p}^2])'); ts = time.time()
-    pool = [Q for Q in pari.ellrank(E)[3]]
+    pool = []
+    for seed in range(1, 9):
+        pari.setrand(seed)
+        for Q in pari.ellrank(E, 1)[3]:
+            if all(str(Q) != str(R) for R in pool): pool.append(Q)
     covers = pari.ell2cover(E)
     print(f'p {p}: {len(covers)} 2-covers; starting points {len(pool)}', flush=True)
     got = count(E, pool)
