@@ -5019,5 +5019,17 @@
    "PREDICTIONS_t309.md"
   ],
   "timeout": 3000
+ },
+ {
+  "script": "scripts/current/t310_six_primes.py",
+  "args": [],
+  "sections": [
+   "481"
+  ],
+  "predictions": [
+   "PREDICTIONS_t310.md"
+  ],
+  "timeout": 7200,
+  "remote": "rented machine; see t310_aws_results.log"
  }
 ]

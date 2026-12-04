@@ -1,0 +1,15 @@
+t310 on the rented machine (c7i.4xlarge, us-east-2, PARI 2.15.4 via cypari2), 2026-12-04; 167 s of compute; read back on a second short boot (Output read as plain text).
+p 32203 on E': independent points 1, heights [10.888], points ['[-113928/49, 21756748/343]']  (10 s)
+p 32203 on E: independent points 1, heights [3.629], points ['[386436/49, 70717788/343]']  (15 s)
+p 49339 on E': independent points 1, heights [11.13], points ['[-91080/49, 61861108/343]']  (13 s)
+p 49339 on E: independent points 1, heights [3.71], points ['[592068/49, 289521252/343]']  (17 s)
+p 56773 on E': independent points 1, heights [11.213], points ['[120812944/71289, 4521882019580/19034163]']  (10 s)
+p 56773 on E: independent points 1, heights [3.738], points ['[681276/49, 390371148/343]']  (21 s)
+p 68743 on E': independent points 1, heights [11.33, 11.33], points ['[27428457/20449, 816805769603/2924207]', '[-65208/49, 92833852/343]']  (10 s)
+p 68743 on E: independent points 1, heights [33.99], points ['[551629778829193/3255501249, 12953299787041752336115/185749134764193]']  (17 s)
+p 75169 on E': independent points 1, heights [11.386], points ['[-56640/49, 102247132/343]']  (11 s)
+p 75169 on E: independent points 1, heights [3.795], points ['[902028/49, 668402748/343]']  (15 s)
+p 86131 on E': independent points 1, heights [11.472], points ['[-42024/49, 117857300/343]']  (10 s)
+p 86131 on E: independent points 1, heights [34.415], points ['[871625279608273/1352106441, 25733101233494022877025/49718305942011]']  (17 s)
+two points: 0 of 6 []; total 167 s
+SCORES  P1 False  P2 False  P3 True
