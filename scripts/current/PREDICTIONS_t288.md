@@ -1,0 +1,8 @@
+# PREDICTIONS t288: Hodge classes on Fermat varieties as balanced words; which ones the linear spaces cannot reach
+Written and pushed before the code runs. Prior knowledge (stated): Shioda's description of the primitive middle cohomology of the Fermat variety X_m^n (degree m, even dimension n, n + 2 variables) by characters a = (a_0, ..., a_{n+1}), 1 <= a_i <= m - 1, sum a_i = 0 mod m; a is a Hodge class exactly when for every t prime to m, sum <t a_i>/m = n/2 + 1 (the type is unchanged by every Galois twist; for m = 3 the only twist is the label swap 1 <-> 2, the aether's S). Classes of the linear spaces x_i = -zeta x_j span exactly the characters with a perfect matching a_i + a_j = 0 mod m. A Hodge character with no such matching is "exceptional": linear spaces cannot reach it, and the Hodge conjecture there needs other cycles. Known results I recall without checking: the Hodge conjecture holds for Fermat varieties of prime degree (Shioda, Ran); exceptional characters exist for some composite degrees.
+Run: for m in {3, 4, 5, 6, 7, 9} and n in {2, 4, 6}, count Hodge characters and exceptional ones (exhaustive).
+- P1: m = 3: the Hodge characters are exactly the balanced words (as many 1s as 2s), C(n+2, (n+2)/2) of them, and none is exceptional.
+- P2: n = 2 (surfaces): no exceptional characters for any m (the Lefschetz (1,1) theorem makes every Hodge class algebraic; for Fermat surfaces the lines already span).
+- P3: prime m (5, 7): no exceptional characters for n = 4 and 6.
+- P4: composite m: at least one of m = 6, 9 has exceptional characters at n = 4 or 6.
+Standing of results: computed (exhaustive enumeration).
