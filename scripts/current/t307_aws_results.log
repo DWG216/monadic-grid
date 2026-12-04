@@ -1,0 +1,4 @@
+t307 on the rented machine (c7i.4xlarge, us-east-2, PARI 2.15.4 via cypari2), 2026-12-04; 93 s of compute; read back on a second short boot (Output read as plain text). Per-prime lines (482) are on the machine at /opt/t307/out.log; none took more than 20 s.
+counts: independent points 2 for 476 primes; 1 for 6 primes; 0 for none
+primes 482; two points 476; one point only 6 [32203, 49339, 56773, 68743, 75169, 86131]; none 0 []; three []; total 93 s
+SCORES  P1 True  P2 True  P3 True
