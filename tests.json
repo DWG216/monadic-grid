@@ -4861,5 +4861,16 @@
    "PREDICTIONS_t295.md"
   ],
   "timeout": 3000
+ },
+ {
+  "script": "scripts/current/t296_arrival.py",
+  "args": [],
+  "sections": [
+   "467"
+  ],
+  "predictions": [
+   "PREDICTIONS_t296.md"
+  ],
+  "timeout": 3000
  }
 ]
