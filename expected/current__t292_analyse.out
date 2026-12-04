@@ -1,0 +1,3 @@
+pairless 128 unsplit 16 unit orbits 1
+(1, 2, 19, 23, 35, 36, 40, 48) coset gcd-17 letters [] gcd-3 [36, 48]
+SCORES P1 True P2 False P3 True

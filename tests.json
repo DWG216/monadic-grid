@@ -4794,5 +4794,27 @@
    "PREDICTIONS_t289.md"
   ],
   "timeout": 600
+ },
+ {
+  "script": "scripts/current/t290_torus_dimers.py",
+  "args": [],
+  "sections": [
+   "461"
+  ],
+  "predictions": [
+   "PREDICTIONS_t290.md"
+  ],
+  "timeout": 1200
+ },
+ {
+  "script": "scripts/current/t292_analyse.py",
+  "args": [],
+  "sections": [
+   "462"
+  ],
+  "predictions": [
+   "PREDICTIONS_t292.md"
+  ],
+  "timeout": 600
  }
 ]

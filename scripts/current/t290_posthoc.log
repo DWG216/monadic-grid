@@ -1,0 +1,10 @@
+2 x 4: matchings 36; Pfaffians (0, 0): 0, (0, 1): 4, (1, 0): 32, (1, 1): 36; one-odd patterns [(1, -1, -1, -1)]
+2 x 6: matchings 200; Pfaffians (0, 0): 0, (0, 1): -4, (1, 0): -196, (1, 1): -200; one-odd patterns [(1, -1, -1, -1)]
+4 x 2: matchings 36; Pfaffians (0, 0): 0, (0, 1): 32, (1, 0): 4, (1, 1): 36; one-odd patterns [(1, -1, -1, -1)]
+4 x 4: matchings 272; Pfaffians (0, 0): 0, (0, 1): 144, (1, 0): 144, (1, 1): 256; one-odd patterns [(1, -1, -1, -1)]
+4 x 6: matchings 3108; Pfaffians (0, 0): 0, (0, 1): 800, (1, 0): 2500, (1, 1): 2916; one-odd patterns [(1, -1, -1, -1)]
+6 x 2: matchings 200; Pfaffians (0, 0): 0, (0, 1): -196, (1, 0): -4, (1, 1): -200; one-odd patterns [(1, -1, -1, -1)]
+6 x 4: matchings 3108; Pfaffians (0, 0): 0, (0, 1): 2500, (1, 0): 800, (1, 1): 2916; one-odd patterns [(1, -1, -1, -1)]
+6 x 6: matchings 90176; Pfaffians (0, 0): 0, (0, 1): -50176, (1, 0): -50176, (1, 1): -80000; one-odd patterns [(1, -1, -1, -1)]
+pattern common to all tori: {(1, -1, -1, -1)}
+post hoc  P1 True  P2 True

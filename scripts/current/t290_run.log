@@ -1,0 +1,10 @@
+2 x 4: matchings 36; Pfaffians (0, 0): 4, (0, 1): 0, (1, 0): 8, (1, 1): 4; one-odd sign patterns []
+2 x 6: matchings 200; Pfaffians (0, 0): 0, (0, 1): -4, (1, 0): -17, (1, 1): -13; one-odd sign patterns []
+4 x 2: matchings 36; Pfaffians (0, 0): 4, (0, 1): 5, (1, 0): 0, (1, 1): 1; one-odd sign patterns []
+4 x 4: matchings 272; Pfaffians (0, 0): 0, (0, 1): 0, (1, 0): 3, (1, 1): 16; one-odd sign patterns []
+4 x 6: matchings 3108; Pfaffians (0, 0): -2952, (0, 1): 3060, (1, 0): -592, (1, 1): 985; one-odd sign patterns []
+6 x 2: matchings 200; Pfaffians (0, 0): 0, (0, 1): -7, (1, 0): -4, (1, 1): -3; one-odd sign patterns []
+6 x 4: matchings 3108; Pfaffians (0, 0): 35, (0, 1): -26, (1, 0): -39, (1, 1): 48; one-odd sign patterns []
+6 x 6: matchings 90176; Pfaffians (0, 0): 1163635, (0, 1): 2934271790, (1, 0): -172908659, (1, 1): -4507748360; one-odd sign patterns []
+patterns across tori: set()
+SCORES  P1 False  P2 True
