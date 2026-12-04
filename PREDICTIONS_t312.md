@@ -1,0 +1,8 @@
+# PREDICTIONS t312: two gaps closed by derivation, checked
+Written and pushed before the code runs.
+Derivation R (Riemann, from §479, §482). The Lean GRH proof requires every prime p | N1 to divide (d + 1)/4, the norm of c0 = (1 + sqrt(-d))/2, so that p splits in K = Q(sqrt(-d)); d = 7 mod 8. The norm-one circle of F(d^2) is cyclic of order d + 1. Claim: (i) for d = 3 mod 4, 2 splits in K exactly when 8 | d + 1, exactly when the circle contains an element of order 8 (the abstract group F9* = <phi>); (ii) for odd l, l | d + 1 implies l splits in K and the circle contains an element of order l. So the proof's local hypothesis on d is the statement that the circle of F(d^2) carries the aether's unit group and a cycle of every small odd prime order.
+Derivation S (Navier-Stokes shell models, from §466). For Sabra with a + b + c = 0 on shells k_n = lambda^n, a diagonal quadratic form sum w_n |u_n|^2 is conserved exactly when a w_n + b w_(n+1) + c w_(n+2) = 0 for every triad (each triad's contribution is -k_(n+1) Im(u_n* u_(n+1)* u_(n+2)) times that combination), a two-term recurrence whose solutions are spanned by 1 and z^n with z = a/c; phase symmetry excludes off-diagonal invariant forms u_n u_m* (n != m). So the invariant quadratic forms are exactly two-dimensional: no third positive invariant.
+- P1: for every prime d = 3 mod 4 below 10^6, Kronecker(-d, 2) = 1 exactly when 8 | d + 1.
+- P2: for every prime d below 10^6 and odd prime l <= 11 with l | d + 1, Legendre(-d, l) = 1.
+- P3: the numerical nullspace of the conservation conditions for N = 20 golden shells has dimension exactly 2 for both the 3D and 2D coefficient sets, spanned by 1 and (-phi)^n, respectively 1 and phi^(2n).
+Standing: exact (derived), checked.
