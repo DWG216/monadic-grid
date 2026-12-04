@@ -4894,5 +4894,16 @@
    "PREDICTIONS_t298.md"
   ],
   "timeout": 7000
+ },
+ {
+  "script": "scripts/current/t299_tubes.py",
+  "args": [],
+  "sections": [
+   "470"
+  ],
+  "predictions": [
+   "PREDICTIONS_t299.md"
+  ],
+  "timeout": 7100
  }
 ]

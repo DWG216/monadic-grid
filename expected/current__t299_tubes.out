@@ -1,0 +1,7 @@
+N = 96: E0 2.3071e-03, umax 0.379, initial fractions above K ['4.5e-10', '7.8e-15', '1.1e-21', '3.3e-31', '3.6e-32', '1.1e-34']
+N = 96: arrivals [np.float64(1.48), np.float64(2.4304), np.float64(3.4048), np.float64(4.4645), np.float64(5.5865), None]  energy drift 5.4e-12, t 5.598, 75 s
+N = 128: E0 2.3071e-03, umax 0.379, initial fractions above K ['4.5e-10', '7.8e-15', '1.1e-21', '3.5e-31', '7.4e-32', '1.9e-32']
+N = 128: arrivals [np.float64(1.4799), np.float64(2.4305), np.float64(3.4048), np.float64(4.4651), np.float64(5.5864), np.float64(6.7832)]  energy drift 1.0e-11, t 6.803, 363 s
+128^3 increments per half-golden step [0.9506, 0.9743, 1.0603, 1.1214, 1.1967]  half-step ratios [1.025, 1.088, 1.058, 1.067]  per-golden-step ratios [1.115, 1.151, 1.129]
+mean per-golden-step ratio 1.132  [Taylor-Green 0.88, shells 0.65, viscous 0.382]
+SCORES  P1 False  P2 True  P3 True  P4 True
