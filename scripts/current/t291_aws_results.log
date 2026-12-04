@@ -1,0 +1,10 @@
+t291 on the rented machine (c7i.4xlarge, us-east-2, PARI 2.15.4 via cypari2), 2026-12-04 about 03:33 UTC; 33 s of compute. Console read back on a second short boot (Output read as plain text).
+Full per-prime lines (p, regulator, the two LLL-reduced generator heights, digits of both generators, no-certificate terms) are on the machine at /opt/t291/out.log. Samples:
+p 19 reg 0.7994 h 0.7590 1.1386 digits 16 nocert_terms 750
+p 29683 reg 152.2925 h 3.6145 42.1496 digits 123 nocert_terms 1172204
+p 87049 reg 360.0957 h 15.9181 23.7948 digits 91 nocert_terms 3437631
+p 99667 reg 80.1290 h 7.2937 10.9860 digits 47 nocert_terms 3935925
+rank-2 primes 429; skipped 101 with Selmer bound 2 but ellrank lower bound below 2 on this run (its point search is randomized; t277 proved several of these, e.g. 24571; about 48 of the 101 are rank 0 with L(1) != 0 by t276).
+slope log reg vs log p 0.492; share h_min < 2 log p 1.000; max digits 123
+SCORES  P1 True  P2 True  P3 True
+ELAPSED 33 s

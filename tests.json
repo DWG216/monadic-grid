@@ -4816,5 +4816,17 @@
    "PREDICTIONS_t292.md"
   ],
   "timeout": 600
+ },
+ {
+  "script": "scripts/current/t291_cert_lengths.py",
+  "args": [],
+  "sections": [
+   "463"
+  ],
+  "predictions": [
+   "PREDICTIONS_t291.md"
+  ],
+  "timeout": 3600,
+  "remote": "rented machine (PARI); see t291_aws_results.log"
  }
 ]
