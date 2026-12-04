@@ -1,0 +1,16 @@
+m 6 n 2: exceptional 24; still unreached after allowing counting-step triples 24, e.g. [(1, 3, 4, 4), (2, 2, 3, 5)]
+m 6 n 4: exceptional 750; still unreached after allowing counting-step triples 750, e.g. [(1, 1, 3, 4, 4, 5), (1, 1, 4, 4, 4, 4), (1, 2, 2, 3, 5, 5)]
+m 9 n 2: exceptional 48; still unreached after allowing counting-step triples 48, e.g. [(1, 4, 6, 7), (2, 3, 5, 8)]
+m 9 n 4: exceptional 2880; still unreached after allowing counting-step triples 2880, e.g. [(1, 1, 4, 6, 7, 8), (1, 2, 3, 5, 8, 8), (1, 2, 4, 6, 7, 7)]
+m 12 n 2: exceptional 312; still unreached after allowing counting-step triples 312, e.g. [(1, 4, 9, 10), (1, 5, 9, 9), (1, 6, 7, 10)]
+m 12 n 4: exceptional 37890; still unreached after allowing counting-step triples 37890, e.g. [(1, 1, 4, 9, 10, 11), (1, 1, 5, 9, 9, 11), (1, 1, 6, 7, 10, 11)]
+m 15 n 2: exceptional 288; still unreached after allowing counting-step triples 288, e.g. [(1, 6, 10, 13), (1, 6, 11, 12), (1, 7, 10, 12)]
+m 15 n 4: exceptional 45360; still unreached after allowing counting-step triples 45360, e.g. [(1, 1, 6, 10, 13, 14), (1, 1, 6, 11, 12, 14), (1, 1, 7, 10, 12, 14)]
+m 6 n 2: Hodge 85; unreached by pairs + (order-3 coset + subgroup element) quadruples: 24, e.g. [(1, 3, 4, 4), (2, 2, 3, 5)]
+m 6 n 4: Hodge 1751; unreached by pairs + (order-3 coset + subgroup element) quadruples: 750, e.g. [(1, 1, 3, 4, 4, 5), (1, 1, 4, 4, 4, 4), (1, 2, 2, 3, 5, 5)]
+m 9 n 2: Hodge 216; unreached by pairs + (order-3 coset + subgroup element) quadruples: 0
+m 9 n 4: Hodge 8000; unreached by pairs + (order-3 coset + subgroup element) quadruples: 0
+m 12 n 2: Hodge 643; unreached by pairs + (order-3 coset + subgroup element) quadruples: 312, e.g. [(1, 4, 9, 10), (1, 5, 9, 9), (1, 6, 7, 10)]
+m 12 n 4: Hodge 52991; unreached by pairs + (order-3 coset + subgroup element) quadruples: 37890, e.g. [(1, 1, 4, 9, 10, 11), (1, 1, 5, 9, 9, 11), (1, 1, 6, 7, 10, 11)]
+m 15 n 2: Hodge 834; unreached by pairs + (order-3 coset + subgroup element) quadruples: 288, e.g. [(1, 6, 10, 13), (1, 6, 11, 12), (1, 7, 10, 12)]
+m 15 n 4: Hodge 78260; unreached by pairs + (order-3 coset + subgroup element) quadruples: 45360, e.g. [(1, 1, 6, 10, 13, 14), (1, 1, 6, 11, 12, 14), (1, 1, 7, 10, 12, 14)]

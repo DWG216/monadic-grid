@@ -1,0 +1,20 @@
+m 3 n 2: Hodge characters 6, exceptional (no matching) 0
+m 3 n 4: Hodge characters 20, exceptional (no matching) 0
+m 3 n 6: Hodge characters 70, exceptional (no matching) 0
+m 4 n 2: Hodge characters 19, exceptional (no matching) 0
+m 4 n 4: Hodge characters 141, exceptional (no matching) 0
+m 4 n 6: Hodge characters 1107, exceptional (no matching) 0
+m 5 n 2: Hodge characters 36, exceptional (no matching) 0
+m 5 n 4: Hodge characters 400, exceptional (no matching) 0
+m 5 n 6: Hodge characters 4900, exceptional (no matching) 0
+m 6 n 2: Hodge characters 85, exceptional (no matching) 24, e.g. [(1, 3, 4, 4), (2, 2, 3, 5)]
+m 6 n 4: Hodge characters 1751, exceptional (no matching) 750, e.g. [(1, 1, 3, 4, 4, 5), (1, 1, 4, 4, 4, 4), (1, 2, 2, 3, 5, 5)]
+m 6 n 6: Hodge characters 38165, exceptional (no matching) 19432, e.g. [(1, 1, 1, 3, 4, 4, 5, 5), (1, 1, 1, 4, 4, 4, 4, 5), (1, 1, 2, 2, 3, 5, 5, 5)]
+m 7 n 2: Hodge characters 90, exceptional (no matching) 0
+m 7 n 4: Hodge characters 1860, exceptional (no matching) 0
+m 7 n 6: Hodge characters 44730, exceptional (no matching) 0
+m 9 n 2: Hodge characters 216, exceptional (no matching) 48, e.g. [(1, 4, 6, 7), (2, 3, 5, 8)]
+m 9 n 4: Hodge characters 8000, exceptional (no matching) 2880, e.g. [(1, 1, 4, 6, 7, 8), (1, 2, 3, 5, 8, 8), (1, 2, 4, 6, 7, 7)]
+m 9 n 6: Hodge characters 343000, exceptional (no matching) 152880, e.g. [(1, 1, 1, 4, 6, 7, 8, 8), (1, 1, 2, 3, 5, 8, 8, 8), (1, 1, 2, 4, 6, 7, 7, 8)]
+SCORES  P1 True  P2 False  P3 True  P4 True
+ELAPSED 0 s

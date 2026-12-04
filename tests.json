@@ -4772,5 +4772,16 @@
    "PREDICTIONS_t287.md"
   ],
   "timeout": 1800
+ },
+ {
+  "script": "scripts/current/t288_fermat_hodge.py",
+  "args": [],
+  "sections": [
+   "458"
+  ],
+  "predictions": [
+   "PREDICTIONS_t288.md"
+  ],
+  "timeout": 600
  }
 ]
