@@ -1,0 +1,8 @@
+t311 POST HOC (not registered) on the rented machine, 2026-12-04 20:51-21:31 UTC; 2386 s of compute; console read as plain text.
+p 32203: 2 2-covers; bound 1000000: independent points 2; heights [3.629, 61.951, 61.951]
+p 49339: 2 2-covers; bound 1000000: independent points 2; heights [3.71, 33.389, 33.389, 63.492, 63.492]
+p 56773: 2 2-covers; bound 1000000: independent points 2; heights [3.738, 3.738, 33.64, 33.64, 56.769, 56.769]
+p 68743: 2 2-covers; bounds 10^6, 3*10^6, 10^7 (1385 s): independent points 1; heights [3.777, 3.777, 33.99, 33.99]
+p 75169: 2 2-covers; bound 1000000: independent points 2; heights [3.795, 66.236, 66.236]
+p 86131: 2 2-covers; bounds 10^6, 3*10^6, 10^7 (971 s): independent points 1; heights [34.415]
+two points: 4 of 6 [32203, 49339, 56773, 75169]; total 2386 s

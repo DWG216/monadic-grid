@@ -5031,5 +5031,17 @@
   ],
   "timeout": 7200,
   "remote": "rented machine; see t310_aws_results.log"
+ },
+ {
+  "script": "scripts/current/t311_two_covers.py",
+  "args": [],
+  "sections": [
+   "483"
+  ],
+  "predictions": [
+   "PREDICTIONS_t311.md"
+  ],
+  "timeout": 7200,
+  "remote": "rented machine; see t311_aws_results.log and t311_posthoc.log"
  }
 ]

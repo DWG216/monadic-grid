@@ -1,0 +1,9 @@
+t311 on the rented machine (c7i.4xlarge, us-east-2, PARI 2.15.4 via cypari2), 2026-12-04; 5 s of compute; read back on a second short boot (Output read as plain text).
+p 32203: 2 2-covers; independent points 1 up to bound 300000; heights [3.629, 3.629, 32.663, 32.663]
+p 49339: 2 2-covers; independent points 2 at bound 300000; heights [3.71, 33.389, 33.389, 63.492, 63.492]
+p 56773: 2 2-covers; independent points 2 at bound 300000; heights [3.738, 3.738, 33.64, 33.64, 62.131, 62.131]
+p 68743: 2 2-covers; independent points 1 up to bound 300000; heights [3.777, 3.777, 33.99, 33.99]
+p 75169: 2 2-covers; starting points 0; independent points 0 up to bound 300000
+p 86131: 2 2-covers; starting points 0; independent points 0 up to bound 300000
+two points: 2 of 6 [49339, 56773]; total 5 s
+SCORES  P1 False  P2 False
