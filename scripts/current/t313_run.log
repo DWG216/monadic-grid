@@ -1,0 +1,28 @@
+p 19: points 15, classes [(0, 0), (0, 1), (0, 2), (1, 0), (1, 1), (1, 2), (2, 0), (2, 2)], two independent found True, span 2 True
+p 37: points 14, classes [(0, 0), (0, 1), (0, 2), (1, 0), (1, 1), (2, 0), (2, 1), (2, 2)], two independent found True, span 2 True
+p 127: points 8, classes [(0, 0), (0, 1), (1, 0), (1, 1), (1, 2), (2, 0), (2, 1), (2, 2)], two independent found True, span 2 True
+p 163: points 9, classes [(0, 1), (1, 2), (2, 0), (2, 1), (2, 2)], two independent found True, span 2 True
+p 271: points 5, classes [(0, 2), (1, 0), (1, 1), (2, 1), (2, 2)], two independent found True, span 2 True
+p 379: points 4, classes [(0, 2), (1, 1), (2, 0), (2, 2)], two independent found True, span 2 True
+p 397: points 5, classes [(0, 1), (1, 1), (1, 2), (2, 0), (2, 2)], two independent found True, span 2 True
+p 433: points 3, classes [(0, 2), (1, 1), (2, 0)], two independent found True, span 2 True
+p 523: points 4, classes [(1, 1), (1, 2), (2, 0), (2, 2)], two independent found True, span 2 True
+p 631: points 4, classes [(0, 2), (1, 0), (2, 1), (2, 2)], two independent found True, span 2 True
+p 829: points 3, classes [(0, 2), (1, 1), (2, 0)], two independent found True, span 2 True
+p 883: points 2, classes [(1, 0), (2, 2)], two independent found True, span 2 True
+p 919: points 3, classes [(0, 2), (1, 0), (2, 2)], two independent found True, span 2 True
+p 937: points 3, classes [(1, 0), (1, 1), (2, 1)], two independent found True, span 2 True
+p 1063: points 2, classes [(2, 0), (2, 1)], two independent found True, span 2 True
+p 1171: points 3, classes [(1, 2), (2, 0), (2, 2)], two independent found True, span 2 True
+p 1459: points 2, classes [(1, 0), (2, 2)], two independent found True, span 2 True
+p 1531: points 3, classes [(0, 1), (1, 1), (2, 0)], two independent found True, span 2 True
+p 1567: points 3, classes [(0, 2), (2, 0), (2, 1)], two independent found True, span 2 True
+p 1621: points 2, classes [(1, 2), (2, 0)], two independent found True, span 2 True
+p 1657: points 5, classes [(0, 2), (1, 0), (2, 0), (2, 1), (2, 2)], two independent found True, span 2 True
+p 1801: points 4, classes [(0, 2), (1, 0), (2, 1), (2, 2)], two independent found True, span 2 True
+rank-2 primes below 2000 tested 22; classes in span: True; span 2 at 22
+p 68743: known point (824916, 566717292, 7), class (0, 1)
+p 68743: complementary class (1, 0), covering point within 20000: None
+p 86131: known point (1033572, 852696900, 7), class (0, 1)
+p 86131: complementary class (1, 0), covering point within 20000: None
+SCORES  P1 True  P2 True  P3 False

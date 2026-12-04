@@ -5054,5 +5054,17 @@
    "PREDICTIONS_t312.md"
   ],
   "timeout": 300
+ },
+ {
+  "script": "scripts/current/t313_fix_range.py",
+  "args": [],
+  "sections": [
+   "486"
+  ],
+  "predictions": [
+   "PREDICTIONS_t313.md"
+  ],
+  "timeout": 3000,
+  "note": "registered script t313_kummer_covering.py crashed before P3 (search range); see t313_run_registered.log"
  }
 ]
