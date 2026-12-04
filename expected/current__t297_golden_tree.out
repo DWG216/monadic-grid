@@ -1,0 +1,14 @@
+P1 embedding: max shell-energy deviation tree vs Sabra 1.11e-12
+b = 2, N = 10: nodes 1023, t* = 0.29710, energy drift 2.7e-13, 0 s
+b = 2, N = 12: nodes 4095, t* = 0.35241, energy drift 1.2e-13, 0 s
+b = 2, N = 14: nodes 16383, t* = 0.37713, energy drift 6.9e-14, 0 s
+b = 2, N = 16: nodes 65535, t* = 0.38802, energy drift 8.5e-13, 2 s
+b = 2, N = 18: nodes 262143, t* = 0.39279, energy drift 2.3e-13, 11 s
+b = 4, N = 6: nodes 1365, t* = 0.01776, energy drift 6.9e-14, 0 s
+b = 4, N = 7: nodes 5461, t* = 0.08588, energy drift 2.2e-12, 0 s
+b = 4, N = 8: nodes 21845, t* = 0.16454, energy drift 4.4e-12, 0 s
+b = 4, N = 9: nodes 87381, t* = 0.23121, energy drift 2.2e-13, 1 s
+b = 2 increments [0.05531, 0.02473, 0.01089, 0.00476]  ratios per two shells [0.447, 0.44, 0.438]
+b = 4 increments [0.06812, 0.07866, 0.06667]  ratios per shell [1.155, 0.847]
+b = 2 mean ratio (last two) 0.439  [Sabra 0.436, viscous 0.146];  b = 4 mean per-shell ratio 1.001  [Sabra 0.660, viscous 0.382]
+SCORES  P1 True  P2 True  P3 False  P4 True

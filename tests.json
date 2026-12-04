@@ -4872,5 +4872,16 @@
    "PREDICTIONS_t296.md"
   ],
   "timeout": 3000
+ },
+ {
+  "script": "scripts/current/t297_golden_tree.py",
+  "args": [],
+  "sections": [
+   "468"
+  ],
+  "predictions": [
+   "PREDICTIONS_t297.md"
+  ],
+  "timeout": 5000
  }
 ]
