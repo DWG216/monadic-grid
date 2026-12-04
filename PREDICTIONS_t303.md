@@ -1,0 +1,9 @@
+# PREDICTIONS t303: strain against rotation (the transpose mirror) through the tube turn
+Written and pushed before the code runs. The velocity gradient A splits into strain S (symmetric) and rotation W (antisymmetric); the transpose fixes S and flips W: the math paper's hand swap (Theorem 4). Q = (|W|^2 - |S|^2)/2 measures the balance (Q = 0 balanced); R = -det A. Restricted Euler (A' = -A^2 + isotropic part) blows up in finite time along the strain side (Q < 0, R > 0, the Vieillefosse tail); the anisotropic pressure Hessian P~ is the nonlocal term that the full equations add. Along a fluid path DQ/Dt = -3R + tr(A P~): the first term is the local drive, the second the pressure's.
+Run: t300's tubes (circulation 3, core 0.35) at 192^3, inviscid, local machine, samples at t = 2.0, 2.5, 2.75, 3.0, 3.25, 3.5, 3.75, 4.0, stopping when the energy fraction above 0.8 of the cutoff exceeds 1e-4. In the high-vorticity region (|vorticity| above half its maximum): fraction of points with Q < 0 and R > 0; mean strain fraction |S|^2/(|S|^2 + |W|^2); means of the local drive -3R and of the pressure term tr(A P~).
+Prior knowledge (disclosed): Vieillefosse (1982, 1984) and Cantwell (1992) for restricted Euler; the teardrop Q-R distribution and the pressure Hessian's role (Ohkitani and Kishiba 1995, Chevillard and Meneveau 2006) in turbulence; t301-t302 here: alignment collapses at t = 2.75 and recovers by t = 4.0.
+- P1: the high-vorticity region's fraction on the strain side (Q < 0, R > 0) is larger at t = 2.75 (the turn) than at t = 2.0 and than at the last resolved sample.
+- P2: among resolved samples from t = 2.0 on, the mean strain fraction is closest to 0.5 (balance) at the last resolved sample.
+- P3: the pressure term opposes the local drive at every sample: mean tr(A P~) and mean -3R have opposite signs in the high-vorticity region.
+- P4: energy conserved to 1e-6 relative over the resolved run.
+Standing: computed.
