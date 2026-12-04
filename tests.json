@@ -4839,5 +4839,16 @@
    "PREDICTIONS_t293.md"
   ],
   "timeout": 3000
+ },
+ {
+  "script": "scripts/current/t294_m44.py",
+  "args": [],
+  "sections": [
+   "465"
+  ],
+  "predictions": [
+   "PREDICTIONS_t294.md"
+  ],
+  "timeout": 3000
  }
 ]
