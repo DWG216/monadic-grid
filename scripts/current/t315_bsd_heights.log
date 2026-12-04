@@ -1,0 +1,11 @@
+(rented machine, 2026-12-04, console read as plain text)
+PARI stack size set to 8000000000 bytes, maximum size set to 8000000000
+p 19: analytic rank 2, first nonzero derivative 9.5264851293, ellbsd 5.9585290543, ellrank 2..2, points [[228, 3420], [57, 171]]
+   regulator of found points 0.7993990666; derivative/(2 c reg) = 1.000000; derivative/(c reg) = 2.000000
+p 68743: analytic rank 2, first nonzero derivative 190.1916144402, ellbsd 0.3881331777, h(P) 3.776654, 0 s
+   if L^(r)/r! = derivative/2: regulator 245.0082, second generator height in [64.87, 65.82] with Sha = 1; /9 if |Sha| = 9
+   if L^(r)/r! = derivative: regulator 490.0164, second generator height in [129.75, 130.69] with Sha = 1; /9 if |Sha| = 9
+p 86131: analytic rank 2, first nonzero derivative 222.8257333766, ellbsd 0.3600286803, h(P) 3.823938, 1 s
+   if L^(r)/r! = derivative/2: regulator 309.4555, second generator height in [80.93, 81.88] with Sha = 1; /9 if |Sha| = 9
+   if L^(r)/r! = derivative: regulator 618.9111, second generator height in [161.85, 162.81] with Sha = 1; /9 if |Sha| = 9
+total 1 s
