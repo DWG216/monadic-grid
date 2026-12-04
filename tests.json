@@ -4883,5 +4883,16 @@
    "PREDICTIONS_t297.md"
   ],
   "timeout": 5000
+ },
+ {
+  "script": "scripts/current/t298_euler_tg.py",
+  "args": [],
+  "sections": [
+   "469"
+  ],
+  "predictions": [
+   "PREDICTIONS_t298.md"
+  ],
+  "timeout": 7000
  }
 ]

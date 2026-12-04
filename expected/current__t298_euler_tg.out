@@ -1,0 +1,4 @@
+N = 64: arrivals [0.1718, 0.7854, 1.3499, 1.8162, 3.6325]  energy drift 7.4e-10, steps 148, 24 s
+N = 96: arrivals [0.1636, 0.7854, 1.3417, 1.8162, 2.2417]  energy drift 2.8e-11, steps 137, 85 s
+96^3 increments per golden step [0.6218, 0.5563, 0.4745, 0.4254]  ratios [0.895, 0.853, 0.897]
+SCORES  P1 True  P2 False  P3 True
