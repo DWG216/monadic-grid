@@ -1,0 +1,21 @@
+t300 on the rented machine (c7i.4xlarge, us-east-2, numpy 2.0.2, scipy 1.13.1), started 2026-12-04 08:09:50 UTC; read back on a second short boot (Output read as plain text).
+N 256: E0 2.41657e-02, umax 1.268, max vorticity 4.173
+ARRIVAL m 10 K 11.09 t* 0.2694  max vorticity 4.145
+time 0.505  max vorticity 4.082  umax 1.227  dt 0.0060  energy drift 5.1e-13  tail(>0.8 kc) 6.5e-22  wall 938 s
+ARRIVAL m 11 K 14.11 t* 0.5265  max vorticity 4.075
+ARRIVAL m 12 K 17.94 t* 0.7775  max vorticity 4.013
+time 1.001  max vorticity 4.037  umax 1.151  dt 0.0064  energy drift 2.7e-12  tail(>0.8 kc) 1.3e-13  wall 1810 s
+ARRIVAL m 13 K 22.83 t* 1.0559  max vorticity 4.049
+ARRIVAL m 14 K 29.03 t* 1.3616  max vorticity 5.155
+time 1.503  max vorticity 5.663  umax 1.086  dt 0.0068  energy drift 5.9e-12  tail(>0.8 kc) 7.2e-10  wall 2635 s
+ARRIVAL m 15 K 36.93 t* 1.6968  max vorticity 6.427
+time 2.002  max vorticity 7.554  umax 1.043  dt 0.0071  energy drift 6.7e-12  tail(>0.8 kc) 5.5e-08  wall 3418 s
+ARRIVAL m 16 K 46.98 t* 2.0473  max vorticity 7.728
+ARRIVAL m 17 K 59.76 t* 2.4272  max vorticity 9.149
+time 2.502  max vorticity 9.517  umax 1.034  dt 0.0071  energy drift 1.6e-11  tail(>0.8 kc) 6.3e-07  wall 4177 s
+ARRIVAL m 18 K 76.01 t* 2.7568  max vorticity 11.230
+arrivals [0.2694, 0.5265, 0.7775, 1.0559, 1.3616, 1.6968, 2.0473, 2.4272, 2.7568]
+increments per half step [0.2571, 0.251, 0.2784, 0.3057, 0.3352, 0.3506, 0.3799, 0.3295]
+per-golden-step ratios [1.083, 1.218, 1.204, 1.147, 1.133, 0.94]
+vorticity growth 2.69; final tail(>0.8 kc) 1.7e-06; t 2.757
+SCORES  P1 True  P2 False  P3 True  P4 True

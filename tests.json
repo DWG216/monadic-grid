@@ -4905,5 +4905,17 @@
    "PREDICTIONS_t299.md"
   ],
   "timeout": 7100
+ },
+ {
+  "script": "scripts/current/t300_tubes256.py",
+  "args": [],
+  "sections": [
+   "471"
+  ],
+  "predictions": [
+   "PREDICTIONS_t300.md"
+  ],
+  "timeout": 18000,
+  "remote": "rented machine; see t300_aws_results.log"
  }
 ]
