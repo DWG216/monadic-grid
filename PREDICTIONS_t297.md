@@ -1,0 +1,9 @@
+# PREDICTIONS t297: golden tree models, does the front steepen toward the viscous rate?
+Written and pushed before the code runs. From t296: inviscid golden Sabra (3D type) reaches the top shell at a finite T*, the time per two shells shrinking by sqrt(0.19) = 0.436; viscous damping time shrinks by phi^(-4) = 0.146 per two shells, so dissipation wins on a shell chain. A real flow has many eddies per shell and can concentrate in space.
+Model (built for this test): a golden tree. Shell n has b^n nodes; each node interacts with its children and grandchildren through Sabra triads (parent, child, grandchild), with weight b^((n-1)/2) per triad. Energy is conserved for any weights; with these weights the tree carrying a uniform state is exactly golden Sabra. b = 2 (spatial dimension log 2/log phi = 1.44) and b = 4 (dimension 2.88, near 3; phi^3 = 4.24).
+Run: inviscid, 3D-type coefficients, energy 1 on each of shells 0-3 split randomly among that shell's nodes with random phases; t*(N) = first time the top shell holds 1e-6 of the energy. b = 2: N = 10, 12, 14, 16, 18; b = 4: N = 6, 7, 8, 9.
+- P1 (exact embedding): with a uniform initial state the b = 2 tree at N = 12 matches golden Sabra shell energies to 1e-9 up to t = 0.4.
+- P2: finite-time arrival survives in the tree: for b = 2 the increments t*(N+2) - t*(N) shrink, every ratio of successive increments below 0.8.
+- P3: the front steepens with spatial freedom: the b = 2 increment ratio per two shells (mean of the last two) is below Sabra's 0.436.
+- P4: dissipation still wins: that ratio stays above the viscous 0.146 for b = 2, and the b = 4 per-shell ratio (mean of the last two) stays above phi^(-2) = 0.382.
+Standing: computed. Prior knowledge (disclosed): tree models of Benzi, Biferale, Tripiccione and Trovatore (1997) add spatial intermittency to shell models; I have not seen golden-shell trees or their arrival times.
