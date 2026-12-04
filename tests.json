@@ -5043,5 +5043,16 @@
   ],
   "timeout": 7200,
   "remote": "rented machine; see t311_aws_results.log and t311_posthoc.log"
+ },
+ {
+  "script": "scripts/current/t312_two_derivations.py",
+  "args": [],
+  "sections": [
+   "484"
+  ],
+  "predictions": [
+   "PREDICTIONS_t312.md"
+  ],
+  "timeout": 300
  }
 ]

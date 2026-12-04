@@ -1,0 +1,4 @@
+R: primes below 10^6: 78498  P1 True  P2 True
+S: 3D nullspace dimension 2, z = a/c = -1.618034, residual of basis 6.6e-13
+S: 2D nullspace dimension 2, z = a/c = 2.618034, residual of basis 1.2e-09
+SCORES  P1 True  P2 True  P3 True
