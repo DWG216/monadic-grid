@@ -1,0 +1,13 @@
+saved T = 1.500, wall 584 s
+saved T = 2.000, wall 778 s
+saved T = 2.500, wall 987 s
+saved T = 2.752, wall 1082 s
+saved T = 3.000, wall 1169 s
+unperturbed echo from T = 1.5: relative error 3.75e-10
+T = 1.5: returned error 1.042e-08, amplification 1.042e+00, wall 2190 s
+T = 2.0: returned error 1.070e-08, amplification 1.070e+00, wall 2873 s
+T = 2.5: returned error 1.112e-08, amplification 1.112e+00, wall 3714 s
+T = 2.75: returned error 1.141e-08, amplification 1.141e+00, wall 4708 s
+T = 3.0: returned error 1.176e-08, amplification 1.176e+00, wall 5782 s
+growth rate of log A: [1.5, 2.5] 0.065 per unit time, [2.5, 3.0] 0.113
+SCORES  P1 True  P2 True  P3 True

@@ -4951,5 +4951,27 @@
    "PREDICTIONS_t303.md"
   ],
   "timeout": 6000
+ },
+ {
+  "script": "scripts/current/t304_echo.py",
+  "args": [],
+  "sections": [
+   "475"
+  ],
+  "predictions": [
+   "PREDICTIONS_t304.md"
+  ],
+  "timeout": 8000
+ },
+ {
+  "script": "scripts/current/t305_odd_hands.py",
+  "args": [],
+  "sections": [
+   "476"
+  ],
+  "predictions": [
+   "PREDICTIONS_t305.md"
+  ],
+  "timeout": 60
  }
 ]

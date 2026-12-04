@@ -1,0 +1,9 @@
+a (1, 5, 8, 33, 41)  Hodge p values over units [1, 2]  level 1: True
+distinct unit conjugates of a: 20  (CM degree 20 , abelian dimension 10 )
+partner (4, 13, 36, 37, 42)  p values [1, 2]  level 1: True  distinct conjugates 20
+partner (8, 9, 36, 37, 42)  p values [1, 2]  level 1: True  distinct conjugates 20
+partner (9, 16, 29, 36, 42)  p values [1, 2]  level 1: True  distinct conjugates 20
+partner (9, 24, 26, 36, 37)  p values [1, 2]  level 1: True  distinct conjugates 20
+partner (12, 13, 34, 36, 37)  p values [1, 2]  level 1: True  distinct conjugates 20
+partner (13, 22, 24, 36, 37)  p values [1, 2]  level 1: True  distinct conjugates 20
+SCORES  P1 True  P2 True  P3 False
