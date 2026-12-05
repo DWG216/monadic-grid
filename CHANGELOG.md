@@ -368,3 +368,4 @@
 - t347: two-variable Fourier system of the Kezuka-Li sum at split p: nine amplitudes, anticyclotomic corner; record §549
 - t349: residue-level class sums vanish (w-orbit lemma); decision needs Galois-ring lifts; record §551-§553
 - t350: Galois-ring torsion lifts reproduce the plane of characters 3-adically (19, 37, 73, 271); record §554
+- t351: L-values = Fourier of the interaction part; digit sums miss the global cancellations; record §555
