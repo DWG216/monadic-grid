@@ -1,0 +1,12 @@
+37 n 18 w-act check 20 orbit reps per class [[24, 24, 24], [24, 24, 24], [24, 24, 24]] V 2
+  v(M_ij) - offsets: [[1, 2, 1], [2, 1, 1], [1, 1, 2]]
+  v(A_ab): [[4, 4, 4], [4, 17, 17], [4, 17, 4]]  A_ab in K_lambda (t-free): [[False, False, False], [False, False, False], [False, False, False]]
+  A11 const coeff: (52488, 45927)  A22: (25776, 44523)  A12: (13122, 6561)
+73 n 24 w-act check 20 orbit reps per class [[96, 96, 96], [96, 96, 96], [96, 96, 96]] V 2
+  v(M_ij) - offsets: [[3, 2, 2], [3, 2, 2], [8, 3, 3]]
+  v(A_ab): [[10, 17, 7], [17, 4, 4], [7, 4, 4]]  A_ab in K_lambda (t-free): [[False, False, False], [False, False, False], [False, False, False]]
+  A11 const coeff: (15246, 52299)  A22: (26793, 29250)  A12: (19746, 25677)
+271 n 30 w-act check 20 orbit reps per class [[1350, 1350, 1350], [1350, 1350, 1350], [1350, 1350, 1350]] V 2
+  v(M_ij) - offsets: [[2, 2, 2], [2, 2, 2], [2, 2, 2]]
+  v(A_ab): [[8, 17, 8], [17, 17, 6], [8, 6, 17]]  A_ab in K_lambda (t-free): [[False, False, False], [False, False, False], [False, False, False]]
+  A11 const coeff: (39366, 39366)  A22: (39366, 0)  A12: (41796, 26433)

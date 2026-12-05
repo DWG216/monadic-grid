@@ -367,3 +367,4 @@
 - t345: Eisenstein depth of the single form is 1 at all classes; the Massey term lives in the twist family; record §546
 - t347: two-variable Fourier system of the Kezuka-Li sum at split p: nine amplitudes, anticyclotomic corner; record §549
 - t349: residue-level class sums vanish (w-orbit lemma); decision needs Galois-ring lifts; record §551-§553
+- t350: Galois-ring torsion lifts reproduce the plane of characters 3-adically (19, 37, 73, 271); record §554
