@@ -356,3 +356,4 @@
 - t332: amplitude Fourier system of the voices: G0 = unit(1-pi), R = sqrt L(C_p), R2 = sqrt L(C_p^2); record §530
 - t333: voices in closed form Phi(cbrt pi); amplitude congruence s1 = s2 - sqrt(-3)(1-pi)/9 mod lambda on 15 primes; record §531
 - t334: integrality fixes only s1-s2 mod 3; ninth-power layer opens exactly at p = 1 mod 27; record §532
+- t335: ninth-layer products N_a N_{-a} = 9 pi |1-zeta9^k|^2 exact; sub-voices divisible by 3; law constant = cubic character of 3 (1592/1592); record §533
