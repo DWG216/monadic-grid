@@ -354,3 +354,4 @@
 - t330: cube-class combination of twists 1,p,p^2; no separation (109,181 plain at lambda^9); record §528
 - t331: sqrt of L-value = cube-class resolvent of theta-quotient voices; t_p = 0/3/9 on all 21 primes; record §529
 - t332: amplitude Fourier system of the voices: G0 = unit(1-pi), R = sqrt L(C_p), R2 = sqrt L(C_p^2); record §530
+- t333: voices in closed form Phi(cbrt pi); amplitude congruence s1 = s2 - sqrt(-3)(1-pi)/9 mod lambda on 15 primes; record §531

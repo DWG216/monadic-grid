@@ -10,7 +10,7 @@ def sqrtmod_m3(p):
         for bb in (b+c,-b+c):
             bb%=M
             if (bb*bb+3)%M==0: return bb
-def voices(p, N=8):
+def voices(p, N=14):
     b=sqrtmod_m3(p); c=((1-b)//2)%p; wP=(-c)%p; wB=(-1-wP)%p
     cubes={pow(wB,j,p):j for j in range(3)}
     # eta(tau/3) = sum (-1)^n exp(2 pi i (tau/3) m^2/24), m=6n+1: tau=(-b+i sqrt3)/2
