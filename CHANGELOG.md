@@ -353,3 +353,4 @@
 - t319: the Fermat condition (Theorem 12) with the block on I3 = 0 (assigned) and lambda0 = 0 (rule) fixes the neutrino-type real anti-circulant: phi in {30, 90, ..., 330} degrees, pair rotations 15 + 30k degrees, and every case gives the same mixing moduli [[0,1,0],[1/2,0,1/2],[1/2,0,1/2]]: theta23 maximal and theta13 = 0 exactly. P1 passes (finite set), P2 (leptons) and P3 (Cabibbo) fail. The mechanism produces maximal 2-3 mixing and nothing smaller; the measured theta13 and Cabibbo angle need structure beyond it.
 - t330: cube-class combination of twists 1,p,p^2; no separation (109,181 plain at lambda^9); record §528
 - t331: sqrt of L-value = cube-class resolvent of theta-quotient voices; t_p = 0/3/9 on all 21 primes; record §529
+- t332: amplitude Fourier system of the voices: G0 = unit(1-pi), R = sqrt L(C_p), R2 = sqrt L(C_p^2); record §530
