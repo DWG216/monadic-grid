@@ -37,6 +37,7 @@ for l in open('t325_run.log'):
     if f and f[0].isdigit(): cls[int(f[0])]=('L0' if f[1]=='1' else ('deep' if f[3]=='9' else 'plain'))
 # scale: wp_Lambda(z) for Lambda = Omega*O with g3 = 1 :  wp_{t O}(t z) = t^-2 wp_O(z), g3(tO) = t^-6 g3(O) -> t^6 = g3(O)
 t=g3**(1/6)
+RAW = True
 for p in [int(x) for x in sys.argv[1:]]:
     a,b=primK(p); wP=(-a*pow(b,-1,p))%p; wB=(-1-wP)%p
     def ex(v,w):
@@ -54,3 +55,4 @@ for p in [int(x) for x in sys.argv[1:]]:
                     A[aa][bb]+=W**(aa*i+bb*j)*val
     sc=abs(A[1][1]) if abs(A[1][1])>1e-6 else 1
     print(p,cls.get(p),' '.join('%d%d:%.4f'%(aa,bb,abs(A[aa][bb])) for aa in range(3) for bb in range(3)),flush=True)
+    if RAW: print('RAW',p,repr([[A[aa][bb] for bb in range(3)] for aa in range(3)]),flush=True)
