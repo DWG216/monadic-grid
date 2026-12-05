@@ -1,0 +1,16 @@
+t317 scores (measured values, standard references: PDG, LIGO, neutron EDM):
+HIT  theta_QCD           assigned 0 (structureless angle)      measured |theta| < ~1e-10
+HIT  photon mass         0 by gauge symmetry                   < 1e-18 eV
+HIT  graviton mass       0 by diffeomorphism symmetry          < ~1e-23 eV
+HIT  gluon mass          0 by gauge symmetry
+MISS cosmological const  0 or inf (structureless)              ~1e-122 in Planck units, nonzero
+MISS neutrino masses x2  0 (no right-handed term in T)         two nonzero from oscillations
+OPEN lightest neutrino   0                                     not measured
+MISS Yukawas x9          0 or inf (structureless)              all finite, nonzero
+MISS gauge couplings x3  0 or inf                              finite
+MISS Higgs quartic       0 or inf                              ~0.13
+MISS CKM x4              0 (angles, phase)                     all nonzero
+MISS PMNS angles x3      0                                     all nonzero (theta13 ~ 8.5 deg)
+OPEN PMNS phase          0                                     not established
+Totals: 4 hits, 23 misses, 2 open. P1 pass, P2 pass, P3 pass (the misses were predicted).
+Only theta_QCD is a hit that the Standard Model does not already give by symmetry.
