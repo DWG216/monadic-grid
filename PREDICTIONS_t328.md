@@ -1,0 +1,3 @@
+# PREDICTIONS t328: the leading term of the lambda-adic expansion
+Written and pushed before the code runs. chi_p = 1 mod lambda, so to leading order L(psi chi_p, 1) is congruent to the untwisted value with the Euler factor at p removed: L^alg(C_p) is tied to L^alg(C_1) times N(1 - pi) = #C_1(F_p) (the Fermat curve's points mod p), with pi the primary prime of Z[w] over p. Test: does v_3(#C_1(F_p)) separate the three classes of t325 (L(1) = 0; c(p) = 0 with L != 0; c(p) != 0)?
+- P1: v_3(#C_1(F_p)) takes the same distribution (within 0.05 in each class share) in all three classes: the leading term carries no information, the decision sits in the higher terms (sums of the cubic index l(a)^j).
