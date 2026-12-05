@@ -370,3 +370,4 @@
 - t350: Galois-ring torsion lifts reproduce the plane of characters 3-adically (19, 37, 73, 271); record §554
 - t351: L-values = Fourier of the interaction part; digit sums miss the global cancellations; record §555
 - t344 extended to p < 6000 (127 primes): Sigma - D local correction pinned, rank 35 saturated; record §557-§560
+- t352: single-variable Stickelberger sum T(p) = 0 at 13 primes; D is in the mixed bilinear term; record §561-§565
