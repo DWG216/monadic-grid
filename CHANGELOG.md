@@ -364,3 +364,4 @@
 - t342: Jacobi-sum residues do not carry Sigma (negative); record §540
 - t343: Redei-part symbols in Q(zeta9) at 47 primes; generator normalization needed; core = triple cubic residue symbol (Amano-Mizusawa-Morishita); record §543
 - t344: Sigma = Redei core D + 3-adic local terms (verified; sigma lift fixed); record §544
+- t345: Eisenstein depth of the single form is 1 at all classes; the Massey term lives in the twist family; record §546
