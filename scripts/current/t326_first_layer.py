@@ -60,7 +60,7 @@ def coeffs(n_tw, n):
 Om0 = math.gamma(1/3)**3/(2*math.pi*math.sqrt(3))
 def L1(n_tw, p):
     best = None
-    for aexp in (2, 3, 4, 5):
+    for aexp in (2, 3, 4, 5, 6):
         N = 3**aexp * p * p; sN = math.sqrt(N); n = min(int(8*sN) + 10, NMAX)
         a = coeffs(n_tw, n); k = np.arange(1, len(a))
         for eps in (1, -1):
