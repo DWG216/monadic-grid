@@ -1,0 +1,4 @@
+p 19: split l = 1 mod 9 (first 200): {'w only': 0, 'pi line only': 132, 'both': 0, 'neither': 68}
+p 37: split l = 1 mod 9 (first 200): {'w only': 0, 'pi line only': 127, 'both': 0, 'neither': 73}
+p 73: split l = 1 mod 9 (first 200): {'w only': 0, 'pi line only': 133, 'both': 0, 'neither': 67}
+p 127: split l = 1 mod 9 (first 200): {'w only': 0, 'pi line only': 127, 'both': 0, 'neither': 73}
