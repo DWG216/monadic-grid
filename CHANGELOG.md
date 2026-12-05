@@ -362,3 +362,4 @@
 - t340: piece II proved: (t - sigma t)(sigma s + 1) = -3, (t - sigma^2 t)(s+1) = 3; Sigma(p)=0 iff c(p)=0; record §536
 - t341: Sigma is not local at 3 in L (3 local classes each carry all Sigma values); record §538
 - t342: Jacobi-sum residues do not carry Sigma (negative); record §540
+- t343: Redei-part symbols in Q(zeta9) at 47 primes; generator normalization needed; core = triple cubic residue symbol (Amano-Mizusawa-Morishita); record §543
