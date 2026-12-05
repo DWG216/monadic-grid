@@ -360,3 +360,4 @@
 - t336: aether plane of twists C_{3^a p^b}: row 2 silent, row 1 local (cube character of 3), row 0 one global number; §533 table column corrected; record §534
 - t338: PREDICTIONS_t338 confirmed (137/137, deep 5/5); t339: Sigma(p)=0 iff c(p)=0 at 1592/1592 (registered); record §535
 - t340: piece II proved: (t - sigma t)(sigma s + 1) = -3, (t - sigma^2 t)(s+1) = 3; Sigma(p)=0 iff c(p)=0; record §536
+- t341: Sigma is not local at 3 in L (3 local classes each carry all Sigma values); record §538
