@@ -1,0 +1,4 @@
+p 19: d = 2 mod 3 below 3000 (first 200): {'w only': 46, 'pi line only': 41, 'both': 90, 'neither': 23}; w visible by d mod 9: {2: [True], 5: [True], 8: [False]}; pi-line visible iff d not a cube mod p: 101/200
+p 37: d = 2 mod 3 below 3000 (first 200): {'w only': 47, 'pi line only': 46, 'both': 89, 'neither': 18}; w visible by d mod 9: {2: [True], 5: [True], 8: [False]}; pi-line visible iff d not a cube mod p: 111/200
+p 73: d = 2 mod 3 below 3000 (first 200): {'w only': 44, 'pi line only': 49, 'both': 92, 'neither': 15}; w visible by d mod 9: {2: [True], 5: [True], 8: [False]}; pi-line visible iff d not a cube mod p: 107/200
+p 127: d = 2 mod 3 below 3000 (first 200): {'w only': 50, 'pi line only': 43, 'both': 86, 'neither': 21}; w visible by d mod 9: {2: [True], 5: [True], 8: [False]}; pi-line visible iff d not a cube mod p: 118/200
