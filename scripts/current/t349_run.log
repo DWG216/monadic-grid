@@ -1,0 +1,4 @@
+19 n 18 class sizes 36 zero pattern [[0, 0, 0], [0, 0, 0], [0, 0, 0]]
+  differences from S00 zero? [[True, True, True], [True, True, True], [True, True, True]]
+37 n 18 class sizes 144 zero pattern [[0, 0, 0], [0, 0, 0], [0, 0, 0]]
+  differences from S00 zero? [[True, True, True], [True, True, True], [True, True, True]]

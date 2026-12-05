@@ -366,3 +366,4 @@
 - t344: Sigma = Redei core D + 3-adic local terms (verified; sigma lift fixed); record §544
 - t345: Eisenstein depth of the single form is 1 at all classes; the Massey term lives in the twist family; record §546
 - t347: two-variable Fourier system of the Kezuka-Li sum at split p: nine amplitudes, anticyclotomic corner; record §549
+- t349: residue-level class sums vanish (w-orbit lemma); decision needs Galois-ring lifts; record §551-§553
