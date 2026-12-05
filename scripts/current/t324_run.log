@@ -1,0 +1,2 @@
+p 19 (rank 2): everywhere-soluble sub-coverings 27 of 27; failures {'p': 0, '2': 0, 'both': 0, 'undecided': 0}; c(p) = 0: True; 90 s
+p 37 (rank 2): everywhere-soluble sub-coverings 18 of 27; failures {'p': 0, '2': 0, 'both': 0, 'undecided': 9}; c(p) = 0: True; 61 s

@@ -1,0 +1,5 @@
+# PREDICTIONS t325: the local test at p against the analytic residue, all p = 1 mod 9 below 100000
+Written and pushed before the code runs. t324 found that c(p) = 0 exactly when the counting step's sub-coverings are soluble at p (a cube-class test at the three primes of Q(zeta_9)^+ above p), all or nothing. Implementation for speed: the 3-adic coset is found by sol3 on three unit representatives; the p-adic test is run on that coset with the pattern (1, 0, 0) and with all 9 patterns as a check.
+- P1: for every one of the 1592 primes p = 1 mod 9 below 100000, the test says c(p) = 0 exactly when p divides V_{(p-1)/3}(0) (the 482 of t276).
+- P2: all or nothing holds at every prime: within the 3-adically soluble coset, either all patterns are soluble at p or none.
+Standing if P1 passes: the local test at p and the RVZ residue agree to 100000 (computed); the bridge c(p) = 0 iff L(1) = 0 restated as an identity between a residue of eta's Taylor series and a cube-class test in the counting step's field.
