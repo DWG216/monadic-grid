@@ -1,0 +1,7 @@
+# PREDICTIONS t316: the last prime, 86131, by a lattice search near the real curve
+Written and pushed before the code runs. t315 searched each sub-covering G_alpha(r, s, t) = 0 (27 alpha, reduced basis) by a full box: cost R^2. BSD (t315) puts 86131's second generator near height 81, which needs R near 2*10^5 to 10^6 in that search: about a day of rented time.
+Method (Elkies-type, standard; my implementation): a point of height at most H lies within about H * curvature * slice^2 of the tangent line over a short slice of the real curve, in the chart of its largest coordinate. Over each slice the conditions are three linear inequalities in (r, s, t), so the candidates are the few lattice points of a thin box, found by LLL and enumeration, then checked exactly. Slices cover each real branch twice (slicing in a with |db/da| <= 1 and in b with |da/db| <= 1), so no point of height at most H is missed. Cost about H per covering instead of H^2.
+- P1 (validation, known answer): the lattice search with H = 15000 on 68743's ninth alpha finds the t315 point (3581, 13967, 3709) up to sign.
+- P2 (validation): on the 22 calibration primes with H = 300 it finds every point the box search found there at R = 300 that lies in the box max |coord| <= 300.
+- P3: for 86131 it finds a point of class with nonzero omega component (independent of the known point) at some H <= 10^6, run locally (2 cores, no cost); if the local run cannot reach 10^6, the remainder is quoted before any rented run.
+Standing: P1, P2 checks of the implementation; P3 computed.
