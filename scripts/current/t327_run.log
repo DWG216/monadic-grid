@@ -1,0 +1,5 @@
+disc Q(sqrt(-3p)) v3(h) -> [c(p) != 0 count, c(p) = 0 count]: {0: [591, 384], 1: [263, 139], 2: [106, 51], 3: [19, 13], 4: [15, 11]}  exact threshold: None
+disc Q(sqrt(-p)) v3(h) -> [c(p) != 0 count, c(p) = 0 count]: {0: [615, 364], 1: [243, 152], 2: [90, 54], 3: [34, 21], 4: [12, 7]}  exact threshold: None
+-27p order v3(h) -> [c(p) != 0 count, c(p) = 0 count]: {1: [591, 384], 2: [263, 139], 3: [106, 51], 4: [19, 13], 5: [15, 11]}  exact threshold: None
+-12p v3(h) -> [c(p) != 0 count, c(p) = 0 count]: {0: [467, 291], 1: [300, 190], 2: [167, 80], 3: [39, 20], 4: [21, 17]}  exact threshold: None
+SCORES  P1 False
