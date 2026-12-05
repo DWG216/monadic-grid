@@ -1,0 +1,5 @@
+P1 law slices diagonalised by F, diagonal slice by 1: True
+P2 CKM = identity; largest deviation from measured moduli: 0.225 (Cabibbo angle missed)
+P3 PMNS: assignments inside all three 3-sigma ranges: 0
+post hoc: first F times rotation inside 3 sigma (angle deg, plane, angles): (np.float64(34.15), (0, 1), [np.float64(0.0236), np.float64(0.3414), np.float64(0.5)])
+SCORES  P1 True  P2 False (identity, Cabibbo missed)  P3 False
