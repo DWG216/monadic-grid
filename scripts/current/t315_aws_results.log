@@ -1,0 +1,13 @@
+(rented machine 2026-12-04 23:47 to 2026-12-05 01:42 UTC, 6900 s; console read as plain text)
+p 68743: 27 3-adically soluble alpha
+p 86131: 27 3-adically soluble alpha
+cpus 16
+p 68743: alpha 13 searched to 60000: points 0, 2335 s
+p 68743: alpha 9 searched to 60000: points 1, 2351 s
+   class (1, 0) x = 259987879309222023500714875212/348891670217780236039249 y = -132564909911386057508501429021521156756871964/206080026344667961371293890020736807 from (3581, 13967, 3709)
+p 68743: alphas done 2 of 27, least reach 60000; second generator found: True, 2351 s
+p 86131: all 27 alpha searched, 15 to 60000, the rest cut by the 2-hour cap (least reach 15600): points 0; second generator found: False, 4505 s
+total 6900 s
+Local exact check: the point lies on y^2 = x^3 - 432 p^2; class (1, 0) against the known point's (0, 1); log naive height of x 67.73; on X^3 + Y^3 = 68743:
+X = -1834096024699300599450468641802501644239199/12797264784198615012610496781496304468743
+Y = 1848262583950312109119015497684197154562800/12797264784198615012610496781496304468743

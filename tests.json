@@ -5077,5 +5077,20 @@
    "PREDICTIONS_t314.md"
   ],
   "timeout": 1200
+ },
+ {
+  "script": "scripts/current/t315_second_descent.py",
+  "args": [
+   "calib",
+   "300"
+  ],
+  "sections": [
+   "488"
+  ],
+  "predictions": [
+   "PREDICTIONS_t315.md"
+  ],
+  "timeout": 1800,
+  "note": "P2 and P3 ran on the rented machine (t315_aws_search.py, t315_bsd_heights.py); logs in scripts/current"
  }
 ]
