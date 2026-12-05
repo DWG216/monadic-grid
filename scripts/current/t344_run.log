@@ -1,0 +1,77 @@
+#units mod lambda^10 39366 #cubes 18 classes 2187
+local class group dim 7 covered 2187
+19 Sigma 0 A-B 0 D 1 Sigma-D 2 loc (0, 0, 2, 0, 1, 0, 2) coset 0
+37 Sigma 0 A-B 1 D 2 Sigma-D 1 loc (0, 1, 0, 2, 0, 2, 0) coset 0
+73 Sigma 2 A-B 0 D 2 Sigma-D 0 loc (0, 2, 2, 0, 2, 0, 2) coset 0
+109 Sigma 2 A-B 0 D 2 Sigma-D 0 loc (0, 0, 0, 1, 0, 1, 2) coset 2
+127 Sigma 0 A-B 0 D 1 Sigma-D 2 loc (0, 0, 0, 1, 1, 2, 1) coset 1
+163 Sigma 0 A-B 0 D 1 Sigma-D 2 loc (0, 0, 2, 2, 2, 2, 0) coset 0
+181 Sigma 1 A-B 0 D 1 Sigma-D 0 loc (0, 0, 1, 0, 2, 1, 1) coset 2
+199 Sigma 2 A-B 2 D 0 Sigma-D 2 loc (0, 1, 0, 2, 1, 1, 0) coset 0
+271 Sigma 0 A-B 0 D 0 Sigma-D 0 loc (0, 0, 0, 2, 1, 1, 1) coset 0
+307 Sigma 2 A-B 0 D 2 Sigma-D 0 loc (0, 0, 0, 1, 2, 0, 0) coset 1
+379 Sigma 0 A-B 0 D 1 Sigma-D 2 loc (0, 0, 0, 1, 1, 0, 0) coset 1
+397 Sigma 0 A-B 2 D 2 Sigma-D 1 loc (0, 2, 0, 0, 0, 0, 1) coset 2
+433 Sigma 0 A-B 0 D 2 Sigma-D 1 loc (0, 0, 2, 2, 0, 1, 0) coset 0
+487 Sigma 1 A-B 0 D 0 Sigma-D 1 loc (0, 0, 2, 2, 2, 2, 2) coset 1
+523 Sigma 0 A-B 0 D 0 Sigma-D 0 loc (0, 0, 0, 2, 1, 2, 1) coset 2
+541 Sigma 1 A-B 0 D 2 Sigma-D 2 loc (0, 0, 2, 2, 2, 2, 1) coset 0
+577 Sigma 2 A-B 0 D 2 Sigma-D 0 loc (0, 0, 0, 1, 2, 0, 2) coset 1
+613 Sigma 2 A-B 0 D 2 Sigma-D 0 loc (0, 2, 2, 0, 2, 0, 0) coset 2
+631 Sigma 0 A-B 0 D 0 Sigma-D 0 loc (0, 0, 2, 0, 2, 1, 1) coset 2
+739 Sigma 2 A-B 1 D 0 Sigma-D 2 loc (0, 1, 2, 0, 2, 0, 2) coset 2
+757 Sigma 2 A-B 0 D 2 Sigma-D 0 loc (0, 0, 2, 0, 0, 2, 2) coset 1
+811 Sigma 1 A-B 0 D 2 Sigma-D 2 loc (0, 0, 0, 2, 0, 2, 0) coset 1
+829 Sigma 0 A-B 0 D 0 Sigma-D 0 loc (0, 0, 0, 0, 2, 0, 1) coset 2
+883 Sigma 0 A-B 2 D 1 Sigma-D 2 loc (0, 2, 0, 0, 0, 0, 0) coset 1
+919 Sigma 0 A-B 0 D 0 Sigma-D 0 loc (0, 0, 0, 2, 1, 1, 0) coset 1
+937 Sigma 0 A-B 2 D 1 Sigma-D 2 loc (0, 2, 0, 0, 0, 0, 2) coset 1
+991 Sigma 1 A-B 0 D 1 Sigma-D 0 loc (0, 1, 0, 0, 1, 0, 0) coset 0
+1009 Sigma 2 A-B 0 D 2 Sigma-D 0 loc (0, 0, 0, 1, 2, 0, 2) coset 2
+1063 Sigma 0 A-B 1 D 1 Sigma-D 2 loc (0, 1, 2, 0, 2, 0, 2) coset 2
+1117 Sigma 1 A-B 0 D 1 Sigma-D 0 loc (0, 2, 1, 1, 1, 0, 2) coset 0
+1153 Sigma 2 A-B 0 D 0 Sigma-D 2 loc (0, 0, 2, 0, 1, 0, 1) coset 0
+1171 Sigma 0 A-B 0 D 0 Sigma-D 0 loc (0, 0, 0, 0, 1, 0, 2) coset 2
+1279 Sigma 2 A-B 2 D 2 Sigma-D 0 loc (0, 1, 0, 0, 0, 0, 0) coset 1
+1297 Sigma 1 A-B 0 D 2 Sigma-D 2 loc (0, 0, 2, 2, 2, 2, 0) coset 0
+1423 Sigma 1 A-B 0 D 1 Sigma-D 0 loc (0, 0, 0, 1, 1, 2, 1) coset 2
+1459 Sigma 0 A-B 0 D 0 Sigma-D 0 loc (0, 0, 0, 1, 0, 1, 0) coset 2
+1531 Sigma 0 A-B 0 D 0 Sigma-D 0 loc (0, 2, 2, 0, 2, 0, 1) coset 0
+1549 Sigma 2 A-B 0 D 2 Sigma-D 0 loc (0, 2, 1, 1, 1, 0, 2) coset 2
+1567 Sigma 0 A-B 0 D 1 Sigma-D 2 loc (0, 0, 0, 1, 0, 1, 2) coset 0
+1621 Sigma 0 A-B 0 D 0 Sigma-D 0 loc (0, 0, 0, 2, 1, 1, 0) coset 2
+1657 Sigma 0 A-B 0 D 0 Sigma-D 0 loc (0, 0, 2, 0, 2, 1, 0) coset 2
+1693 Sigma 1 A-B 0 D 1 Sigma-D 0 loc (0, 0, 0, 2, 2, 2, 1) coset 2
+1747 Sigma 2 A-B 0 D 1 Sigma-D 1 loc (0, 0, 1, 0, 2, 1, 1) coset 0
+1783 Sigma 2 A-B 0 D 2 Sigma-D 0 loc (0, 0, 0, 1, 2, 2, 1) coset 1
+1801 Sigma 0 A-B 0 D 2 Sigma-D 1 loc (0, 0, 1, 0, 2, 1, 0) coset 0
+1873 Sigma 1 A-B 0 D 1 Sigma-D 0 loc (0, 0, 2, 0, 2, 1, 2) coset 2
+1999 Sigma 2 A-B 0 D 1 Sigma-D 1 loc (0, 0, 2, 2, 0, 1, 2) coset 0
+2017 Sigma 1 A-B 2 D 0 Sigma-D 1 loc (0, 2, 0, 0, 0, 0, 1) coset 2
+2053 Sigma 2 A-B 1 D 2 Sigma-D 0 loc (0, 1, 2, 1, 1, 1, 1) coset 1
+2089 Sigma 0 A-B 1 D 1 Sigma-D 2 loc (0, 1, 1, 0, 2, 2, 1) coset 2
+2143 Sigma 2 A-B 2 D 0 Sigma-D 2 loc (0, 1, 0, 0, 0, 0, 0) coset 0
+2161 Sigma 2 A-B 0 D 0 Sigma-D 2 loc (0, 0, 2, 2, 0, 1, 0) coset 1
+2179 Sigma 1 A-B 0 D 1 Sigma-D 0 loc (0, 2, 2, 0, 2, 0, 0) coset 2
+2251 Sigma 2 A-B 0 D 2 Sigma-D 0 loc (0, 2, 1, 1, 1, 0, 2) coset 2
+2269 Sigma 0 A-B 0 D 0 Sigma-D 0 loc (0, 0, 0, 0, 0, 0, 2) coset 1
+2287 Sigma 1 A-B 0 D 1 Sigma-D 0 loc (0, 2, 2, 0, 2, 0, 0) coset 1
+2341 Sigma 2 A-B 0 D 2 Sigma-D 0 loc (0, 1, 0, 0, 1, 0, 0) coset 1
+2377 Sigma 2 A-B 0 D 1 Sigma-D 1 loc (0, 0, 0, 2, 0, 2, 1) coset 0
+2467 Sigma 1 A-B 1 D 2 Sigma-D 2 loc (0, 1, 2, 0, 2, 0, 0) coset 2
+2503 Sigma 1 A-B 0 D 1 Sigma-D 0 loc (0, 0, 0, 1, 1, 2, 0) coset 2
+2521 Sigma 1 A-B 0 D 1 Sigma-D 0 loc (0, 0, 2, 0, 2, 1, 0) coset 2
+2539 Sigma 0 A-B 0 D 0 Sigma-D 0 loc (0, 0, 0, 1, 1, 0, 0) coset 2
+2557 Sigma 0 A-B 2 D 0 Sigma-D 0 loc (0, 2, 0, 0, 0, 0, 2) coset 0
+2593 Sigma 1 A-B 0 D 0 Sigma-D 1 loc (0, 0, 1, 2, 2, 1, 1) coset 1
+2647 Sigma 0 A-B 1 D 1 Sigma-D 2 loc (0, 1, 2, 1, 1, 1, 2) coset 2
+2683 Sigma 2 A-B 1 D 0 Sigma-D 2 loc (0, 1, 1, 0, 2, 2, 2) coset 2
+2719 Sigma 1 A-B 0 D 0 Sigma-D 1 loc (0, 0, 1, 0, 2, 1, 2) coset 0
+2791 Sigma 0 A-B 0 D 1 Sigma-D 2 loc (0, 0, 0, 0, 1, 0, 2) coset 0
+2917 Sigma 1 A-B 1 D 2 Sigma-D 2 loc (0, 1, 2, 1, 1, 1, 0) coset 2
+2953 Sigma 2 A-B 0 D 0 Sigma-D 2 loc (0, 0, 0, 0, 1, 0, 0) coset 0
+2971 Sigma 1 A-B 0 D 1 Sigma-D 0 loc (0, 0, 0, 2, 1, 1, 0) coset 1
+A-B affine in local coords: (False, 7)
+Sigma-D affine in local coords: (False, 7)  with coset: (False, 8)
+Sigma affine in local coords (control): (False, 7)  with coset: (False, 8)
+D affine in local coords (control): (False, 7)
