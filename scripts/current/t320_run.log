@@ -1,0 +1,8 @@
+units mod lambda^7: 1458  cubes: 54  |U/U^3| = 27
+unit basis: [(0, 1), (26, 21), (0, 5)]
+sigma on the basis (rows = images of lambda, w, u1, u2): [(1, 2, 0, 0), (0, 2, 0, 0), (0, 2, 2, 1), (0, 1, 0, 1)]
+dim V+ = 2  dim V- = 2
+p 19: local Kummer image dim 2, equals V+ False, equals V- True; plane classes at lambda: w (0, 1, 0, 0) in V- True, pi pibar^2 (0, 1, 2, 2) in V- True
+p 37: local Kummer image dim 2, equals V+ False, equals V- True; plane classes at lambda: w (0, 1, 0, 0) in V- True, pi pibar^2 (0, 2, 2, 2) in V- True
+p 73: local Kummer image dim 2, equals V+ False, equals V- True; plane classes at lambda: w (0, 1, 0, 0) in V- True, pi pibar^2 (0, 2, 0, 0) in V- True
+p 127: local Kummer image dim 2, equals V+ False, equals V- True; plane classes at lambda: w (0, 1, 0, 0) in V- True, pi pibar^2 (0, 0, 1, 1) in V- True
